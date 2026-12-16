@@ -129,13 +129,15 @@ def fetch_feed(feed: dict, session: requests.Session, since: datetime,
 def parse_tdnet_json(data: dict) -> list[dict]:
     rows = []
     for it in data.get("items", []):
-        d = it.get("TDnet", it)  # json / json2 の両形式に対応
+        # json は "Tdnet" で包まれている（json2 は包みなし）
+        d = it.get("Tdnet") or it.get("TDnet") or it
         rows.append({
             "pubdate": d.get("pubdate", ""),
             "code": str(d.get("company_code", ""))[:4],
             "company": d.get("company_name", ""),
             "title": d.get("title", ""),
-            "url": d.get("document_url", ""),
+            # 中継URL（rd.php?）を外して TDnet の PDF に直リンクする
+            "url": re.sub(r"^https?://webapi\.yanoshin\.jp/rd\.php\?", "", d.get("document_url", "")),
         })
     return rows
 
@@ -186,22 +188,31 @@ def dedupe(items: list[Item]) -> list[Item]:
     return out
 
 
-def to_markdown(items: list[Item], now: datetime, errors: list[str]) -> str:
+def to_markdown(items: list[Item], now: datetime, errors: list[str],
+                per_source: int = 4, tdnet_max: int = 12) -> str:
+    """モデルに読ませる軽量版。★と TDnet を優先し、出典ごとに件数を絞る。"""
     lines = [f"# ネタ候補の素材 {now:%Y-%m-%d %H:%M} JST", "",
-             f"件数: {len(items)}（日本 {sum(i.region == 'jp' for i in items)} / "
-             f"海外 {sum(i.region == 'global' for i in items)}）", ""]
+             f"収集: {len(items)}件（日本 {sum(i.region == 'jp' for i in items)} / "
+             f"海外 {sum(i.region == 'global' for i in items)}）。"
+             f"ここには★とTDnetを優先し、出典ごとに最大{per_source}件を載せる。全件は latest.json", ""]
     for region, label in (("jp", "日本"), ("global", "海外")):
         lines.append(f"## {label}")
         # ★（注目企業）を先頭に
         regional = sorted((i for i in items if i.region == region),
                           key=lambda i: "watch" not in i.categories)
+        used: dict[str, int] = {}
         for it in regional:
+            cap = tdnet_max if it.source == "TDnet" else per_source
+            if "watch" not in it.categories:
+                if used.get(it.source, 0) >= cap:
+                    continue
+                used[it.source] = used.get(it.source, 0) + 1
             cats = "/".join(c for c in it.categories if c != "watch") or "-"
             code = f" [{it.code}]" if it.code else ""
             star = "★" if "watch" in it.categories else ""
             lines.append(f"- {star}{it.title}{code} | {it.source} | {cats} | {it.published[5:16]} | {it.url}")
             if it.summary:
-                lines.append(f"  - {it.summary}")
+                lines.append(f"  - {it.summary[:60]}")
         lines.append("")
     if errors:
         lines.append("## 取得失敗")
