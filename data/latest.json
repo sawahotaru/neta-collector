@@ -1,73 +1,151 @@
 {
- "generated_at": "2026-12-17T04:10+09:00",
+ "generated_at": "2026-12-17T04:39+09:00",
  "window_hours": 48,
- "count": 192,
+ "count": 212,
  "errors": [
-  "ロボスタ: HTTPError: 404 Client Error: Not Found for url: https://robotstart.info/feed"
+  "MIT Technology Review Japan: ReadTimeout: HTTPSConnectionPool(host='www.technologyreview.jp', port=443): Read timed out. (read timeout=20)"
  ],
  "items": [
   {
-   "title": "QommonsAI活用研修を宮崎県小林市（みやざきけん こばやしし）で実施 - 住民対応から議会答弁まで、生成AIの実務活用を考える",
-   "url": "https://prtimes.jp/main/html/rd/p/000000850.000088829.html",
-   "source": "PR TIMES",
-   "region": "jp",
-   "published": "2026-12-17T03:40+09:00",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "source": "TechCrunch",
+   "region": "global",
+   "published": "2026-12-17T04:13+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "[ポリミル] 生成AIの社会実装を牽引するPolimill株式会社（本社：東京都港区／代表取締役：伊藤あやめ・谷口野乃花）は2026年11月13日、宮崎県小林市の職員を対象に、自治体向け生成AI「QommonsAI（コモンズAI）」の活用研…",
+   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $…",
    "code": "",
    "company": ""
   },
   {
-   "title": "医療文書AIサービス『みんなの地域連携室(R)』が「令和8年度京都スマートプロダクト」に認定",
-   "url": "https://prtimes.jp/main/html/rd/p/000000014.000081736.html",
+   "title": "「IDC AI and Autonomy Forum 2026, Japan」に参加し、「AIを“使う組織”から、AIと“協働する組織”へ」をテーマに講演を行いました",
+   "url": "https://prtimes.jp/main/html/rd/p/000000264.000005268.html",
    "source": "PR TIMES",
    "region": "jp",
-   "published": "2026-12-17T03:40+09:00",
+   "published": "2026-12-17T04:10+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "[エニシア] [画像1: https://prcdn.freetls.fastly.net/release_image/81736/14/81736-14-9401b244e03b267dc5b41d0385cd6864-1344x756.…",
+   "summary": "[株式会社日立社会情報サービス] 株式会社日立社会情報サービス（以下、日立社会情報サービス）は、2026年10月15日に東京コンファレンスセンター・品川で開催された「IDC AI and Autonomy Forum 2026, Japan…",
    "code": "",
    "company": ""
   },
   {
-   "title": "主役は人、AI は右腕。業務支援 AI「DragonAI」パーソナル版を公開",
-   "url": "https://prtimes.jp/main/html/rd/p/000000019.000046908.html",
+   "title": "Ahrefs、分析するツールから業務を任せられるツールへ。AI エージェント「Agent Desk」を提供開始",
+   "url": "https://prtimes.jp/main/html/rd/p/000000084.000157671.html",
    "source": "PR TIMES",
    "region": "jp",
-   "published": "2026-12-17T03:10+09:00",
+   "published": "2026-12-17T04:10+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "[株式会社GamingD] 株式会社GamingD(本社: 愛知県尾張旭市、代表: 江尻 勝)は 2026 年 12 月 16 日、業務支援 AI サービス「DragonAI(ドラゴンエーアイ)」の個人向けの「パーソナル版」を、ベータ版とし…",
+   "summary": "[Ahrefs pte. ltd.] オールインワン・マーケティングツール「Ahrefs（エイチレフス）」を提供する Ahrefs Pte. Ltd.（本社：シンガポール、代表者：Dmytro Gerasimenko）は、AI エージェント…",
    "code": "",
    "company": ""
   },
   {
-   "title": "J-SOX担当者の4割超が兼務体制、課題1位は属人化。半数弱はすでに生成AIを業務で活用",
-   "url": "https://prtimes.jp/main/html/rd/p/000000102.000038497.html",
+   "title": "アナウト株式会社 代表取締役 小林直が「第26回 Japan Venture Awards」科学技術政策担当大臣賞を受賞",
+   "url": "https://prtimes.jp/main/html/rd/p/000000021.000063564.html",
    "source": "PR TIMES",
    "region": "jp",
-   "published": "2026-12-17T03:10+09:00",
+   "published": "2026-12-17T04:10+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "[WARC] [画像1: https://prcdn.freetls.fastly.net/release_image/38497/102/38497-102-c0b2310a54d16f1945d3fe3866eb8d02-1920x12…",
+   "summary": "[アナウト株式会社] 外科手術において解剖構造をAIでリアルタイムに可視化する手術支援AIシステム「EUREKA α（ユーリカアルファ）」を開発するアナウト株式会社（本社：東京都港区）の代表取締役社長 小林 直が、2026年12月15日に開…",
    "code": "",
    "company": ""
   },
   {
-   "title": "NTTデータビジネスブレインズ、ノーコード・クラウドデータベース「Slopebase」に帳票設計・PDF出力と取引先連携の新機能を追加",
-   "url": "https://prtimes.jp/main/html/rd/p/000000038.000103389.html",
+   "title": "【船井総合研究所】インフレ格差・100億企業化・AIエージェント実装激変期の7つの重要時流を読み解く『2027年度“業種別”時流予測レポート』を公開",
+   "url": "https://prtimes.jp/main/html/rd/p/000000183.000054075.html",
    "source": "PR TIMES",
    "region": "jp",
-   "published": "2026-12-17T03:10+09:00",
+   "published": "2026-12-17T04:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[船井総合研究所] 中堅・中小企業を対象に専門コンサルタントを擁する経営コンサルティング会社の株式会社船井総合研究所（本社：東京都中央区、代表取締役社長：真貝大介、以下、船井総合研究所）は、企業経営者向けに2027年度...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "アプリケーション開発プラットフォーム「WebPerformer-NX」　　システムの企画構想から開発・運用までを伴走支援する新サービスを提供開始",
+   "url": "https://prtimes.jp/main/html/rd/p/000001071.000001375.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-17T04:10+09:00",
    "categories": [
     "it"
    ],
-   "summary": "[株式会社NTTデータビジネスブレインズ] [画像: https://prcdn.freetls.fastly.net/release_image/103389/38/103389-38-666adf0688515aaee78b28261b…",
+   "summary": "[キヤノンITソリューションズ株式会社] キヤノンマーケティングジャパングループのキヤノンITソリューションズ株式会社（本社：東京都港区、代表取締役社長：須山 寛、以下キヤノンITS）は、クラウド型のアプリケーション開発プラットフォーム「W…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "フューチャー、自然言語処理分野の主要国際会議「EACL2027」に論文が採択",
+   "url": "https://prtimes.jp/main/html/rd/p/000000871.000004374.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-17T04:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[フューチャー株式会社] フューチャー株式会社（東京都品川区、代表取締役社長：谷口友彦、以下フューチャー）に所属するAI戦略推進グループ リサーチエンジニア肥合智史、藤井諒、岸波洋介、森下睦が共同執筆した論文が、自然言語処理分...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AI時代の法務の変革を牽引する企業を称える「Legal AI Award by LegalOn Technologies」受賞企業を発表",
+   "url": "https://prtimes.jp/main/html/rd/p/000000840.000036601.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-17T04:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[株式会社LegalOn Technologies] 法務特化型AIエージェント搭載のProfessional AI for Legal「LegalOn(https://www.legalontech.com/jp?utm_source=p…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "仙台発、ニューレトロバンド・ANTENAがニューアルバム『ミルクロード』を本日配信リリース！",
+   "url": "https://prtimes.jp/main/html/rd/p/000000351.000030962.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-17T04:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[株式会社massenext] 音楽エージェントサイト「ZULA（読み：ズーラ、 https://zula.jp/ ）」を運営する株式会社massenext（東京都港区）は、ANTENAのニューアルバム『ミルクロード』を本日配信リリースした…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "犬・猫の記事やペットフードを獣医師が監修。「Biz Hits獣医師監修サービス」の提供を開始",
+   "url": "https://prtimes.jp/main/html/rd/p/000000310.000041309.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-17T04:10+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "[Biz Hits] 株式会社ビズヒッツ（三重県鈴鹿市、代表取締役：伊藤 陽介）は、株式会社エムフロ（本社：東京都渋谷区、代表取締役：北脇 陽典）運営のクラウドソーシング「Craudia」と提携のもと、12月より「Biz Hits獣医師監.…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "＜物流テックDXPO東京'27【夏】・大阪28＞ 新規開催決定！出展申込受付開始！物流・倉庫業務の効率化・DX推進のための展示会",
+   "url": "https://prtimes.jp/main/html/rd/p/000000278.000017704.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-17T04:10+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "[ブティックス] [画像1: https://prcdn.freetls.fastly.net/release_image/17704/278/17704-278-abbbd242210dedf1575cc0c244596249-2132x…",
    "code": "",
    "company": ""
   },
@@ -184,7 +262,7 @@
    "categories": [
     "ai"
    ],
-   "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 24…",
+   "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 26…",
    "code": "",
    "company": ""
   },
@@ -307,6 +385,19 @@
    "company": ""
   },
   {
+   "title": "日本ラッド：当社クラウドサービス「アタボー５」における不正アクセスおよびランサムウェア侵入の発生報告",
+   "url": "https://www.release.tdnet.info/inbs/140120261216597855.pdf",
+   "source": "TDnet",
+   "region": "jp",
+   "published": "2026-12-16T19:30+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "",
+   "code": "4736",
+   "company": "日本ラッド"
+  },
+  {
    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
    "url": "https://cloud-lab-lovis.vercel.app",
    "source": "Hacker News (200pt+)",
@@ -315,7 +406,7 @@
    "categories": [
     "it"
    ],
-   "summary": "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 385 …",
+   "summary": "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 394 …",
    "code": "",
    "company": ""
   },
@@ -386,6 +477,19 @@
    "company": ""
   },
   {
+   "title": "曙ブレーキ：マザーサン グローバル インベストメンツ ビーブイによる曙ブレーキ工業株式会社に対する公開買付けの開始予定及び資本業務提携契約の締結に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261216597964.pdf",
+   "source": "TDnet",
+   "region": "jp",
+   "published": "2026-12-16T18:15+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "",
+   "code": "7238",
+   "company": "曙ブレーキ"
+  },
+  {
    "title": "グーグル、判定特化AI「Gemini Decision 2」　数百件の判定を瞬時に",
    "url": "https://www.watch.impress.co.jp/docs/news/2165405.html",
    "source": "Impress Watch",
@@ -408,6 +512,19 @@
     "ai"
    ],
    "summary": "自社のWebサイトやアプリケーションは、顧客にとって分かりやすいだろうか――。こうした悩みを抱える金融機関向けに、画面や説明文の見直しを支援する無料ツールをアジケが公開した。どのような機能を備えるのか。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "家庭用ロボットMicroduckのゲームパッド接続手順を動画解説 Hugging Face傘下Pollen Robotics",
+   "url": "https://robotstart.info/article/2026/12/16/382747.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-16T17:10+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "Hugging Face傘下のPollen Roboticsは2026年12月15日、同社のロボット「Microduck」にゲームパッドを接続する手順を解説する動画を公式チャンネルで公開した。",
    "code": "",
    "company": ""
   },
@@ -465,6 +582,19 @@
    "company": ""
   },
   {
+   "title": "中国・湖南大学で開催されるロボカップにZoomlionがヒューマノイド「Z01」とOS「RobotOps」を提供",
+   "url": "https://robotstart.info/article/2026/12/16/382746.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-16T16:00+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "Zoomlion Heavy Industry Science & Technology（Zoomlion）は、2026年12月17日から20日まで中国・長沙の湖南大学で開かれる「RoboCup Asia-Pacific Changsha …",
+   "code": "",
+   "company": ""
+  },
+  {
    "title": "「AIはまだ失業率に影響を与えていない」とするAI経済レポートをAnthropicが公開",
    "url": "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/",
    "source": "GIGAZINE",
@@ -474,6 +604,20 @@
     "ai"
    ],
    "summary": "Claudeを開発するAnthropicが、AIが経済に及ぼす影響を評価したレポート「Anthropic Economic Index」の2026年12月版を公開しました。レポート中ではAIが労働者の失業率や時給、学生のキャリアプランに与え…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "プレミアム会員限定【見逃し配信】国産セミヒューマノイド「ugo Nova」の全貌　松井CEOが語るフィジカルAI開発戦略と社会実装の最新動向",
+   "url": "https://robotstart.info/article/2026/12/16/382745.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-16T15:49+09:00",
+   "categories": [
+    "ai",
+    "robot"
+   ],
+   "summary": "本講演では、セミヒューマノイドや警備・巡回ロボットの社会実装でたくさんの実績があるugoの松井健CEOが、ロボット導入の現場から得たリアルな課題と成功の鍵、導入事例、そしてヒューマノイドやフィジカルAIネイティブ開発の最前線を語ります。「A…",
    "code": "",
    "company": ""
   },
@@ -532,6 +676,19 @@
    "company": ""
   },
   {
+   "title": "カニエ・ウェストの妻、ビアンカ・センソリが自分そっくりの巨大ロボットを公開　約3m、25軸、本人の声で対話",
+   "url": "https://robotstart.info/article/2026/12/16/382744.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-16T14:31+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "米国の人気ラッパー、カニエ・ウェスト（Ye）氏の妻で、建築デザイナー、アーティストとして活動するビアンカ・センソリ（Bianca Censori）氏が、自分自身をモデルにした巨大な女性型ロボットを公開した。",
+   "code": "",
+   "company": ""
+  },
+  {
    "title": "AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている",
    "url": "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/",
    "source": "GIGAZINE",
@@ -567,6 +724,19 @@
     "it"
    ],
    "summary": "日立ハイテクアナリシスは、熱膨張率の測定精度を従来比約2倍に高めた熱機械分析装置「NEXTA TMAシリーズ」を国内外向けに発売した。温度／湿度制御の自動化や片手でのプローブ交換にも対応し、材料研究や品質管理の効率化を支援する。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "三菱電機と京都大学、確率制御理論を用いた遠隔自動運転を実証 通信遅延が変動しても実車を安定走行",
+   "url": "https://robotstart.info/article/2026/12/16/382743.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-16T14:00+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "京都大学大学院工学研究科 細江陽平准教授らの研究グループと三菱電機は、遠隔地から無線通信を介して高精度かつ安全な自動運転を実現する遠隔型自動運転システムを構築し、三菱電機モビリティ姫路工場赤穂試験場で実証に成功した。",
    "code": "",
    "company": ""
   },
@@ -782,6 +952,19 @@
    "company": ""
   },
   {
+   "title": "ヒューマノイドのODM企業 BXI Roboticsを訪問【ロボスタ深圳視察ツアー】",
+   "url": "https://robotstart.info/article/2026/12/16/382742.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-16T12:00+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "ロボスタが企画し、株式会社ロボットワークスの企画協力・現地コーディネートで実施した深圳視察ツアーで11月25日、BXI Roboticsを訪問した。",
+   "code": "",
+   "company": ""
+  },
+  {
    "title": "MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能",
    "url": "https://gigazine.net/news/20261216-meta-muse-for-windows/",
    "source": "GIGAZINE",
@@ -977,6 +1160,20 @@
     "robot"
    ],
    "summary": "スタートアップ支援などを提供するSTATION Aiは、製造業向けフィジカルAIのデータ収集・検証拠点「STATION Ai Data Foundry」を、愛知県名古屋市のオープンイノベーション拠点「STATION Ai」内に開設した。製造…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIが考えて動くロボット、安全はどう守る？　NVIDIA・Google・Skild AIの具体策（2026年12月9日）【編集長のロボトピ！】",
+   "url": "https://robotstart.info/article/2026/12/16/382741.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-16T09:15+09:00",
+   "categories": [
+    "ai",
+    "robot"
+   ],
+   "summary": "AIエージェントが自律的に作業手順を考え、ロボットを動かす開発が進んでいる。Skild AIのOpenShellによるアクセス制限、Google DeepMindの行為の適切さを判断する安全対策、NVIDIAの外部カメラによる監視を紹介。A…",
    "code": "",
    "company": ""
   },
@@ -1280,17 +1477,6 @@
    "company": ""
   },
   {
-   "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
-   "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
-   "source": "JPCERT/CC",
-   "region": "jp",
-   "published": "2026-12-16T09:09+09:00",
-   "categories": [],
-   "summary": "JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
-   "code": "",
-   "company": ""
-  },
-  {
    "title": "“タラレバ試算”では経営層は動かない、DX投資は「減らす」から「増やす」へ",
    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/16/news015.html",
    "source": "MONOist",
@@ -1469,19 +1655,6 @@
     "it"
    ],
    "summary": "「SEMICON Japan 2026」において、2nmプロセス半導体の量産を目指すRapidusの経営幹部が登壇して「Rapidusの進化、そして次の一手」と題する講演を行った。本稿では、講演内容を抜粋して紹介する。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Gemini Decision 2",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "source": "Hacker News (200pt+)",
-   "region": "global",
-   "published": "2026-12-16T07:07+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911…",
    "code": "",
    "company": ""
   },
@@ -2041,6 +2214,17 @@
    "company": ""
   },
   {
+   "title": "ソフトバンク、5G SA接続時にイベント独自のネットワークロゴを表示する取り組みを開始 第1弾は「Spotify On Stage Tokyo 2026」",
+   "url": "https://robotstart.info/article/2026/12/15/382740.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-15T16:30+09:00",
+   "categories": [],
+   "summary": "ソフトバンクは、イベント会場などで5G SAに接続したスマートフォンの画面上に、イベント独自のネットワークロゴを表示する取り組みを開始すると発表した。",
+   "code": "",
+   "company": ""
+  },
+  {
    "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
    "source": "ITmedia NEWS",
@@ -2080,6 +2264,32 @@
    "company": ""
   },
   {
+   "title": "ロボスタと戸田建設のイベント「ROBOT FRONTIER 2027」特設LPを公開 スポンサー・出展企業を募集中",
+   "url": "https://robotstart.info/article/2026/12/15/382739.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-15T15:30+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "2027年3月30日（火）に開催するロボットビジネスイベント「ROBOT FRONTIER 2027｜TODA × ロボスタ」の特設LP（ランディングページ）をロボスタ上に公開しました。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Ｇ－ミンカブ：株式会社NTTデータとの資本業務提携の開始、株式の売出しの完了並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ（開示事項の経過）",
+   "url": "https://www.release.tdnet.info/inbs/140120261215597108.pdf",
+   "source": "TDnet",
+   "region": "jp",
+   "published": "2026-12-15T15:30+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "",
+   "code": "4436",
+   "company": "Ｇ－ミンカブ"
+  },
+  {
    "title": "AI use is accelerating. So is the gap between companies.",
    "url": "https://openai.com/index/enterprise-ai-in-2027",
    "source": "OpenAI News",
@@ -2093,6 +2303,19 @@
    "company": ""
   },
   {
+   "title": "アトラエ：当社連結子会社MICOTHによるAIエージェントβ版の利用企業募集開始に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596917.pdf",
+   "source": "TDnet",
+   "region": "jp",
+   "published": "2026-12-15T15:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "",
+   "code": "6194",
+   "company": "アトラエ"
+  },
+  {
    "title": "NTTドコモビジネス、大阪府の生活保護審査請求業務で「tsuzumi 2」を実証",
    "url": "https://japan.zdnet.com/article/35256375/",
    "source": "ZDNET Japan",
@@ -2102,6 +2325,20 @@
     "ai"
    ],
    "summary": "NTTドコモビジネスは、大阪府福祉部と連携し、NTTが開発した大規模言語モデル（LLM）「tsuzumi 2」を活用して、生活保護に関する審査請求事務を支援する実証を12月から開始した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "人とロボットの共演ショー「ROBOT ARENA : JAPAN」を東京で披露 ギャラクシーコーポレーション",
+   "url": "https://robotstart.info/article/2026/12/15/382738.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-15T14:30+09:00",
+   "categories": [
+    "ai",
+    "robot"
+   ],
+   "summary": "韓国のギャラクシーコーポレーション（Galaxy Corporation）は2026年12月14日、ユナイテッド・シネマ豊洲で、人とフィジカルAIロボットが共演するライブショー「ROBOT ARENA : JAPAN」を披露した。公演の後に…",
    "code": "",
    "company": ""
   },
@@ -2172,6 +2409,19 @@
    "company": ""
   },
   {
+   "title": "韓国WIRobotics「CES 2027」で車輪式のヒューマノイド「ALLEX-02」を出展、電源が切れても姿勢を保つ重力補償",
+   "url": "https://robotstart.info/article/2026/12/15/382737.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-15T12:30+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "韓国のWIRobotics（ウィロボティクス）は、車輪式の移動台座を備えたモバイル型ヒューマノイドプラットフォーム「ALLEX-02」を、2027年1月6日からラスベガスで開かれるCES 2027で公開する。",
+   "code": "",
+   "company": ""
+  },
+  {
    "title": "NEC、200体以上のAIエージェント社員を監視する「AIOC」を公開",
    "url": "https://japan.zdnet.com/article/35256365/",
    "source": "ZDNET Japan",
@@ -2194,6 +2444,19 @@
     "it"
    ],
    "summary": "",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "トヨタのロボティクス事業戦略を約50分の動画で公開　40万台のロボット導入需要、中嶋副社長が語るトヨタの強み",
+   "url": "https://robotstart.info/article/2026/12/15/382736.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-15T11:03+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "トヨタ自動車は公式メディア「トヨタイムズビジネス」で、ロボティクス事業戦略をテーマとした約50分の特集動画を公開した。グループ企業や仕入先を含め、累計40万台のロボット導入需要、年間1兆円規模の設備更新需要を見込むトヨタ。中嶋裕樹副社長と専…",
    "code": "",
    "company": ""
   },
@@ -2224,6 +2487,20 @@
    "company": ""
   },
   {
+   "title": "【オンラインセミナー#34】国産ロボット基盤モデル開発に挑む　AIRoAが語るYUBI、データファクトリー、AIRoA-0",
+   "url": "https://robotstart.info/article/2026/12/15/382735.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-15T10:02+09:00",
+   "categories": [
+    "ai",
+    "robot"
+   ],
+   "summary": "国産ロボット基盤モデルの開発を担うAIロボット協会（AIRoA）。事務局長の岡田隆太朗氏を迎え、データ収集デバイス「YUBI」やデータファクトリーの取り組み、基盤モデル「AIRoA-0」の実力と課題、国産汎用ロボットの機体開発などを具体例と…",
+   "code": "",
+   "company": ""
+  },
+  {
    "title": "L.トーバルズ氏が開発者にアドバイス--「少なくとも冬休みはLLMを無視しよう」",
    "url": "https://japan.zdnet.com/article/35256352/",
    "source": "ZDNET Japan",
@@ -2233,6 +2510,21 @@
     "ai"
    ],
    "summary": "「Linux 7.4-rc7」はかなりの大規模なものとなっているが、クリスマスまでの正式リリースに向けて順調に進行しているという。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AVITA、クウェートのAlfaresiと業務提携 AIアバターとフィジカルAIの中東展開を図る",
+   "url": "https://robotstart.info/article/2026/12/15/382734.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-15T09:30+09:00",
+   "categories": [
+    "ai",
+    "robot",
+    "it"
+   ],
+   "summary": "アバターやAIを活用したサービスを手がけるAVITAは、UAEのドバイ支社を通じて、クウェートのシステムインテグレーターAlfaresi Software Solutionsと、AIアバターおよびフィジカルAIの中東展開に向けた協力覚書（M…",
    "code": "",
    "company": ""
   },
@@ -2382,19 +2674,6 @@
    "company": ""
   },
   {
-   "title": "私たちは思うほど個性的ではない？ AIクローンが突きつける問い",
-   "url": "https://www.technologyreview.jp/s/396193/the-ai-clone-economy/",
-   "source": "MIT Technology Review Japan",
-   "region": "jp",
-   "published": "2026-12-15T06:58+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "医師や消費者の「AIクローン」を作り、企業に有料で提供するスタートアップが急成長している。売り物は、一人ひとりの考え方の再現だ。だが一部の研究では、本人に話を聞かず、性別や職業などの基本情報だけを与えたAIでも、精度はさほど変わらなかった。",
-   "code": "",
-   "company": ""
-  },
-  {
    "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
    "source": "ITmedia NEWS",
@@ -2404,19 +2683,6 @@
     "ai"
    ],
    "summary": "OpenAIは、音声やテキストでMacをリアルタイム操作できる新機能「Skydive」を発表した。画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力することで、従来のスクリーンショット方式より最大26倍高速に応答する。同日から…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "医師の新しい副業、自分の「AIクローン」作りは3000ドル稼げる",
-   "url": "https://www.technologyreview.jp/s/396188/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "source": "MIT Technology Review Japan",
-   "region": "jp",
-   "published": "2026-12-15T06:48+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "製薬会社は、医師の処方の理由を探る市場調査に毎年数十億ドルを費やしている。そこで登場したのが、医師本人の代わりにそのAIクローンに聞き取りをするサービスだ。クローン作りに協力する腫瘍医は約3000ドルを得られるが、その答えが本人を忠実に再現…",
    "code": "",
    "company": ""
   },
