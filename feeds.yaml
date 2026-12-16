@@ -1,0 +1,208 @@
+# ネタ収集の巡回先
+# region: jp / global
+# max_items: 1フィードから取り込む最大件数（新しい順）
+# filter: true ならキーワードに一致した記事だけ残す（総合ニュース向け）
+#         false なら全件残す（AI・ロボット専門メディア向け）
+
+feeds:
+  # ---------- 日本 ----------
+  - name: ITmedia AI+
+    url: https://rss.itmedia.co.jp/rss/2.0/aiplus.xml
+    region: jp
+    filter: false
+  - name: ITmedia NEWS
+    url: https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml
+    region: jp
+    filter: true
+  - name: MONOist
+    url: https://rss.itmedia.co.jp/rss/2.0/monoist.xml
+    region: jp
+    filter: true
+  - name: Publickey
+    url: https://www.publickey1.jp/atom.xml
+    region: jp
+    filter: true
+  - name: 日経クロステック
+    url: https://xtech.nikkei.com/rss/index.rdf
+    region: jp
+    filter: true
+  - name: ロボスタ
+    url: https://robotstart.info/feed
+    region: jp
+    filter: false
+  - name: GIGAZINE
+    url: https://gigazine.net/news/rss_2.0/
+    region: jp
+    filter: true
+  - name: ASCII.jp
+    url: https://ascii.jp/rss.xml
+    region: jp
+    filter: true
+  - name: Impress Watch
+    url: https://www.watch.impress.co.jp/data/rss/1.0/ipw/feed.rdf
+    region: jp
+    filter: true
+  - name: PR TIMES
+    url: https://prtimes.jp/index.rdf
+    region: jp
+    filter: true
+  - name: ZDNET Japan
+    url: http://feed.japan.zdnet.com/rss/news/index.rdf
+    region: jp
+    filter: true
+  - name: "@IT"
+    # URL未確認。初回実行の「取得失敗」で確認する
+    url: https://rss.itmedia.co.jp/rss/2.0/ait.xml
+    region: jp
+    filter: true
+  - name: MIT Technology Review Japan
+    url: https://www.technologyreview.jp/feed/
+    region: jp
+    filter: true
+  - name: Sakana AI
+    url: https://sakana.ai/feed.xml
+    region: jp
+    filter: false
+  - name: JPCERT/CC
+    url: https://www.jpcert.or.jp/rss/jpcert.rdf
+    region: jp
+    filter: false
+
+  # ---------- 海外 ----------
+  - name: OpenAI News
+    url: https://openai.com/news/rss.xml
+    region: global
+    filter: false
+  - name: Google AI Blog
+    url: https://blog.google/technology/ai/rss/
+    region: global
+    filter: false
+  - name: NVIDIA Blog
+    url: https://blogs.nvidia.com/feed/
+    region: global
+    filter: true
+  - name: AWS What's New
+    url: https://aws.amazon.com/about-aws/whats-new/recent/feed/
+    region: global
+    filter: true
+    max_items: 40
+  - name: TechCrunch
+    url: https://techcrunch.com/feed/
+    region: global
+    filter: true
+  - name: IEEE Spectrum Robotics
+    url: https://spectrum.ieee.org/feeds/topic/robotics.rss
+    region: global
+    filter: false
+  - name: The Robot Report
+    url: https://www.therobotreport.com/feed/
+    region: global
+    filter: false
+  - name: Hacker News (200pt+)
+    url: https://hnrss.org/frontpage?points=200
+    region: global
+    filter: true
+
+# TDnet（適時開示）は collect.py 内で別処理。キーワードに一致した開示だけ拾う。
+# TDnet本体は robots.txt で自動取得禁止のため、非公式の TDnet WEB-API を使う。
+tdnet:
+  enabled: true
+  url: https://webapi.yanoshin.jp/webapi/tdnet/list/recent.json
+  limit: 1500
+
+# 分野判定とフィルタに使うキーワード（小文字で比較）
+keywords:
+  # watch: 特に追いたい企業。どのフィードでも一致すれば必ず残し、★を付ける
+  watch:
+    # Sakana AI
+    - sakana ai
+    - sakana
+    - サカナai
+    # Preferred Networks
+    - preferred networks
+    - プリファードネットワークス
+    - pfn
+    # ELYZA
+    - elyza
+    # Stockmark
+    - stockmark
+    - ストックマーク
+    # 上場AI企業（中小型）
+    - abeja
+    - pksha
+    - パークシャ
+    - heroz
+    - ヒーローズ
+    - ridge-i
+    - ユーザーローカル
+    # 自動運転・ロボット
+    - チューリング
+    - turing inc
+    - mujin
+    - telexistence
+    - テレイグジスタンス
+  ai:
+    - 生成ai
+    - 人工知能
+    - ai
+    - llm
+    - 大規模言語モデル
+    - エージェント
+    - chatgpt
+    - claude
+    - gemini
+    - openai
+    - anthropic
+    - mcp
+    - 機械学習
+    - ディープラーニング
+    - agent
+    - gpt
+    - copilot
+  robot:
+    - ロボット
+    - ヒューマノイド
+    - フィジカルai
+    - 自動運転
+    - ドローン
+    - 協働ロボ
+    - 搬送
+    - robot
+    - humanoid
+    - autonomous
+    - drone
+    - physical ai
+  it:
+    - クラウド
+    - saas
+    - dx
+    - セキュリティ
+    - 脆弱性
+    - 半導体
+    - データセンター
+    - デジタル庁
+    - ソフトウェア
+    - 業務提携
+    - 資本提携
+    - 実証実験
+    - cloud
+    - security
+    - vulnerability
+    - semiconductor
+    - chip
+    - data center
+    - kubernetes
+    - docker
+    - open source
+
+# 誤検出を避ける除外語（タイトルに含まれていたら捨てる）
+exclude:
+  - 人事異動
+  - 役員人事
+  - 自己株式
+  - 配当
+  - 株主優待
+  - 決算説明会
+  - 訂正
+  - deal of the day
+  - best deals
