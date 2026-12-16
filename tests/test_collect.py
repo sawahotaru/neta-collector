@@ -83,10 +83,10 @@ def routes():
         ])),
         "broken.example": FakeResp(status=500),
         "tdnet.example": FakeResp(js={"items": [
-            {"TDnet": {"pubdate": (NOW - timedelta(hours=2)).strftime("%Y-%m-%d %H:%M:%S"),
+            {"Tdnet": {"pubdate": (NOW - timedelta(hours=2)).strftime("%Y-%m-%d %H:%M:%S"),
                        "company_code": "39990", "company_name": "テスト工業",
                        "title": "生成AIを活用した新サービスに関するお知らせ",
-                       "document_url": "https://tdnet.example/a.pdf"}},
+                       "document_url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/a.pdf"}},
             {"TDnet": {"pubdate": (NOW - timedelta(hours=2)).strftime("%Y-%m-%d %H:%M:%S"),
                        "company_code": "13010", "company_name": "配当商事",
                        "title": "剰余金の配当に関するお知らせ",
@@ -123,6 +123,7 @@ class CollectTest(unittest.TestCase):
             self.assertEqual(len(td), 1)
             self.assertEqual(td[0]["code"], "3999")
             self.assertEqual(td[0]["categories"], ["ai"])
+            self.assertEqual(td[0]["url"], "https://www.release.tdnet.info/inbs/a.pdf")  # 中継URLを外す
             self.assertEqual(len(data["errors"]), 1)          # 落ちたフィードは記録のみ
             md = (Path(d) / "data" / "latest.md").read_text(encoding="utf-8")
             self.assertIn("[3999]", md)
