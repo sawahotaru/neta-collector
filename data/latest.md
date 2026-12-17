@@ -1,164 +1,98 @@
-# ネタ候補の素材 2026-12-17 04:39 JST
+# ネタ候補の素材 2026-12-17 10:30 JST
 
-収集: 212件（日本 169 / 海外 43）。ここには★とTDnetを優先し、出典ごとに最大4件を載せる。全件は latest.json
+収集: 63件（日本 51 / 海外 12）。ここには★とTDnetを優先し、出典ごとに最大4件を載せる。全件は latest.json
 
 ## 日本
-- ★日経グループの記事の無断利用でストックマークが謝罪 | 日経クロステック | ai | 12-16T15:00 | https://xtech.nikkei.com/atcl/nxt/news/24/03509/
-  - 日経BPと日本経済新聞社は2026年12月16日、「Aconnect」など生成AI（人工知能）サービスを手がけるストック
-- ★Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供 | ITmedia AI+ | ai | 12-15T13:43 | https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/
-  - Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。
-- 「IDC AI and Autonomy Forum 2026, Japan」に参加し、「AIを“使う組織”から、AIと“協働する組織”へ」をテーマに講演を行いました | PR TIMES | ai | 12-17T04:10 | https://prtimes.jp/main/html/rd/p/000000264.000005268.html
-  - [株式会社日立社会情報サービス] 株式会社日立社会情報サービス（以下、日立社会情報サービス）は、2026年10月15日に
-- Ahrefs、分析するツールから業務を任せられるツールへ。AI エージェント「Agent Desk」を提供開始 | PR TIMES | ai | 12-17T04:10 | https://prtimes.jp/main/html/rd/p/000000084.000157671.html
-  - [Ahrefs pte. ltd.] オールインワン・マーケティングツール「Ahrefs（エイチレフス）」を提供する A
-- アナウト株式会社 代表取締役 小林直が「第26回 Japan Venture Awards」科学技術政策担当大臣賞を受賞 | PR TIMES | ai | 12-17T04:10 | https://prtimes.jp/main/html/rd/p/000000021.000063564.html
-  - [アナウト株式会社] 外科手術において解剖構造をAIでリアルタイムに可視化する手術支援AIシステム「EUREKA α（ユ
-- 【船井総合研究所】インフレ格差・100億企業化・AIエージェント実装激変期の7つの重要時流を読み解く『2027年度“業種別”時流予測レポート』を公開 | PR TIMES | ai | 12-17T04:10 | https://prtimes.jp/main/html/rd/p/000000183.000054075.html
-  - [船井総合研究所] 中堅・中小企業を対象に専門コンサルタントを擁する経営コンサルティング会社の株式会社船井総合研究所（本
-- HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと | Publickey | it | 12-17T00:26 | https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html
-  - IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについ
-- AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能 | GIGAZINE | ai | 12-16T23:00 | https://gigazine.net/news/20261216-open-artifacts/
-  - AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサ
-- 国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている | GIGAZINE | ai | 12-16T22:00 | https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/
-  - 近年は世界的なAI需要の増加に伴い、AIのトレーニングや実行に使われるチップの価格が高騰しています。経済紙のBloomb
-- AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功 | GIGAZINE | ai/it | 12-16T20:00 | https://gigazine.net/news/20261216-ai-agent-graduated-college/
-  - OpenAIで働くソフトウェアエンジニアのライリー・ウォルツ氏が、「AIエージェントを使ってオンライン大学で準学士号を取
-- 約1kgの軽量ボディにAI機能を搭載！ Core Ultra 7搭載「ThinkBook 14x」が5万7200円引き | ASCII.jp | ai | 12-16T20:00 | https://ascii.jp/elem/000/004/461/4461495/?rss
-  - 約1.0kgの軽量ボディにCore Ultra 7とAI機能を搭載したLenovoの14型ノートPC。120Hzディスプ
-- 「AI企業に社員と同等の権限を持った独立監査者を設置する仕組み」を作るべくAnthropicが7個のポリシーを提言 | GIGAZINE | ai | 12-16T19:55 | https://gigazine.net/news/20261216-anthropic-policy-principles/
-  - AI企業・Anthropicは最も強力なAIモデルによる壊滅的なリスクに政府がどのように対処すべきかについて、2026年
-- 日本ラッド：当社クラウドサービス「アタボー５」における不正アクセスおよびランサムウェア侵入の発生報告 [4736] | TDnet | it | 12-16T19:30 | https://www.release.tdnet.info/inbs/140120261216597855.pdf
-- KDDIの5G“普及期”戦略　屋内・低遅延・AI | Impress Watch | ai | 12-16T18:36 | https://www.watch.impress.co.jp/docs/news/2165395.html
-  - KDDIは16日、普及期に入っているという5Gネットワークについて、これまでの取り組みを解説し、今後の方針を明らかにした
-- 曙ブレーキ：マザーサン グローバル インベストメンツ ビーブイによる曙ブレーキ工業株式会社に対する公開買付けの開始予定及び資本業務提携契約の締結に関するお知らせ [7238] | TDnet | it | 12-16T18:15 | https://www.release.tdnet.info/inbs/140120261216597964.pdf
-- グーグル、判定特化AI「Gemini Decision 2」　数百件の判定を瞬時に | Impress Watch | ai | 12-16T18:06 | https://www.watch.impress.co.jp/docs/news/2165405.html
-  - Googleは15日(米国時間)、判定に特化したAIモデル「Gemini Decision 2」を発表した。従来モデル「
-- “システムの都合”を優先した「伝わらない画面」をどう直す？　UI課題を60秒で診断する無料AIツール | @IT | ai | 12-16T17:30 | https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news048.html
-  - 自社のWebサイトやアプリケーションは、顧客にとって分かりやすいだろうか――。こうした悩みを抱える金融機関向けに、画面や
-- 家庭用ロボットMicroduckのゲームパッド接続手順を動画解説 Hugging Face傘下Pollen Robotics | ロボスタ | robot | 12-16T17:10 | https://robotstart.info/article/2026/12/16/382747.html
-  - Hugging Face傘下のPollen Roboticsは2026年12月15日、同社のロボット「Microduck
-- ドコモ、au、ソフトバンク、楽天の「5Gの速さ」に最大9倍の違い――通勤ラッシュ時に比較 | @IT | it | 12-16T17:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news069.html
-  - 外出先からオンライン会議やクラウドサービスを利用する機会が増える中、モバイル通信の速度や安定性は、企業のIT部門にとって
-- ESET、「2027年脅威予測」を発表--AI悪用や地政学リスクなど主要5分野を分析 | ZDNET Japan | ai | 12-16T16:55 | https://japan.zdnet.com/article/35256468/
-  - イーセットジャパンは、「ESET 2027年脅威予測」を発表した。自律的に動作するAIエージェントの普及や大規模化しやす
-- AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」 | ITmedia AI+ | ai | 12-16T16:00 | https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html
-  - 業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることが
-- STATION Ai、製造業向けフィジカルAIの検証拠点を名古屋市に開設 | MONOist | ai/robot | 12-16T16:00 | https://monoist.itmedia.co.jp/mn/articles/2612/16/news077.html
-  - STATION Aiは、製造業向けフィジカルAIのデータ収集／検証拠点「STATION Ai Data Foundry」
-- 中国・湖南大学で開催されるロボカップにZoomlionがヒューマノイド「Z01」とOS「RobotOps」を提供 | ロボスタ | robot | 12-16T16:00 | https://robotstart.info/article/2026/12/16/382746.html
-  - Zoomlion Heavy Industry Science & Technology（Zoomlion）は、2026
-- プレミアム会員限定【見逃し配信】国産セミヒューマノイド「ugo Nova」の全貌　松井CEOが語るフィジカルAI開発戦略と社会実装の最新動向 | ロボスタ | ai/robot | 12-16T15:49 | https://robotstart.info/article/2026/12/16/382745.html
-  - 本講演では、セミヒューマノイドや警備・巡回ロボットの社会実装でたくさんの実績があるugoの松井健CEOが、ロボット導入の
-- Wiz、エンドポイントやSaaS保護へ領域拡大--AIエージェント時代の360度防御へ | ZDNET Japan | ai/it | 12-16T15:07 | https://japan.zdnet.com/article/35256450/
-  - Wiz Cloud Japanは、日本市場におけるビジネスの最新動向とテクノロジートレンドに関する記者説明会を開催した。
-- カニエ・ウェストの妻、ビアンカ・センソリが自分そっくりの巨大ロボットを公開　約3m、25軸、本人の声で対話 | ロボスタ | robot | 12-16T14:31 | https://robotstart.info/article/2026/12/16/382744.html
-  - 米国の人気ラッパー、カニエ・ウェスト（Ye）氏の妻で、建築デザイナー、アーティストとして活動するビアンカ・センソリ（Bi
-- 熱膨張率の測定精度が約2倍の熱機械分析装置　半導体後工程高機能材など向け | MONOist | it | 12-16T14:00 | https://monoist.itmedia.co.jp/mn/articles/2612/16/news068.html
-  - 日立ハイテクアナリシスは、熱膨張率の測定精度を従来比約2倍に高めた熱機械分析装置「NEXTA TMAシリーズ」を国内外向
-- NTN、ERP刷新にあわせてデータ基盤を整備--「SAP Business Data Cloud」に移行 | ZDNET Japan | ai/it | 12-16T14:00 | https://japan.zdnet.com/article/35256449/
-  - NTNはERP刷新にあわせて、「SAP Business Warehouse」から「SAP Business Data 
-- 1200億円投資、InP基板生産能力10倍へ | MONOist | ai/it | 12-16T13:30 | https://monoist.itmedia.co.jp/mn/articles/2612/16/news078.html
-  - AIデータセンター需要の急拡大を受け、JX金属が動いた。「インジウムリン（InP）基板」の増産に向け、総額1200億円の
-- グーグル、“創造的な試行錯誤”ができる楽曲生成AI「Lyria 4」 | Impress Watch | ai | 12-16T13:14 | https://www.watch.impress.co.jp/docs/news/2165262.html
-  - Googleは15日(米国時間)、共同作業にフォーカスしたという楽曲生成AIの最新版「Lyria 4」を発表した。Goo
-- OpenAI、「dots」専用メールがPlusにも　第三者へのメール送信も | Impress Watch | ai | 12-16T13:02 | https://www.watch.impress.co.jp/docs/news/2165259.html
-  - OpenAIは16日、ChatGPTのAIエージェント「dots」に専用のメールアドレスを付与できる「dotmail」の
-- 「量子コンピュータの実用化を待てばいい」では手遅れに？　PQCへの移行を急ぐ理由 | @IT | ai | 12-16T13:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news037.html
-  - チェックポイントは、耐量子計算機暗号（PQC）への移行を巡る最新状況と、企業が取るべき6つのステップを公開した。AIによ
-- AI駆動開発で最も希少な資源は“人の注意力”　数億行のWindows/Azureコード移行の裏側をMicrosoftが明かす | @IT | ai | 12-16T12:45 | https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news047.html
-  - Microsoftは、AIエージェントを使って「Windows」や「Azure」などの大規模なコードベースを移行、モダナ
-- ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善 | ITmedia AI+ | ai | 12-16T12:29 | https://www.itmedia.co.jp/news/article/2612/16/2000004074/
-  - OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供する
-- プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？ | ITmedia NEWS | ai | 12-16T12:01 | https://www.itmedia.co.jp/news/article/2612/16/2000004051/
-  - プログラミング未経験の税理士がAIで記帳ツールを約1カ月で自作した。稼働後は不具合が相次ぎ、7月だけで修正や改善に約10
-- AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？ | ITmedia AI+ | ai/robot | 12-16T12:00 | https://www.itmedia.co.jp/news/article/2612/16/2000003915/
-  - 米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of 
-- セキュリティ対策で通販サイト閉店→全面刷新へ　ホームセンターのDCM「現行システムは老朽化」 | ITmedia NEWS | it | 12-16T11:28 | https://www.itmedia.co.jp/news/article/2612/16/2000004071/
-  - 「現行システムの老朽化および将来的なセキュリティ基準のさらなる高度化に対応する」ため、新サイトに刷新する。
-- Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 | ITmedia AI+ | ai | 12-16T11:22 | https://www.itmedia.co.jp/news/article/2612/16/2000004070/
-  - Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「compu
-- BIMモデル作成時間を80％削減／2nm半導体「使える」へ | MONOist | it | 12-16T10:30 | https://monoist.itmedia.co.jp/mn/articles/2612/16/news063.html
-  - 2026年12月16日に公開されたMONOistの新着記事をピックアップしてお届けします。
-- OpenAI、新AIエージェント「Skydive」を発表--実用化には課題も | ZDNET Japan | ai | 12-16T09:36 | https://japan.zdnet.com/article/35256434/
-  - OpenAIが、音声による指示でコンピューターを操作できる新AIエージェント「Skydive」を発表した。しかし、高額な
-- Weekly Report: Sambaに複数の脆弱性 | JPCERT/CC | it | 12-16T09:09 | https://www.jpcert.or.jp/wr/2026/wr261216.html#1
-  - Sambaに複数の脆弱性
-- Weekly Report: MongoDBに複数の脆弱性 | JPCERT/CC | it | 12-16T09:09 | https://www.jpcert.or.jp/wr/2026/wr261216.html#2
-  - MongoDBに複数の脆弱性
-- Weekly Report: PaperCut NG/MFに複数の脆弱性 | JPCERT/CC | it | 12-16T09:09 | https://www.jpcert.or.jp/wr/2026/wr261216.html#3
-  - PaperCut NG/MFに複数の脆弱性
-- Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性 | JPCERT/CC | it | 12-16T09:09 | https://www.jpcert.or.jp/wr/2026/wr261216.html#4
-  - Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性
-- SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害　認証情報悪用され社内ファイル名流出 | ITmedia NEWS | it | 12-16T08:39 | https://www.itmedia.co.jp/news/article/2612/16/2000004065/
-  - 流出したファイル名には、コロプラの従業員の氏名など146件が含まれていた。
-- トレンドマイクロ、パートナー向けサイトのパスワード漏洩　.NET Framework脆弱性「NemesIIS」悪用され | ITmedia NEWS | it | 12-16T06:55 | https://www.itmedia.co.jp/news/article/2612/16/2000004061/
-  - 件数など詳細は非公表。「攻撃の試み、早い段階で検知し封じ込めた」ともアピールしている。
-- 情報公開文書の黒塗りをAIが支援、伊賀市がオンプレミス型で業務効率化 | 日経クロステック | ai | 12-16T05:00 | https://xtech.nikkei.com/atcl/nxt/column/18/00001/12228/
-  - 三重県伊賀市はFIXERのオンプレミス型デスクトップAI（人工知能）サーバー「Sovereign GaiXer（ソブリン
-- Excelの定型作業をCopilotで「スキル」に、別のブックで繰り返し使う | 日経クロステック | ai | 12-16T05:00 | https://xtech.nikkei.com/atcl/nxt/column/18/01787/121500235/
-  - ExcelのCopilotには、操作を記録して再利用可能な「スキル」にする機能がある。データをテーブルに変換し、書式や計
-- 熟練の知を生かす現場AI　ソフトバンクは基地局、JR東日本は鉄道保守に | 日経クロステック | ai | 12-16T05:00 | https://xtech.nikkei.com/atcl/nxt/column/18/03855/121400001/
-  - 特定の産業や業務に特化させた「バーティカルAI（人工知能）」の活用が、日本企業の間で広がり始めた。製造業や社会インフラ、
-- AIに引用される文章術、重視すべき3つの工夫 | 日経クロステック | ai | 12-16T05:00 | https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400003/
-  - 検索サービスの変遷から、AIOを構成する主要な4つの施策、そして施策の効果測定方法までを書いた書籍の一部を転載します。本
-- 日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想 | Publickey | it | 12-16T00:08 | https://www.publickey1.jp/blog/26/202964000itr.html
-  - 調査会社のアイ・ティ・アールは、日本国内のソフトウェアおよびクラウドサービス市場に関する予測を発表しました。 発表による
-- Ｇ－ミンカブ：株式会社NTTデータとの資本業務提携の開始、株式の売出しの完了並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ（開示事項の経過） [4436] | TDnet | it | 12-15T15:30 | https://www.release.tdnet.info/inbs/140120261215597108.pdf
-- アトラエ：当社連結子会社MICOTHによるAIエージェントβ版の利用企業募集開始に関するお知らせ [6194] | TDnet | ai | 12-15T15:00 | https://www.release.tdnet.info/inbs/140120261215596917.pdf
+- Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応 | ITmedia AI+ | ai | 12-17T10:20 | https://www.itmedia.co.jp/news/article/2612/17/2000004107/
+  - Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「M
+- ボットトラフィックが2026年に急増--全トラフィックの約6割に | ZDNET Japan | ai | 12-17T10:15 | https://japan.zdnet.com/article/35256507/
+  - Cloudflareの2026年年末レポートによると、ウェブへのリクエストの約60％をボットが占めたという。AIトレーニ
+- 米4州がAI開発大手を提訴　第三者による安全確認まで開発停止を求める | ASCII.jp | ai | 12-17T10:00 | https://ascii.jp/elem/000/004/461/4461729/?rss
+  - 米ロードアイランド州など4州は12月16日、OpenAI、Anthropic、Google、MetaなどのAI開発企業の
+- 日立の「CD＆SO」が語る「ソブリンAIの生かし方」とは | ZDNET Japan | ai/it | 12-17T10:00 | https://japan.zdnet.com/article/35256479/
+  - 日立製作所の執行役常務で「最高デジタル＆セキュリティ責任者」を務める藤森聡子氏が、日立グループでの「ソブリンAIの生かし
+- PR： レッドハットの研修で磨く、野村総合研究所・若手テクニカルエンジニアの基礎力 | @IT | ai/it | 12-17T10:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news001.html
+  - クラウドやAIが当たり前になった今こそ、基礎を徹底する――。NRIはIT基盤サービス部門の新人研修で、10年以上にわたり
+- PHPに重大な脆弱性、17日夜に修正版公開へ　影響は特定の環境で | ASCII.jp | it | 12-17T09:55 | https://ascii.jp/elem/000/004/461/4461723/?rss
+  - PHPのセキュリティーチームは12月16日付で、セキュリティー修正版を日本時間12月17日午後11時から11時30分の間
+- グーグル、セキュリティモデル「Gemini Titanium」を公開--より厳格なアクセス権限 | ZDNET Japan | ai/it | 12-17T09:06 | https://japan.zdnet.com/article/35256500/
+  - DeepMindの研究者らは、グーグルが採用する再帰的な自己改善についてもさらに詳しく語った。
+- Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル | ITmedia AI+ | ai | 12-17T09:05 | https://www.itmedia.co.jp/news/article/2612/17/2000004104/
+  - Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini L
+- 中国Lumos Robotics、ドバイで開催されたGITEX GLOBAL 2026でヒューマノイドを披露 Hyperhandsとの戦略提携も発表 | ロボスタ | robot | 12-17T09:00 | https://robotstart.info/article/2026/12/17/382748.html
+  - Lumos Roboticsは、ドバイで開催されたGITEX GLOBAL 2026に出展した。
+- 【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】 | GIGAZINE | ai | 12-17T09:00 | https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/
+  - 高機能で動画・画像編集などのクリエイティブ作業に役立つ多機能AIツールが格安でゲットできる上に、ハズレなしで「Ninte
+- AIはスキルギャップを縮小すると同時に拡大。AI時代に向けた人材育成が重要な要素 | ASCII.jp | ai/it | 12-17T09:00 | https://ascii.jp/elem/000/004/460/4460477/?rss
+  - AIはサイバーセキュリティスキルのギャップを解消しているわけではありません。AIはそれを変革しつつあります。
+- アンソロピック、用途に適したモデルを自動選択する「モデルルーター(Auto)」 | Impress Watch | ai | 12-17T09:00 | https://www.watch.impress.co.jp/docs/news/2165475.html
+  - Anthropicは14日(米国時間)、タスクに応じて最適なモデルを自動で選択する「モデルルーター(Auto)」を、Cl
+- 5万台超を防御するも「1台」突破で大惨事　トレンドマイクロ、IIS脆弱性で情報漏えい | @IT | it | 12-17T09:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news031.html
+  - トレンドマイクロは、Microsoft IISの脆弱性「NemesIIS」を悪用した攻撃により、顧客情報の一部が漏えいし
+- 【IoT対応】【スマートホーム】【ロボティクス】空気環境を数値で捉える！スマートホームやフィジカルAI時代の環境センシングを支える「Gravity：SFA40 HCHOセンサー（SEN0661）」 | PR TIMES | ai/robot | 12-17T08:50 | https://prtimes.jp/main/html/rd/p/000000084.000192361.html
+  - [アスメック株式会社] [画像1: https://prcdn.freetls.fastly.net/release_i
+- 手のひらサイズに、最大157 TOPSのAI演算性能。Aetina「Miniシリーズ」が、エッジAIの現場実装を加速する | PR TIMES | ai | 12-17T08:50 | https://prtimes.jp/main/html/rd/p/000000011.000195326.html
+  - [シリコンデバイス株式会社] [画像1: https://prcdn.freetls.fastly.net/releas
+- Google Japan Official Geminiアドバイザーの茶圓将裕氏が、費用対効果を高めるAIの「正しい導入順序」を特別講演＜イプロスAI 2027 冬・1/29・聴講無料＞ | PR TIMES | ai | 12-17T08:40 | https://prtimes.jp/main/html/rd/p/000000262.000001332.html
+  - [株式会社イプロス] AIの進化は速く、半年前の常識が通用しなくなっています。AIエージェントへの関心が高まるなか、何か
+- Hajimari、AI・テクノロジーと組織カルチャーの発信を強化。Strategic Marketing Advisorに、元Googleの山岸義郎氏が就任 | PR TIMES | ai | 12-17T08:30 | https://prtimes.jp/main/html/rd/p/000000349.000031819.html
+  - [株式会社Hajimari] フリーランスと企業を繋ぐマッチングサービスを中心に展開する株式会社Hajimari（本社：
+- ARTEX、早速ASP.NETの脆弱性を悪用　Microsoftが提言する3つの対処法 | @IT | ai/it | 12-17T08:15 | https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news019.html
+  - Microsoftは、AIエージェント型攻撃フレームワーク「ARTEX」による「ASP.NET」や「IIS」の脆弱性悪用
+- AIは税理士事務所の仕事を奪うのか？　業務システムを自作した税理士の答え | ITmedia NEWS | ai/it | 12-17T08:10 | https://www.itmedia.co.jp/news/article/2612/17/2000004083/
+  - プログラミング未経験の税理士がAIで記帳システムを自作し、市販の仕訳サービスの契約を縮小した。事務所は今も職員の募集を続
+- “ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか | ITmedia AI+ | ai/it | 12-17T08:00 | https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html
+  - AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフト
+- スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測　ウェザーニューズの開発者が語る、精度向上の難しさと工夫 | ITmedia AI+ | ai | 12-17T08:00 | https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/
+  - スパコンでも難しい“目先”の気象予測。その壁に、AIで突破口が開きつつある。物理モデルが使えない領域で、AIはなぜ降雨を
+- 「ネットワーク増強＝帯域幅を広げる」の時代はもう終わり？　どう変わるのか | @IT | ai/it | 12-17T08:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news027.html
+  - AIエージェントの普及によって、企業ネットワークの設計における従来の常識が通用しなくなりつつあるとIDCは指摘する。同社
+- タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委の指導で判明 | ITmedia NEWS | it | 12-17T07:41 | https://www.itmedia.co.jp/news/article/2612/17/2000004102/
+  - システムのWebサーバで利用していたフレームワークの脆弱性を悪用された。2022年ごろからこの脆弱性を把握していたが、脆
+- ニデック、好調な本業と晴れぬ霧　なぜ続く「監査意見不表明」 | MONOist | ai | 12-17T07:30 | https://monoist.itmedia.co.jp/mn/articles/2612/17/news043.html
+  - ニデックが、当初の予定より1カ月遅れとなる2027年3月期中間期の決算を発表した。AI需要を追い風に通期業績見通しを上方
+- Google、学校や保護者が検索の「AIモード」をオフ可能に　FTCと10億ドルで和解 | ITmedia NEWS | ai | 12-17T07:28 | https://www.itmedia.co.jp/news/article/2612/17/2000004101/
+  - Googleは、世界のK-12の学校管理者や保護者が、「AIによる概要」「AIモード」「Googleレンズ」を省いたGo
+- 足の動きを知り、支援する――身体の理解から靴型歩行支援デバイスの開発へ | MONOist | robot | 12-17T07:00 | https://monoist.itmedia.co.jp/mn/articles/2612/17/news003.html
+  - 連載「人を理解することから始めるモノづくり」では、人の身体や動き、生活への理解を出発点に、医療／福祉分野におけるロボット
+- ローカルでDeepSeek-R1を利用　Ollamaで動作環境を構築 | 日経クロステック | ai | 12-17T07:00 | https://xtech.nikkei.com/atcl/nxt/mag/nc/18/063000557/120900007/
+  - DeepSeek-R1は、手元のパソコン環境（ローカル環境）で動かせる。LLMをローカル環境で動作させるソフトウエアを使
+- 専門書籍や公的資料をAIで横断検索、根拠を確認できるサービス | ASCII.jp | ai | 12-17T07:00 | https://ascii.jp/elem/000/004/461/4461213/?rss
+  - 株式会社Kaguyaは12月8日、税務・会計実務者向けのAIリサーチサービス「Okina 税務リサーチ」の正式版を公開し
+- AIリーダーの62％、投資家へのROI開示に消極的--Dataiku調査 | ZDNET Japan | ai | 12-17T07:00 | https://japan.zdnet.com/article/35256440/
+  - 2026年、AIは生産性を向上させた。しかし、多くの企業は自社のAIエージェントが何をしているのか、その費用がいくらなの
+- 遠隔自動運転の通信遅延問題を確率制御理論で解決、京大と三菱電機が実証 | MONOist | robot | 12-17T06:00 | https://monoist.itmedia.co.jp/mn/articles/2612/17/news045.html
+  - 京都大学大学院工学研究科 准教授 細江陽平氏らの研究グループと三菱電機は、遠隔地から無線通信を介して高精度かつ安全な自動
+- NVIDIAのGeForceとAMDのRadeonの間でVRAMの直接共有ができる「VRAMShare」 | GIGAZINE | it | 12-17T06:00 | https://gigazine.net/news/20261217-vramshare/
+  - VRAMShareはNVIDIAおよびAMDのGPU間でVRAMを直接共有できるようにするソフトウェアです。CUDA P
+- 最高峰はまだ先にある、「AIの高尾山問題」は日本の試金石 | 日経クロステック | ai | 12-17T05:00 | https://xtech.nikkei.com/atcl/nxt/column/18/00166/121400214/
+  - 「『なのか』と問う人が日本を壊す」。ここ数年の間に聞いた中で最も印象に残っている言葉である。「なのか問題」の提唱者が今度
+- 家事から警備へロボットが「転職」　新興ugo、二足歩行より上半身重視 | 日経クロステック | robot | 12-17T05:00 | https://xtech.nikkei.com/atcl/nxt/column/18/03688/120800020/
+  - 「二足歩行はコストが高い。優先すべきは上半身だ」――。ロボット開発スタートアップ、ugo（ユーゴー、東京・千代田）最高経
+- AIに推される土台を固める　散らばった情報を束ねる「sameAs」とは | 日経クロステック | ai | 12-17T05:00 | https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400004/
+  - 検索サービスの変遷から、AIOを構成する主要な4つの施策、そして施策の効果測定方法までを書いた書籍の一部を転載します。第
 
 ## 海外
-- Cyera, a cybersecurity startup focused on agent safety, raises $1B | TechCrunch | ai | 12-17T04:13 | https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/
-  - Cyera, which sells a software platform designed to help comp
-- Cognition acquires Zellic, its second cyber acquisition in as many months | TechCrunch | ai | 12-17T03:00 | https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/
-  - The maker of the AI coding agent Devin has acquired another 
-- Google will let schools switch off AI in Search after $1B FTC settlement | TechCrunch | ai | 12-17T02:39 | https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
-  - Google previously claimed that AI and Search were too deeply
-- Allstate has been attacked almost continuously by AI tools | Hacker News (200pt+) | ai | 12-17T01:22 | https://www.allstate.com/serviceupdate
-  - Article URL: https://www.allstate.com/serviceupdate Comments
-- Advancing frontier cyber defense with Gemini Titanium | Google AI Blog | ai | 12-17T01:00 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
-  - Gemini Titanium logo on a metallic blue background
-- Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT | The Robot Report | robot | 12-17T01:00 | https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/
-  - Right now, AGIBOT and PIA Automation are working to reduce p
-- Google to pay $1B, let schools opt out of AI mode in FTC settlement | Hacker News (200pt+) | ai | 12-17T00:54 | https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/
-  - Article URL: https://www.reuters.com/business/google-pay-1-b
-- Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer | TechCrunch | ai | 12-17T00:43 | https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/
-  - The $499.99 smart display combines shared calendars and task
-- Opensky – Open-source alternative to OpenAI Skydive | Hacker News (200pt+) | ai | 12-17T00:19 | https://github.com/saadkamal/opensky
-  - Article URL: https://github.com/saadkamal/opensky Comments U
-- Ping-Pong Robot Is a Breakthrough for Humanoids | IEEE Spectrum Robotics | robot | 12-17T00:00 | https://spectrum.ieee.org/ping-pong-humanoid-robot
-  - The first humanoid robot that plays table tennis relying sol
-- AWS Security Hub now includes core capabilities at no additional charge | AWS What's New | it | 12-16T23:00 | https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/
-  - AWS Security Hub now offers a core set of capabilities at no
-- Volumetric clouds in WebGL 2, rendered in real time in the browser | Hacker News (200pt+) | it | 12-16T19:14 | https://cloud-lab-lovis.vercel.app
-  - Article URL: https://cloud-lab-lovis.vercel.app Comments URL
-- Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud | AWS What's New | it | 12-16T14:01 | https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/
-  - DynamoDB caching with Amazon ElastiCache Serverless for Valk
-- How Deutsche Telekom turns conversation into connection | OpenAI News | ai | 12-16T09:00 | https://openai.com/business/customer-stories/deutsche-telekom-iaw
-  - Discover how Deutsche Telekom uses OpenAI models and Codex t
-- How Brex is testing Daybreak to speed up security reviews | OpenAI News | it | 12-16T09:00 | https://openai.com/business/customer-stories/brex-daybreak-security-reviews
-  - Brex is testing Daybreak in application security. Its Head o
-- Human delivery drivers are showing Spot the way | The Robot Report | - | 12-16T06:08 | https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/
-  - Nearly a decade after its first delivery experiments, Boston
-- Amazon Connect Customer now provides APIs to manage agent time-off requests and balances | AWS What's New | ai | 12-16T04:16 | https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/
-  - Amazon Connect Customer now provides APIs to manage agent ti
-- Amazon Connect Customer now provides an event stream for agent time-off events | AWS What's New | ai | 12-16T04:04 | https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/
-  - Amazon Connect Customer now provides an event stream for age
-- Dynamic Weird Machine Programming | OpenAI News | ai/it | 12-16T03:00 | https://openai.com/index/dynamic-weird-machine-programming
-  - OpenAI used GPT-6 Cyber and dynamic weird machine programmin
-- The judgement bubble | OpenAI News | - | 12-16T03:00 | https://openai.com/index/the-judgement-bubble
-  - Hemanth Asirvatham and Elliott Mokski explore why the cost o
-- A more helpful creative agent in Google Flow | Google AI Blog | ai | 12-16T03:00 | https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
-  - a video showing the flow launch film
-- ABB wants AI developers to put its robots to work | The Robot Report | ai | 12-16T02:51 | https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/
-  - OmniCore RobotDriver lets developers use C++, Python, and RO
-- How Gemini 4 is helping scientists accelerate their research | Google AI Blog | ai | 12-16T02:30 | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
-  - Abstract 3D digital art featuring a complex composition of t
-- How scientists really use AI, according to new data | Google AI Blog | ai | 12-16T00:00 | https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/
-  - Dark blue graphic with a glowing mesh of connected dots and 
-- From trailer to pallet, Pixmo robots pull double duty at Saddle Creek | The Robot Report | - | 12-15T23:00 | https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/
-  - At Saddle Creek’s facility, identical mobile manipulators ar
-- How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors | IEEE Spectrum Robotics | ai | 12-15T18:00 | https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
-  - This article is brought to you by TARSBOT . For the past few
+- Meta’s Muse can now make images and videos, so brace for holiday AI slop | TechCrunch | ai | 12-17T10:09 | https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/
+  - Users of Meta's Muse agent can now generate images and video
+- Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive | TechCrunch | ai | 12-17T09:21 | https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+  - Sworn statements from former OpenAI and Anthropic researcher
+- Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue | The Robot Report | - | 12-17T08:35 | https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/
+  - Agility Robotics signed eight new customer facility deployme
+- I don't want your goddamn Claude output | Hacker News (200pt+) | ai | 12-17T08:28 | https://news.ycombinator.com/item?id=50927814
+  - Jesus H Christ the number of people bombarding me with walls
+- State AGs say they don’t need new laws to rein in frontier AI | TechCrunch | ai | 12-17T05:48 | https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/
+  - Four state attorneys general are invoking longstanding negli
+- UC Berkeley professor launches platform to help academics protect and publish their work in the AI age | TechCrunch | ai | 12-17T05:40 | https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/
+  - Astronomy professor Josh Bloom has built an AI-friendly plat
+- The best of times, the worst of times: robotics investing in 2026 | The Robot Report | - | 12-17T05:37 | https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/
+  - Robotics investment hits a record $60B in 2026 via mega-roun
+- Gemini Live 1 and Gemini Live Duplex 1 | Hacker News (200pt+) | ai | 12-17T05:07 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+  - Article URL: https://blog.google/innovation-and-ai/models-an
+- Redis confirms breach: 8.4 MB of backups from 26 customer databases taken | Hacker News (200pt+) | it | 12-17T03:45 | https://redis.io/blog/security-incident-redis-development-systems-122026/
+  - Article URL: https://redis.io/blog/security-incident-redis-d
+- Amazon ElastiCache now supports Valkey 9.2 | AWS What's New | it | 12-17T02:00 | https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/
+  - Amazon ElastiCache now supports Valkey 9.2, bringing the lat
+- AI undermines decades of research on effective problem solving | Hacker News (200pt+) | ai | 12-17T01:23 | https://www.fast.ai/posts/2026-12-09-problem-finding/
+  - Article URL: https://www.fast.ai/posts/2026-12-09-problem-fi
 
-## 取得失敗
-- MIT Technology Review Japan: ReadTimeout: HTTPSConnectionPool(host='www.technologyreview.jp', port=443): Read timed out. (read timeout=20)
