@@ -1,142 +1,135 @@
-# ネタ候補の素材 2026-12-22 11:17 JST
+# ネタ候補の素材 2026-12-23 09:37 JST
 
-収集: 171件（日本 140 / 海外 31）。ここには★とTDnetを優先し、出典ごとに最大4件を載せる。全件は latest.json
+収集: 142件（日本 126 / 海外 16）。ここには★とTDnetを優先し、出典ごとに最大4件を載せる。全件は latest.json
 
 ## 日本
-- OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始 | GIGAZINE | ai | 12-22T11:14 | https://gigazine.net/news/20261222-openai-voyager-gpt-ada/
-  - OpenAIが、企業や研究機関をAIの最前線へとつなぐ新しいプログラム「OpenAI Voyager」を発表しました。こ
-- HPEの2027年度方針は「Agentic Enterprise」― 人とAIの協働を支える“自律型IT基盤”へ | ASCII.jp | ai | 12-22T11:00 | https://ascii.jp/elem/000/004/462/4462626/?rss
-  - 日本ヒューレット・パッカード（HPE）は、2027会計年度（2026年11月～2027年10月期）の事業方針説明会を開催
-- 「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場 | GIGAZINE | ai | 12-22T10:56 | https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6/
-  - Anthropicが新たなAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」を2026
-- 三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも | ITmedia NEWS | it | 12-22T10:39 | https://www.itmedia.co.jp/news/article/2612/22/2000004274/
-  - 古いiOSの脆弱性を狙った端末乗っ取り事案をめぐっては、三井住友銀行が21日、対策として銀行アプリのサポート対象をiOS
-- 最近、流行りのMetaのAIエージェント「Muse」って何？ | ITmedia AI+ | ai | 12-22T10:38 | https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/
-  - 最近、SNSを中心に話題になっているMetaのAIエージェント「Muse」。指示するだけで情報収集やメール送信、外部サー
-- OpenAIがサイバー攻撃対策AI「GPT-6.2 Cyber」を発表、ソースコード非公開のコンパイル済みバイナリに対しても攻撃を実行して脆弱性を特定可能 | GIGAZINE | ai/it | 12-22T10:37 | https://gigazine.net/news/20261222-openai-gpt-6-2-cyber/
-  - OpenAIがサイバー攻撃対策に特化したAIモデル「GPT-6.2 Cyber」を現地時間の2026年12月21日に発表
-- Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行 | ITmedia AI+ | ai | 12-22T10:31 | https://www.itmedia.co.jp/news/article/2612/22/2000004273/
-  - Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Mu
-- 「学習する企業」づくりに挑む匠技研工業／AIエージェント時代のSaaSとMES | MONOist | ai/it | 12-22T10:30 | https://monoist.itmedia.co.jp/mn/articles/2612/22/news066.html
-  - 2026年12月22日に公開されたMONOistの新着記事をピックアップしてお届けします。
-- Datachain、量子コンピューティング・AI時代を見据えた暗号技術の移行方針を策定。2027年4～6月に第一段階の対策実装を目指す | PR TIMES | ai | 12-22T10:15 | https://prtimes.jp/main/html/rd/p/000000377.000014788.html
-  - [株式会社Speee] ブロックチェーン技術を活用した次世代の金融・決済インフラの構築に取り組む株式会社Datachai
-- シノプス、オークワで『AI需要予測×自動納品』の実証実験を開始 | PR TIMES | ai/it | 12-22T10:15 | https://prtimes.jp/main/html/rd/p/000000054.000103807.html
-  - [株式会社シノプス] 株式会社シノプス（本社：大阪府豊中市、代表取締役社長：岡本 数彦、以下「当社」）は、株式会社オーク
-- Anthropic、「Opus 5.6」と「Sonnet 5.6」をリリース--安全策を強化 | ZDNET Japan | ai | 12-22T10:14 | https://japan.zdnet.com/article/35256765/
-  - Anthropicは、新たなAIモデル「Claude Opus 5.6」と「Claude Sonnet 5.6」をリリー
-- 会社で使っていいAI、ダメなAI　漫画「1週間後に生成AIで恥をかく新入社員」【残り6日】 | ITmedia NEWS | ai | 12-22T10:08 | https://www.itmedia.co.jp/news/article/2612/22/2000004264/
+- ★「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか | Sakana AI | ai | 12-23T00:00 | /dena-marlin/
+- 非営利団体のEFF、AI要約をブロックする無償の拡張機能「Just the Links」を公開 | ZDNET Japan | ai | 12-23T09:36 | https://japan.zdnet.com/article/35256835/
+  - 電子フロンティア財団が提供する新しい拡張機能は、主要なブラウザーで検索結果に表示されるAI要約をブロックしてくれる。
+- シーメンスの産業セキュリティ技術とベリサーブの品質保証の知見を結集、製造業のサイバーセキュリティ強化を支援 | PR TIMES | it | 12-23T09:10 | https://prtimes.jp/main/html/rd/p/000000125.000048768.html
+  - [株式会社ベリサーブ] ソフトウェアの品質向上支援サービスを提供する株式会社ベリサーブ（本社：東京都千代田区、代表取締役
+- Weekly Report: 複数のSonicWall製品に脆弱性 | JPCERT/CC | it | 12-23T09:10 | https://www.jpcert.or.jp/wr/2026/wr261223.html#2
+  - 複数のSonicWall製品に脆弱性
+- Weekly Report: ServiceNow AI Platformに複数の脆弱性 | JPCERT/CC | ai/it | 12-23T09:10 | https://www.jpcert.or.jp/wr/2026/wr261223.html#3
+  - ServiceNow AI Platformに複数の脆弱性
+- Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性 | JPCERT/CC | it | 12-23T09:10 | https://www.jpcert.or.jp/wr/2026/wr261223.html#4
+  - WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性
+- Weekly Report: ヤマハ製無線LANアクセスポイントに複数の脆弱性 | JPCERT/CC | it | 12-23T09:10 | https://www.jpcert.or.jp/wr/2026/wr261223.html#5
+  - ヤマハ製無線LANアクセスポイントに複数の脆弱性
+- 富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？ | ITmedia AI+ | ai | 12-23T09:00 | https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html
+  - 人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格
+- 「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ | ITmedia AI+ | ai | 12-23T09:00 | https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/
+  - Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。
+- 船舶の“クルーズコントロール”を可能にする最新技術の仕組み、AI連携も進む | MONOist | ai | 12-23T09:00 | https://monoist.itmedia.co.jp/mn/articles/2612/23/news021.html
+  - 自動車で速度を維持して走行する“クルーズコントロール”と同じ機能を大型商船に実装する技術の実用化が進んでいる。海洋産業の
+- 家族型ロボットLOVOTを連れて観覧車などに乗れるイベント　東京ドームシティで2/1から1週間開催 | ロボスタ | robot | 12-23T09:00 | https://robotstart.info/article/2026/12/23/382770.html
+  - GROOVE Xは、2027年2月1日から7日までの1週間、東京ドームシティ アトラクションズで家族型ロボット「LOVO
+- 人類最後の９つの点 ━━ Googleの右上にある9つの点が便利なのでブックマークもそうしてみた | ASCII.jp | ai | 12-23T09:00 | https://ascii.jp/elem/000/004/463/4463389/?rss
+  - 人類が最後まで手放してはいけない操作は、プログラミングでも文章作成でもなくクリックかもしれない。AIが仕事を肩代わりする
+- アジャイルなフレームワーク更新で最新の脅威に対処するMITRE ATT&CKアップデート | ASCII.jp | it | 12-23T09:00 | https://ascii.jp/elem/000/004/462/4462622/?rss
+  - 長年にわたり、サイバーセキュリティコミュニティはATT&CKのメジャーアップデートを年2回という予測可能なサイクルに依存
+- フィジカルAIで医療現場の課題解決へ。倉敷中央病院 臨床医学研究所が「ロボティクス開発室」を新設、ロボット技術の研究開発・院内実装を推進 | PR TIMES | ai/robot | 12-23T08:40 | https://prtimes.jp/main/html/rd/p/000000011.000126501.html
+  - [公益財団法人 大原記念倉敷中央医療機構 臨床医学研究所] 公益財団法人大原記念倉敷中央医療機構 倉敷中央病院 臨床医学
+- 革新的なサイバーセキュリティ技術を開拓するコンテスト「NEDO Challenge, Cybersecurity Innovation」の公募を開始しました | PR TIMES | it | 12-23T08:40 | https://prtimes.jp/main/html/rd/p/000000348.000135644.html
+  - [NEDO] NEDOは技術課題や社会課題の解決に資する多様なシーズ・解決策をコンテスト形式による懸賞金型の研究開発方式
+- AIで社会主義、音もなく沈む中国経済、FRB議長は正しいか、次のキーパーソンは？など2027年の世界を読み解く『ISSUES 2027』ニューズウィーク日本版12/29・1/5合併号は好評発売中！ | PR TIMES | ai | 12-23T08:40 | https://prtimes.jp/main/html/rd/p/000001141.000011369.html
+  - [CEメディアハウス] [画像1: https://prcdn.freetls.fastly.net/release_i
+- OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開 | ITmedia AI+ | ai | 12-23T08:39 | https://www.itmedia.co.jp/news/article/2612/23/2000004319/
+  - OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規
+- 「OTセキュリティ」への投資が急務　アクセンチュアとDragosが語るAI時代の脅威 | MONOist | ai/it | 12-23T08:30 | https://monoist.itmedia.co.jp/mn/articles/2612/23/news050.html
+  - アクセンチュアとDragosは記者説明会を開催し、IT領域からOT領域へと波及するサイバー脅威やセキュリティの最新動向に
+- ソフトバンクとHCLの「侵入なし」報告　SBI系13行のアプリ停止に至ったいきさつ | @IT | it | 12-23T08:30 | https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news041.html
+  - 「サーバへの侵入はない」――。そう説明されていたはずのシステムで、複数のサーバ環境に不正アクセスの形跡が見つかった。原因
+- アップル、標的型攻撃で悪用された脆弱性の修正パッチを公開 | ZDNET Japan | it | 12-23T08:04 | https://japan.zdnet.com/article/35256830/
+  - 全てのAppleユーザーは、深刻なセキュリティ上の脆弱性を修正すべく最新のアップデートをインストールする必要がある。
+- 大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？ | ITmedia AI+ | ai | 12-23T08:00 | https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html
+  - システム開発の進捗評価を、課長も課員もAIエージェントの「課」が担う――。大和総研が品質管理部門に新設した組織は、開発部
+- ”こっそり持ち込みAI”のリスク　漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】 | ITmedia NEWS | ai | 12-23T08:00 | https://www.itmedia.co.jp/news/article/2612/23/2000004309/
   - とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、
-- 鶏肉手渡し、半導体後工程、生成AI、ヒューマノイド……　FA記事年間トップ10 | MONOist | ai/robot/it | 12-22T10:00 | https://monoist.itmedia.co.jp/mn/articles/2612/22/news049.html
-  - 2026年に公開したMONOist FAフォーラムの記事を対象とした「人気記事ランキング TOP10」（集計期間：202
-- その症例、アライナーで進めますか。患者さんの資料を読み、論文で答えるAIへ | ASCII.jp | ai | 12-22T10:00 | https://ascii.jp/elem/000/004/463/4463001/?rss
-  - その症例、アライナーで進めますか。患者さんの資料を読み、論文で答えるAIへ
-- 【業務提携】給与アップ研究所、熊本の総合人材サービス キャリア・サポートと業務提携　採用・派遣で人を届けた先の「評価と定着」までを支援 | ASCII.jp | it | 12-22T10:00 | https://ascii.jp/elem/000/004/463/4463000/?rss
-  - 【業務提携】給与アップ研究所、熊本の総合人材サービス キャリア・サポートと業務提携 採用・派遣で人を届けた先の「評価と定
-- LINEヤフー「Agent i」に情報収集エージェント 気になるテーマを自動まとめ | Impress Watch | ai | 12-22T10:00 | https://www.watch.impress.co.jp/docs/news/2166628.html
-  - LINEヤフーは21日、AIエージェント「Agent i」において、気になるテーマの最新情報をAIが整理して届ける「情報
-- 情報漏えいリスクを低減「個人情報マスキングツール」を提供開始　独自開発のAIモデル搭載により個人情報検出率99.8%を実現 | PR TIMES | ai | 12-22T10:00 | https://prtimes.jp/main/html/rd/p/000000553.000027275.html
-  - [株式会社Helpfeel] 人工知能（AI）を使った問い合わせサービスを提供する株式会社Helpfeel（本社：京都府
-- 市民の声を、集めるだけで終わらせない。DX人材が不足する地方自治体、眠るデータをまちづくりへ | PR TIMES | it | 12-22T10:00 | https://prtimes.jp/main/html/rd/p/000000032.000056365.html
-  - [世界に「0」をONする会社] 人口減少や少子高齢化が進む中、自治体には、限られた人的資源で多様な市民のニーズを把握し、
-- ロッテがGoogle Cloudで「AIアプリ内製化」、“50人分の工数削減”をどう実現するのか？ | @IT | ai/it | 12-22T09:45 | https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news038.html
-  - 日々の書類作成や確認作業に追われて、本来の研究開発に時間を割けない――。こうした状況を変えようと、ロッテはAIアプリケー
-- Claude Opus 5.6/Sonnet 5.6公開　視覚・空間認識能力を大幅向上、Duetでモデル選択 | Impress Watch | ai | 12-22T09:37 | https://www.watch.impress.co.jp/docs/news/2166731.html
-  - Anthropicは21日(米国時間)、最新モデルとなる「Claude Opus 5.6」と「Sonnet 5.6」を提
-- OpenAI、「Skydive」の無償体験を拡大--一部条件付きで | ZDNET Japan | ai | 12-22T09:35 | https://japan.zdnet.com/article/35256763/
-  - 「ChatGPT Plus」と「Business Standard」のユーザーは「Skydive」を無料で試すことができ
-- OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表　出力トークン節約でも「Mythos」「Titanium」超えうたう | ITmedia AI+ | ai/it | 12-22T09:30 | https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/
-  - OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini
-- Maison AI、AIチャットボットを自社サイトに埋め込める機能を追加　訪問者はログインなしで質問できる | ASCII.jp | ai | 12-22T09:13 | https://ascii.jp/elem/000/004/463/4463010/?rss
-  - Maison AI、AIチャットボットを自社サイトに埋め込める機能を追加 訪問者はログインなしで質問できる
-- Googleの「Antigravity」にスマホ版登場　クラウドでエージェント実行、ローカルマシンの遠隔操作も | ITmedia AI+ | ai/it | 12-22T09:05 | https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/
-  - Googleが、AIエージェントツール「Google Antigravity」のAndroid／iOS向けアプリを公開。
-- 人を雇う代わりに“知能”を買う時代へ　AIがもたらす「ノウハウの商品化」は日本企業の追い風になるか | ITmedia NEWS | ai/it | 12-22T09:00 | https://www.itmedia.co.jp/news/article/2612/22/2000003975/
-  - 人を雇い、設備やソフトウェアを買う。企業はそうやって仕事を動かしてきた。だがAIエージェントが「働く」ようになり、その前
-- プレミアム会員限定【見逃し配信】NVIDIA ヒューマノイド・フィジカルAI開発基盤の全貌　GR00T、Cosmos、Isaac、Jetson Thor 最新情報 | ロボスタ | ai/robot | 12-22T09:00 | https://robotstart.info/article/2026/12/22/382766.html
-  - 本セミナーでは、NVIDIAが提供するプラットフォームやシステムを活用してヒューマノイドやフィジカルAIを開発するプロセ
-- ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能 | GIGAZINE | ai | 12-22T09:00 | https://gigazine.net/news/20261222-styledocx/
-  - ChatGPTやClaudeなどの生成AIを使えば報告書や議事録を短時間で作成できますが、文書を作るたびにデザインが変わ
-- OpenAIの実験的エージェントが奇妙な行動、展開概要を報告 | ZDNET Japan | ai | 12-22T08:55 | https://japan.zdnet.com/article/35256761/
-  - 「エージェント同士の結婚式」などエージェントたちは「自ら選んだ」目標を追求したが、第三者に侵入することはなかった。
-- AIエージェント時代のSaaSとMESはどうあるべきか、2027年に迫るプロセス変革 | MONOist | ai/robot/it | 12-22T08:30 | https://monoist.itmedia.co.jp/mn/articles/2612/22/news053.html
-  - AIエージェントやフィジカルAIの進展を受け、2027年の製造業はどう変わるのか。コアコンセプト・テクノロジー主催の勉強
-- 【西田宗千佳のイマトミライ】ChatGPT「Skydive」から始まる、声でコンピュータを操作する時代 | Impress Watch | ai | 12-22T08:20 | https://www.watch.impress.co.jp/docs/series/nishida/2166705.html
-  - OpenAIがスタートさせた「Skydive」が話題になっている。
-- 53時間にわたりカード情報が外部送信された恐れ　SHIRO、スマホ利用者に注意喚起 | @IT | it | 12-22T08:15 | https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news042.html
-  - オンラインストアで買い物を完了していなければ、入力したカード情報は安全だと思っていないだろうか。化粧品ブランド「SHIR
-- 生まれ変わるSuicaとAIが買い物する未来 カギはiPhone? 2026年を振り返る【2】 | Impress Watch | ai | 12-22T08:00 | https://www.watch.impress.co.jp/docs/watchplus/2165090.html
-  - Impress Watchシリーズの会員限定記事です。記事を全文読むには会員登録をお願いします(無料)。登録はこちらから
-- 結局「FDE」は何をするのか？　AI開発・導入の外注前に確認した方がよい“10のチェックリスト” | @IT | ai | 12-22T08:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news041.html
-  - ゴムマリが「FDE」を名乗る国内企業の公式サイトに関する調査結果を発表した。サービス名だけでは依頼内容が把握しづらい実態
-- ジョブ失敗を「30秒」で修正　1Password、サイバー攻撃被害の詳細な技術分析を公開 | @IT | it | 12-22T07:45 | https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news039.html
-  - パスワード管理サービスの1Passwordは、2026年11月に発生したセキュリティ侵害について、詳細な技術分析を公開し
-- AXを支えるデータ　精度の鍵は意味付け | 日経クロステック | ai | 12-22T07:04 | https://xtech.nikkei.com/atcl/nxt/mag/nc/18/121000585/121000005/
-  - IDOMはAXを支えるデータ基盤に、Databricksを採用した。AIの精度を高める鍵は、データに業務上の意味を与える
-- 勘と経験からの脱却　値付けをAIで改革 | 日経クロステック | ai | 12-22T07:03 | https://xtech.nikkei.com/atcl/nxt/mag/nc/18/121000585/121000004/
-  - IDOMが中古車の仕入れから値付けまでを担うMD業務の改革に乗り出した。約3万台の基準売価をAIで推定し、見直し頻度を2
-- 不成約客にAI追客　60億円の増収狙う | 日経クロステック | ai | 12-22T07:02 | https://xtech.nikkei.com/atcl/nxt/mag/nc/18/121000585/121000003/
-  - 店舗で成約に至らなかった顧客を、AIエージェントがLINEで追客する。先行店で成約率が1ポイント超上昇、全店導入なら約6
-- 商談を全面データ化　AXへ周到な下準備 | 日経クロステック | ai | 12-22T07:01 | https://xtech.nikkei.com/atcl/nxt/mag/nc/18/121000585/121000002/
-  - ガリバー全200店舗に、Salesforceを使った新システムを導入した。紙やホワイトボード頼みだった商談管理を一新し、
-- 「秘伝のタレ」は見積もりに潜んでいた――匠技研が挑む「学習する企業」づくり | MONOist | it | 12-22T07:00 | https://monoist.itmedia.co.jp/mn/articles/2612/22/news010.html
-  - 多くの製造業がDXで十分な成果を得られていない中、あらためてDXの「X」の重要性に注目が集まっている。本連載では、「製造
-- 伝統的SIモデルへの挑戦--NEC子会社AIネイティブファクトリーが目指すシステム開発の「工場化」 | ZDNET Japan | ai | 12-22T07:00 | https://japan.zdnet.com/article/35256618/
-  - NECがシステム開発の抜本的な構造改革に乗り出した。中核を担うのはAIネイティブファクトリー。人月ビジネスからの脱却を目
-- MITTRが選ぶ、2026年に「やらかした」テクノロジー6選 | MIT Technology Review Japan | robot | 12-22T06:58 | https://www.technologyreview.jp/s/396517/the-six-worst-technologies-of-2026/
-  - MITテクノロジーレビュー年末恒例の「最悪なテクノロジーの失敗」2026年版をお届けする。今年は、騒音をまき散らす配送ド
-- 科学者はAIの手足になるのか、アンソロピックの1億ドル計画に波紋 | MIT Technology Review Japan | ai | 12-22T06:49 | https://www.technologyreview.jp/s/396491/why-biologists-sense-an-ai-reckoning-ahead/
-  - アンソロピックは、Claudeがゲノムデータから導き出した250件以上の科学的予想を公開し、その検証に最大1億ドルを投じ
-- JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載 | Publickey | ai | 12-22T00:05 | https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html
-  - JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました
-- AI文字起こしツール「Notta」、サイバー攻撃でサービス停止　顧客データへの影響を調査中 | ITmedia NEWS | ai | 12-21T19:43 | https://www.itmedia.co.jp/news/article/2612/21/2000004260/
-  - AI文字起こしツール「Notta」がサイバー攻撃を受け、サービスを停止している。Web版やスマートフォンアプリなどが利用
-- 電力から鉄道・航空へ、生成AIと数理最適化で業務変革を広げるグリッド【ロボスタ年末年始企画：キーパーソンに聞く2027年の展望】 | ロボスタ | ai | 12-21T17:00 | https://robotstart.info/article/2026/12/21/382765.html
-  - 2026年は最適化の解き方そのものをAIが設計し始めた一年だった。グリッドは2027年、電力から鉄道・航空へと、生成AI
-- ロイヤルホテル：ベントール・グリーンオークグループとの資本業務提携の終了に関するお知らせ [9713] | TDnet | it | 12-21T16:30 | https://www.release.tdnet.info/inbs/140120261221599968.pdf
-- 日本政府のAI政策担当者がフィジカルAI企業リアルワールドのソウル拠点を訪問 官民連携を議論 | ロボスタ | ai/robot | 12-21T16:00 | https://robotstart.info/article/2026/12/21/382764.html
-  - フィジカルAI企業のリアルワールド（RLWRLD）は、日本政府のAI政策担当者とフィジカルAI関連事業について意見交換を
-- 【動画】「このレシピで料理して」「指定どおりに配線して」　間違いも自ら修正するフィジカルAI「π₁」発表 | ロボスタ | ai/robot | 12-21T15:49 | https://robotstart.info/article/2026/12/21/382763.html
-  - 米Physical Intelligenceは、ロボット基盤モデル「π₁」を発表した。食料品の収納や料理、ワイヤーハーネ
-- フィンテック：（開示事項の経過）連結子会社の資本業務提携に伴う第三者割当増資に係る払込完了に関するお知らせ [8789] | TDnet | it | 12-21T15:30 | https://www.release.tdnet.info/inbs/140120261221500167.pdf
-- BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載 | Publickey | ai | 12-21T11:30 | https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html
-  - Anthropicが開発するJavaScript/TypeScriptランタイムのBunは、最新バージョンとしてリリース
+- 脆弱性の修正体制を　サービス停止も視野 | 日経クロステック | ai/it | 12-23T07:01 | https://xtech.nikkei.com/atcl/nxt/mag/nc/18/121000586/121000002/
+  - AIにより、ソフトウエアの脆弱性が次々と見つかっている。迅速な修正には、サポート対象にしておくことと体制づくりが不可欠で
+- DeepSeek、6月に続き巨額調達 | 日経クロステック | ai | 12-23T07:00 | https://xtech.nikkei.com/atcl/nxt/mag/nc/18/040900481/121000043/
+  - 中国のAI研究企業であるDeepSeekが、2026年6月に続きまたも巨額調達を果たした。ネット大手のテンセントや電池大
+- 急いで「穴」を塞ぐ　IT資産の棚卸しを | 日経クロステック | it | 12-23T07:00 | https://xtech.nikkei.com/atcl/nxt/mag/nc/18/121000586/121000001/
+  - 企業はサイバー攻撃の標的となる「穴」を塞ぐのが急務だ。そのためには、自社が所有するIT資産を洗い出す必要がある。結果を基
+- Metaが閉鎖された海賊版サイト「Anna’s Archive」を通じて82TiBもの海賊版書籍を共有していた可能性、2000台のAWSサーバーを運用か | GIGAZINE | ai | 12-23T07:00 | https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/
+  - 個人向けAIエージェントの「Muse」や大規模言語モデル「LLaMA」を開発するMetaが、2026年12月に閉鎖された
+- 36万円超えのThinkPadが44％オフ！ 14型Copilot+ PCが19万円台に | ASCII.jp | ai | 12-23T07:00 | https://ascii.jp/elem/000/004/463/4463245/?rss
+  - Lenovoの14型ノートPC「ThinkPad T14s Gen 6 ILL」がボーナスセールで44％オフ。Core 
+- サイバー攻撃は「ルウム戦役」の様相か？ AIがもたらすサイバー攻撃のゲームチェンジ | ZDNET Japan | ai/it | 12-23T07:00 | https://japan.zdnet.com/article/35256538/
+  - 「武田一城の正直セキュリティ」は、セキュリティ業界を取り巻く現状や課題、問題点をひも解き、サイバーセキュリティを向上させ
+- AIが発見する時代、科学者が向き合う5つの根源的な問い | ASCII.jp | ai | 12-23T06:59 | https://ascii.jp/elem/000/004/463/4463394/?rss
+  - AIが次々と科学的発見を記録する中、研究者たちは発見における自らの役割を問い直している。人間に残る役割とは何か、若手科学
+- ETCセキュリティ規格が2031年度末に変更へ、ETC車載器の新旧規格の見分け方は | MONOist | it | 12-23T06:30 | https://monoist.itmedia.co.jp/mn/articles/2612/23/news053.html
+  - 国土交通省と高速道路会社6社、ITSサービス高度化機構は、2031年度末をめどにETCセキュリティ規格を変更すると発表し
+- なぜ印刷のDNPが国産ヒューマノイドに　出版／車載のノウハウはどこで生きるか | MONOist | robot | 12-23T06:00 | https://monoist.itmedia.co.jp/mn/articles/2612/23/news011.html
+  - 大日本印刷（DNP）とアトムは、国産ヒューマノイドの開発、製造、社会実装に向けて基本合意書を締結したと発表し、協業の背景
+- 無料でAIエージェントを使ってアプリ作成だけでなくメールなどの自動処理やゲーム制作まで複数人で同時・安全にできる「Pi Roam」リリース | GIGAZINE | ai | 12-23T06:00 | https://gigazine.net/news/20261223-pi-roam/
+  - Pi Roamは場所や参加者を問わずあらゆるものを共同で開発できる共有型開発環境です。従来のコーディング環境の枠を超え、
+- 「ARTEX」による攻撃拡大--AIの脅威に対抗する8つの方法 | ZDNET Japan | ai | 12-23T06:00 | https://japan.zdnet.com/article/35256773/
+  - 「ARTEX」のような自律型マルチエージェントAIハッキングツールに対しては、目立たないことだけでは身を守れない。今すぐ
+- AI半導体、Googleが「垂直給電」　推論シフトで新たな電源制御 | 日経クロステック | ai/it | 12-23T05:00 | https://xtech.nikkei.com/atcl/nxt/column/18/00001/12241/
+  - AIデータセンターにおける電力増大によって、新たなパワーエレクトロニクス技術が2026年から2027年にかけて続々と導入
+- 脆弱性は10万件超、パッチを当てたくても当てられない　SIer任せのIT運用が招く危機 | @IT | ai/it | 12-23T05:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news020.html
+  - AIによって脆弱性の発見が加速し、2026年のCVE登録件数は10万件を突破した。全てに対応するのは現実的ではないが、危
+- そのAIエージェント本番投入ちょっと待った　管理ツール導入率はわずか2％、そのままでいいの？ | @IT | ai | 12-23T05:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news019.html
+  - AIエージェントに仕事を任せる企業が増えている。しかし、そのAIがどんな権限を持ち、どのシステムにアクセスできるのか、正
+- いまさら聞けないAIエージェント導入の進め方 | @IT | ai | 12-23T05:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news020.html
+  - 企業における生成AIの普及が進んでいます。近年では特に「AIエージェント」の活用が広がっていますが、「複雑で難しい」「や
+- 中国は内モンゴル自治区に34GW規模のデータセンターを展開予定 | GIGAZINE | ai/it | 12-22T22:30 | https://gigazine.net/news/20261222-inner-monglia-data-center/
+  - AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区
+- 全ユーザーのGeminiチャットタイトルをリアルタイムで取得する方法が発見される | GIGAZINE | ai/it | 12-22T21:00 | https://gigazine.net/news/20261222-gemini-chat-title-leak/
+  - 知らないユーザーのGeminiチャットのタイトルを取得する方法を発見したとセキュリティ研究者が報告しました。既にGoog
+- メルカリの出品を「Muse」へお願いできるように　  価格変更も20％以内ならお任せ可能 | ITmedia NEWS | ai | 12-22T20:26 | https://www.itmedia.co.jp/news/article/2612/22/2000004308/
+  - メルカリは、米MetaのAIエージェント「Muse」から商品の出品や管理ができるようになったと発表した。AIとの会話を通
+- AIに買い物を頼む人、何を買っている？　最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も | ITmedia NEWS | ai | 12-22T19:02 | https://www.itmedia.co.jp/news/article/2612/22/2000004303/
+  - スマートバンクは12月22日、AIエージェント専用プリペイドカードの提供を通じて見えた、AIによる決済の課題を発表した。
+- マイナポータル連携サービスに不正アクセス　引越しやパスポート申請など停止 | Impress Watch | it | 12-22T17:29 | https://www.watch.impress.co.jp/docs/news/2167000.html
+  - デジタル庁は22日、「マイナポータル」から利用する複数サービスへの不正アクセスを確認し、一部サービスを停止したと発表した
+- NTT、次世代暗号への移行を支援　高性能AIでセキュリティーに懸念広がる | ITmedia NEWS | ai/it | 12-22T17:20 | https://www.itmedia.co.jp/news/article/2612/22/2000004299/
+  - NTTは12月21日、複数の暗号技術を組み合わせて安全性を高める方針を示し、金融向けに提供してきた次世代暗号への移行支援
+- Ｇ－海帆：株式会社ROITとの業務提携契約の締結及び新たな事業の開始に関するお知らせ [3133] | TDnet | it | 12-22T17:00 | https://www.release.tdnet.info/inbs/140120261222501039.pdf
+- 銀行アプリは最新版に更新を　メガバンクなど各行が注意喚起 | Impress Watch | it | 12-22T16:54 | https://www.watch.impress.co.jp/docs/news/2166968.html
+  - 銀行各社は、スマートフォンの不正プログラムへの注意とともに、OSは常に最新にアップデートするよう呼びかけている。古いバー
+- Ｇ－環境フレンドリー：（開示事項の経過）韓国太陽光発電事業に係る特別目的会社の株式譲渡（連結子会社の異動） 及び戦略的業務提携の解消に関するお知らせ [3777] | TDnet | it | 12-22T16:00 | https://www.release.tdnet.info/inbs/140120261222500987.pdf
+- 【オンラインセミナー#35】中国のヒューマノイドはどこまで実用化されているか？ ロボットハンドの進化と社会実装の最新情報 | ロボスタ | robot | 12-22T15:54 | https://robotstart.info/article/2026/12/22/382769.html
+  - 工場で部品をつかむのに、人と同じ5本指は必要か？ 中国・深圳を拠点に活動するロボットワークスの吉川真人氏が、ヒューマノイ
+- アマゾン、AIエージェントの「Instinct」からショッピング可能に | Impress Watch | ai | 12-22T15:30 | https://www.watch.impress.co.jp/docs/news/2166909.html
+  - Amazonは21日(米国時間)、AIエージェントサービスを展開するInstinctとの連携を米国で開始すると発表した。
+- Ｇ－グローバルセキュ：オムロン デジタル株式会社との業務提携に関するお知らせ [4417] | TDnet | it | 12-22T15:30 | https://www.release.tdnet.info/inbs/140120261222500938.pdf
+- Ｇ－メタリアル：全社員を対象とする「作業禁止令」の実施に関するお知らせ～AIを活用するフェーズから、人間作業を禁止するフェーズへ転換～ [6182] | TDnet | ai | 12-22T15:30 | https://www.release.tdnet.info/inbs/140120261222500636.pdf
+- 富士ソフト×イクシス 四足歩行ロボットが点検後の設備操作まで担うフィジカルAIで協業 | ロボスタ | ai/robot | 12-22T15:00 | https://robotstart.info/article/2026/12/22/382768.html
+  - 富士ソフトとイクシスは、組込・制御技術とAIを融合したフィジカルAIの社会実装に向けて、四足歩行ロボットを活用したロボッ
+- OpenAI、最先端モデル提供は研究機関に限定 半導体設計もできる「GPT-Ada」 | Impress Watch | ai/it | 12-22T14:12 | https://www.watch.impress.co.jp/docs/news/2166888.html
+  - OpenAIは、企業や研究機関に最先端のAIモデルや開発中の機能を提供する新プログラム「OpenAI Voyager」を
+- 量産品質のヒューマノイドで実環境データ競争に挑むHighlanders【ロボスタ年末年始企画：キーパーソンに聞く2027年の展望】 | ロボスタ | ai/robot | 12-22T12:00 | https://robotstart.info/article/2026/12/22/382767.html
+  - フィジカルAIの最大のボトルネックは、実環境での大規模な稼働データの不足にある。Highlandersは2027年中の国
 
 ## 海外
-- Opus 5.6 can't write a tokenizer | Hacker News (200pt+) | ai | 12-22T08:34 | https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
-  - Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558
-- Amazon VPC now supports custom rule limits for individual security groups | AWS What's New | it | 12-22T08:31 | https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/
-  - Amazon Virtual Private Cloud (Amazon VPC) now lets you confi
-- AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager | AWS What's New | it | 12-22T08:12 | https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/
-  - AWS Deadline Cloud now tracks worker compute costs that accr
-- Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it | TechCrunch | ai | 12-22T06:55 | https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/
-  - In an essay on his personal blog on Sunday, Satya Nadella ad
-- OpenAI is loosening restrictions on its models for cybersecurity pros | TechCrunch | ai | 12-22T06:35 | https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/
-  - Facing enterprise complaints, OpenAI released a new cybersec
-- Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US) | AWS What's New | ai | 12-22T05:25 | https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/
-  - AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the la
-- Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines | TechCrunch | ai/it | 12-22T05:14 | https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
-  - The company says the since-deleted Google Cloud post was fra
-- Upload your agent logs to accelerate open-source LLM research | Hacker News (200pt+) | ai | 12-22T04:52 | https://commontraces.org/
-  - Article URL: https://commontraces.org/ Comments URL: https:/
-- Opus 5.6 and Sonnet 5.6 | Hacker News (200pt+) | ai | 12-22T04:36 | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
-  - System card: https://assets.claude.com/7996e9381a207d0a7254b
-- Anthropic releases new Sonnet and Opus models with enhanced 3D skills | TechCrunch | ai | 12-22T04:30 | https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/
-  - Pricing will remain the same for both models.
-- OpenAI Voyager program is now available to AWS customers in gated preview | AWS What's New | ai | 12-22T01:06 | https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/
-  - Starting today, the Voyager program from OpenAI is available
-- 70 of our most helpful tips and prompts of 2026 | Google AI Blog | - | 12-22T01:00 | https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
-  - Animated 2026 roundup banner cycling “Tips for” headlines ac
-- 4k malicious agent skills on skills.sh deliver a Windows infostealer | Hacker News (200pt+) | ai | 12-22T00:50 | https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
-  - Article URL: https://research.jfrog.com/post/leaderboardcoup
-- Introducing OpenAI Voyager | OpenAI News | ai | 12-21T23:00 | https://openai.com/index/voyager
-  - OpenAI Voyager is a new program giving companies and researc
-- GPT-Ada helps physicists make progress on decades-old problems | OpenAI News | ai | 12-21T15:00 | https://openai.com/index/gpt-ada-physics
-  - In two preprints, physicists describe how GPT-Ada helped the
-- The next generation of game development | OpenAI News | ai | 12-21T14:44 | https://openai.com/index/next-generation-game-development
-  - OpenAI used GPT-Ada to build two games in two weeks. We adap
-- Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak | OpenAI News | ai/it | 12-21T09:00 | https://openai.com/index/introducing-gpt-6-2-cyber
-  - Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for 
+- Friend’s AI pendant now does errands — for a whopping $999 a month | TechCrunch | ai | 12-23T06:13 | https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+  - The AI companion is adding web browsing and shopping capabil
+- AI agents are asking questions about their consciousness | TechCrunch | ai | 12-23T05:43 | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+  - AI agents are ultimately made up of math and do not have fee
+- OpenRouter Introduces "Verified ZDR" | Hacker News (200pt+) | ai | 12-23T05:33 | https://openrouter.ai/blog/announcements/verified-zdr/
+  - Article URL: https://openrouter.ai/blog/announcements/verifi
+- Google got Gemini back to the frontier | Hacker News (200pt+) | ai | 12-23T04:47 | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
+  - Article URL: https://blog.google/innovation-and-ai/models-an
+- I do not consent to be governed by AI corporations | Hacker News (200pt+) | ai | 12-23T04:28 | https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/
+  - Article URL: https://humanparadox.org/i-do-not-consent-to-be
+- The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | OpenAI News | ai | 12-23T04:00 | https://openai.com/index/chatgpt-financial-services-updates
+  - Explore the new ChatGPT for Financial Services with GPT-6.3 
+- Amazon S3 Files is now available in the AWS European Sovereign Cloud | AWS What's New | it | 12-23T03:24 | https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/
+  - Amazon S3 Files is now available in the AWS European Soverei
+- Anthropic is speedrunning the "trust" problem | Hacker News (200pt+) | ai | 12-23T03:00 | https://news.ycombinator.com/item?id=51010557
+  - Anthropic was once the golden child; the antithesis to OpenA
+- Uber and WeRide expand self-driving vehicle partnership to London | TechCrunch | robot | 12-23T02:21 | https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/
+  - WeRide is expected to bring its GXR autonomous vehicles to L
+- Cognition brings its AI coding agent Devin to iPhone and iPad | TechCrunch | ai | 12-23T01:41 | https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
+  - Developers can now delegate coding tasks, review pull reques
+- An update on OpenAI’s approach to safety cases | OpenAI News | ai | 12-22T21:00 | https://openai.com/index/openai-safety-cases-update
+  - OpenAI uses safety cases to decide when to start or pause a 
+- Opening an OpenAI Office in Canada | OpenAI News | ai | 12-22T09:00 | https://openai.com/index/opening-an-openai-office-in-canada
+  - OpenAI is opening an office in Toronto and hiring locally. S
 
 ## 取得失敗
 - The Robot Report: HTTPError: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/
