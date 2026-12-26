@@ -1,111 +1,42 @@
-# ネタ候補の素材 2026-12-26 09:22 JST
+# ネタ候補の素材 2026-12-27 08:51 JST
 
-収集: 81件（日本 78 / 海外 3）。ここには★とTDnetを優先し、出典ごとに最大4件を載せる。全件は latest.json
+収集: 19件（日本 16 / 海外 3）。ここには★とTDnetを優先し、出典ごとに最大4件を載せる。全件は latest.json
 
 ## 日本
-- ★防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー | Sakana AI | ai | 12-28T00:00 | /defense-are-interview-2026/
-- ★Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜 | Sakana AI | ai | 12-25T00:00 | /nedo-sawara/
-- ★国立情報学研究所とSakana AIがAI開発に向けた協定書を締結 | Sakana AI | ai | 12-25T00:00 | /nii-press-release/
-- 【小寺信良のくらしDX】個人情報大漏えいの2026年。情報社会に暮らす私たちにできること | Impress Watch | it | 12-26T09:15 | https://www.watch.impress.co.jp/docs/series/kodera/2167659.html
-  - そろそろ今年を総括する時期に入ってきた。もし筆者が「今年の漢字」を選定できるとしたら、「漏」じゃなかったかと思う。それだ
-- 【東京都町田市】「Tokyo DX/AX award 2026」で大賞とDXアドバンス賞を受賞しました！ | PR TIMES | it | 12-26T09:10 | https://prtimes.jp/main/html/rd/p/000000968.000052170.html
-  - [町田市] [画像1: https://prcdn.freetls.fastly.net/release_image/5
-- 【シントトロイデン】株式会社グローバルソフトウェア様とのスポンサー契約締結に関して | PR TIMES | it | 12-26T09:10 | https://prtimes.jp/main/html/rd/p/000000844.000042484.html
-  - [シント＝トロイデンVV] シント＝トロイデンVV（以下、STVV）は、この度、株式会社グローバルソフトウェア様（本社：
-- 【YouTubeチャンネル開設】AIに関心はあるが業務で使えていない経営者・ビジネスパーソン向け「AI、これで大丈夫」を本格始動 | PR TIMES | ai | 12-26T09:10 | https://prtimes.jp/main/html/rd/p/000000049.000136673.html
-  - [DAIJOBU株式会社] [画像1: https://prcdn.freetls.fastly.net/release
-- クラスメソッドとSTCLabが「NetFUNNEL 販売及び紹介契約書」を締結。AWS Marketplace（CPPO）を活用し、仮想待合室「NetFUNNEL」の提供を開始 | PR TIMES | it | 12-26T09:10 | https://prtimes.jp/main/html/rd/p/000000016.000162961.html
-  - [STCLab Inc.] クラウドを中心とした技術支援を提供するクラスメソッド株式会社（本社：東京都港区、代表取締役：
-- 韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表 | GIGAZINE | ai | 12-26T09:00 | https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/
-  - 現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告シス
-- 人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由 | ITmedia AI+ | ai | 12-26T08:00 | https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html
-  - AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校
-- デジタル庁、暗号安全性向上へ「PQC」移行推進　次世代マイナカードは計画通りに | Impress Watch | it | 12-26T08:00 | https://www.watch.impress.co.jp/docs/news/2168345.html
-  - デジタル庁は25日、「暗号安全確保・PQC移行タスクフォース」を庁内に設置し、同庁のシステムなどのPQC移行に関する対策
-- 「Pond OS」が「Arch Linux」最大のセキュリティ問題を解決--代替リポジトリーを提供 | ZDNET Japan | it | 12-26T08:00 | https://japan.zdnet.com/article/35256845/
-  - 全ての「Arch Linux」ユーザーが今すぐ「AUR」から「VAUR」へ切り替えるべき理由と方法を紹介する。
-- 「PHP 8.2終了迫る」「最新モデルでも書くのが難しい言語」　生成AIが炙り出す開発・運用の従前課題 | @IT | ai | 12-26T08:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/26/news004.html
-  - ＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。
-- NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？ | ITmedia AI+ | ai/robot/it | 12-26T07:00 | https://www.itmedia.co.jp/business/articles/2612/26/news007.html
-  - AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する
-- AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は | ZDNET Japan | ai/it | 12-26T07:00 | https://japan.zdnet.com/article/35255932/
-  - 米当局の調査チームが、AIの安全対策を回避してテロ計画を生成しようと試みた。その結果、セキュリティ上の脆弱（ぜいじゃく）
-- マイナンバー9000人分漏えいか　「マイナポータル」電子申請に不正アクセス | @IT | it | 12-26T07:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news096.html
-  - デジタル庁は、マイナポータルを利用した電子申請システムなどへの不正アクセスによってマイナンバーや口座番号を含む約30万人
-- この赤、めちゃくちゃかっこいい！ 直販ストア限定色のVAIOがCore Ultra 7選択で1万円オフ | ASCII.jp | ai | 12-25T20:00 | https://ascii.jp/elem/000/004/464/4464465/?rss
-  - VAIOストア限定カラー「ファインレッド」が目を引く14型ノートPC。約958gの軽量ボディーやCopilot+ PC対
-- ファーウェイの血圧計内蔵のスマートウォッチ、クラウドファンディングで1億円を突破！ | ASCII.jp | it | 12-25T19:50 | https://ascii.jp/elem/000/004/464/4464602/?rss
-  - ファーウェイ・ジャパンは、「Makuake」で支援募集を開始した血圧計を内蔵するスマートウォッチ「HUAWEI WATC
-- デジタル庁が耐量子暗号への移行でタスクフォース設置、AI発達で暗号に懸念 | 日経クロステック | ai/it | 12-25T19:14 | https://xtech.nikkei.com/atcl/nxt/news/24/03522/
-  - デジタル庁は2026年12月25日、耐量子計算機暗号（PQC）への移行方針を早期に策定するため「暗号安全確保・PQC移行
-- 日本郵便とサカイ引越センター、単身者向け引越しパックを共同展開 | Impress Watch | it | 12-25T19:08 | https://www.watch.impress.co.jp/docs/news/2168259.html
-  - 日本郵便とサカイ引越センターは、両社の全国ネットワークや車両・拠点などの物流資産を相互に活用する業務提携に合意したと発表
-- Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？ | GIGAZINE | ai | 12-25T19:00 | https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/
-  - GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定す
-- Ｇ－ＦＩＸＥＲ：cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第2報） [5129] | TDnet | it | 12-25T19:00 | https://www.release.tdnet.info/inbs/140120261225504065.pdf
-- AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計 | GIGAZINE | ai | 12-25T18:30 | https://gigazine.net/news/20261225-ai-credit-citations/
-  - AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学な
-- OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに | GIGAZINE | ai | 12-25T18:25 | https://gigazine.net/news/20261225-openai-eci/
-  - OpenAIが2026年11月に公開したAI研究の加速に関するブログを12月23日に更新し、モデル性能の総合指標であるO
-- “期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証 | ITmedia NEWS | it | 12-25T18:00 | https://www.itmedia.co.jp/news/article/2612/25/2000004421/
-  - 米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Sym
-- 情報漏えい対策「あれもやれ、これもやれ」で混乱している人へ　無料PDFでまず“優先順位”を整理 | @IT | it | 12-25T18:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news053.html
-  - 個人情報保護委員会などの複数機関が、セキュリティ対策の点検を促す文書を公開した。何を確認し、どこから着手すべきか分からな
-- 【レスポンス×ロボスタ 特別セミナー】自動車産業はフィジカルAIをどうビジネスに活かすか？ ロボット市場の成長予測と事業化の条件 | ロボスタ | ai/robot | 12-25T17:45 | https://robotstart.info/article/2026/12/25/382786.html
-  - 自動車産業はフィジカルAIをどうビジネスに活かすことができるのか。欧州発祥唯一のグローバル経営コンサルティングファーム、
-- 韓国のKBS歌謡祭でヒューマノイドがK-POP歌手と共演　ROBOTISの機体が舞台に【動画】 | ロボスタ | ai/robot | 12-25T17:00 | https://robotstart.info/article/2026/12/25/382785.html
-  - 韓国のROBOTISは、同社のヒューマノイドプラットフォーム「AI Sapiens」の機体がKBS歌謡祭に出演したことを
-- 「Rhinoceros」の国内普及を支えてきたアプリクラフト買収 | MONOist | ai | 12-25T16:45 | https://monoist.itmedia.co.jp/mn/articles/2612/25/news089.html
-  - マイクロニティは、3D CAD「Rhinoceros」の国内販売や技術支援を手掛けるアプリクラフトの全株式を取得し、同社
-- 光陽社：カワセコンピュータサプライ株式会社との資本業務提携に関するお知らせ [7946] | TDnet | it | 12-25T16:30 | https://www.release.tdnet.info/inbs/140120261225503760.pdf
-- 千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化 | ITmedia NEWS | ai/it | 12-25T16:24 | https://www.itmedia.co.jp/news/article/2612/25/2000004411/
-  - 千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の
-- マイナポータル経由の申請システムに不正アクセス、約30万人の情報漏洩恐れ | 日経クロステック | it | 12-25T16:04 | https://xtech.nikkei.com/atcl/nxt/news/24/03521/
-  - デジタル庁は2026年12月25日、マイナポータルから利用できる「電子申請システム（ぴったりサービス）」と「法人設立等ワ
-- 川崎重工／ミスミ／ugo、NEDO事業でロボットソフトウェア流通基盤構築へ | MONOist | robot/it | 12-25T16:00 | https://monoist.itmedia.co.jp/mn/articles/2612/25/news077.html
-  - 川崎重工業、ミスミグループ本社、ugoは、NEDOの公募事業でロボットソフトウェア流通基盤技術の開発に採択された。共創開
-- アイフリーク：中長期成長戦略に基づくサイバーセキュリティ事業への進出に関するお知らせ [3845] | TDnet | it | 12-25T16:00 | https://www.release.tdnet.info/inbs/140120261225503609.pdf
-- マーキュリアＨＤ：SMTBリース株式会社等との資本業務提携に関する基本契約書締結のお知らせ [7347] | TDnet | it | 12-25T16:00 | https://www.release.tdnet.info/inbs/140120261225503241.pdf
-- ロイヤルホテル：資本業務提携終了等及び決算に関する説明会資料 [9713] | TDnet | it | 12-25T16:00 | https://www.release.tdnet.info/inbs/140120261223501428.pdf
-- 「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も | ITmedia NEWS | it | 12-25T15:35 | https://www.itmedia.co.jp/news/article/2612/25/2000004415/
-  - デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデー
-- Ｇ－イオレ：（開示事項の経過）シンエネルギー開発株式会社との業務提携に関する進捗のお知らせ [2334] | TDnet | it | 12-25T15:30 | https://www.release.tdnet.info/inbs/140120261225503830.pdf
-- クリスマスのロボット動画5選　サンタ姿のヒューマノイドや家族型ロボットなど登場 | ロボスタ | robot | 12-25T15:00 | https://robotstart.info/article/2026/12/25/382784.html
-  - 2026年のクリスマスに合わせ、ロボットを手がける企業の公式SNSでは、仮装したロボットが動く動画の投稿が相次いだ。
-- オープンＧ：当社連結子会社のクラウド環境への不正アクセスに関するお知らせ（第三報） [6572] | TDnet | it | 12-25T15:00 | https://www.release.tdnet.info/inbs/140120261225503484.pdf
-- セカスト　クレカ全桁とセキュリティーコード5万件超漏洩、ログに6カ月保存 | 日経クロステック | it | 12-25T14:45 | https://xtech.nikkei.com/atcl/nxt/news/24/03520/
-  - 中古品の買い取り・販売を手掛けるセカンドストリートやゲオを展開するセカンドリテイリングは2026年12月25日、セカンド
-- NTTデータ、ソブリンクラウド「OpenCanvas Type-Oracle Alloy」を西日本にも拡大 | ZDNET Japan | it | 12-25T14:30 | https://japan.zdnet.com/article/35257015/
-  - NTTデータは、ソブリンクラウド「OpenCanvas Type-Oracle Alloy」の西日本リージョンでの提供を
-- セカンドストリートで5.4万件の情報漏洩　カード番号・セキュリティコードも | Impress Watch | it | 12-25T14:12 | https://www.watch.impress.co.jp/docs/news/2168078.html
-  - セカンドリテイリングは25日、「セカンドストリート」公式サイトへの不正アクセスにより、ECサイト利用者のクレジットカード
-- パワー半導体用機能膜を共同開発、機能性液体を活用 | MONOist | it | 12-25T14:00 | https://monoist.itmedia.co.jp/mn/articles/2612/25/news050.html
-  - FLOSFIAと三井金属は、機能性液体「iconos」を用いたパワー半導体用機能膜の共同開発を開始した。
-- ヒューマノイドがオーダースーツ姿でランウェイに　KASHIYAMAが協賛 | ロボスタ | robot | 12-25T14:00 | https://robotstart.info/article/2026/12/25/382783.html
-  - オンワードパーソナルスタイルが展開するオーダーメイドの「KASHIYAMA」は、二足歩行のヒューマノイドロボットがオーダ
-- ＡＳＪ：独立行政法人情報処理推進機構（IPA）による「サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）」の評価機関の指定に関するお知らせ [2351] | TDnet | it | 12-25T14:00 | https://www.release.tdnet.info/inbs/140120261225503346.pdf
-- AWSクック副社長「専門知識は不要」、自動推論でAIエージェントの逸脱制御 | 日経クロステック | ai | 12-25T13:42 | https://xtech.nikkei.com/atcl/nxt/column/18/03840/122400008/
-  - 米Amazon Web Services（AWS）が数学的証明に基づいてシステムの振る舞いを保証する「自動推論」と呼ばれ
-- なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」 | ITmedia NEWS | it | 12-25T13:30 | https://www.itmedia.co.jp/news/article/2612/25/2000004391/
-  - 約441万件の個人情報が漏えいした、楽天証券への不正アクセス。なぜ本番用データをステージング環境に使ってしまったのか。攻
-- AIエージェント普及で「誰が責任を負うのか」が問われる--2027年予測 | ZDNET Japan | ai/it | 12-25T13:00 | https://japan.zdnet.com/article/35257006/
-  - オープンテキストは、2027年のAIエージェントとテクノロジーに関する4つの予測を発表した。日本法人の代表取締役社長であ
-- 「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋 | ITmedia AI+ | ai | 12-25T12:00 | https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html
-  - AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有している
-- COBOLやVB6からJavaへ「約3カ月」で刷新　AIコスト“50分の1”の変換手法 | @IT | ai | 12-25T11:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news047.html
-  - VB6やCOBOLなどの既存システムをルール変換とAI補完により約3カ月でJavaへ移行し、刷新後の内製化まで一貫して支
-- Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者 | ITmedia AI+ | ai | 12-25T10:38 | https://www.itmedia.co.jp/news/article/2612/25/2000004400/
-  - Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公
-- 「俺は半導体メーカーになる」だと!?　ダイハツ愛あふれるおじさんのええ話 | MONOist | it | 12-25T10:00 | https://monoist.itmedia.co.jp/mn/articles/2612/25/news066.html
-  - 2026年に公開したMONOist組み込み開発フォーラムの記事をランキング形式で振り返る。1位に輝いたのは、半導体IPベ
+- AI応対評価「Dr.Tel」とモビルスの「MooA CommNavi」がシステム連携を開始 | PR TIMES | ai | 12-27T08:40 | https://prtimes.jp/main/html/rd/p/000000132.000015527.html
+  - [株式会社スタジアム] 株式会社エクサウィザーズ（東京都港区、代表取締役社長 CEO：春田 真、以下エクサウィザーズ）の
+- 『世界史の中の明治維新 なぜ日本は「帝国」を目指したのか』加藤聖文 著 読書会開催のお知らせ | PR TIMES | ai | 12-27T08:10 | https://prtimes.jp/main/html/rd/p/000000071.000183816.html
+  - [AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は『世界史の中の明治維新 なぜ日本
+- 電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？ | ITmedia AI+ | ai | 12-27T08:00 | https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html
+  - 電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセ
+- 日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」 | ITmedia AI+ | ai/robot | 12-27T08:00 | https://www.itmedia.co.jp/business/articles/2612/27/news010.html
+  - 米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを
+- 今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】 | ITmedia AI+ | ai/it | 12-27T08:00 | https://www.itmedia.co.jp/business/articles/2612/27/news008.html
+  - 2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はな
+- 富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発 | ITmedia AI+ | ai/robot | 12-27T08:00 | https://www.itmedia.co.jp/business/articles/2612/27/news009.html
+  - 世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に
+- 「インフラエンジニアに残される仕事」は何か？　AI時代にこそ問われる技術力 | @IT | ai | 12-27T08:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html
+  - AIの活用は、ITインフラの設計から構築、運用・保守にまで広がっています。専門的な知識や経験を持つエンジニアが担ってきた
+- 『起業家のためのスタートアップM&A入門』松井克成 著 読書会開催のお知らせ | PR TIMES | ai | 12-27T07:10 | https://prtimes.jp/main/html/rd/p/000000076.000183816.html
+  - [AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は『起業家のためのスタートアップM
+- 『マネー・ボール〔完全版〕』マイケル・ルイス 著／中山宥 訳 読書会開催のお知らせ | PR TIMES | ai | 12-27T07:10 | https://prtimes.jp/main/html/rd/p/000000070.000183816.html
+  - [AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は『マネー・ボール〔完全版〕』（マ
+- APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」 | GIGAZINE | ai | 12-26T18:00 | https://gigazine.net/news/20261226-pomerado/
+  - AIエージェントと外部サービスをつなぐ共通規格としてMCPが使われていますが、多くのウェブサイトは公式APIやMCPサー
+- 障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！ | ASCII.jp | ai/it | 12-26T15:00 | https://ascii.jp/elem/000/004/464/4464669/?rss
+  - 障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開
+- NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載 | ASCII.jp | ai | 12-26T15:00 | https://ascii.jp/elem/000/004/464/4464668/?rss
+  - NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMC
+- AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】 | ITmedia NEWS | ai | 12-26T09:30 | https://www.itmedia.co.jp/news/article/2612/26/2000004313/
+  - とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、
 
 ## 海外
-- 2026 was the year AI pace-quitting became a thing | TechCrunch | ai | 12-26T08:25 | https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
-  - Forget rage-quitting — AI researchers are pace-quitting over
-- Video Friday: Happy Robot Holidays 2026! | IEEE Spectrum Robotics | robot | 12-26T02:00 | https://spectrum.ieee.org/video-friday-christmas-robot-2026
-  - Video Friday is your weekly selection of awesome robotics vi
-- Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? | Hacker News (200pt+) | ai | 12-26T00:34 | https://news.ycombinator.com/item?id=51050528
-  - Just read through Anthropic’s privacy policy https://www.ant
+- North Korean crypto hacks are reportedly powered by AI and social engineering | TechCrunch | ai | 12-27T06:30 | https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+  - vEen before a $6.3 billion hack prompted Binance to pause wi
+- Study finds AI chatbots abandon safe medical advice when users push back | TechCrunch | ai | 12-27T03:25 | https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
+  - While AI chatbots can offer solid medical advice when first 
+- Frontier AI arrives in laptop-sized open models approximately 11 months later | Hacker News (200pt+) | ai | 12-27T01:19 | https://epoch.ai/data-insights/laptop-open-models-eci-gap
+  - Article URL: https://epoch.ai/data-insights/laptop-open-mode
 
 ## 取得失敗
 - The Robot Report: HTTPError: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/
