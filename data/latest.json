@@ -1,977 +1,308 @@
 {
- "generated_at": "2026-12-25T09:30+09:00",
+ "generated_at": "2026-12-26T09:22+09:00",
  "window_hours": 48,
- "count": 112,
+ "count": 81,
  "errors": [
   "The Robot Report: HTTPError: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/"
  ],
  "items": [
   {
-   "title": "GMO、不正アクセス受けたクラウドサービス終了　利用者の保存データは原則返却できず",
-   "url": "https://ascii.jp/elem/000/004/464/4464216/?rss",
-   "source": "ASCII.jp",
+   "title": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
+   "url": "/defense-are-interview-2026/",
+   "source": "Sakana AI",
    "region": "jp",
-   "published": "2026-12-25T09:25+09:00",
+   "published": "2026-12-28T00:00+09:00",
+   "categories": [
+    "watch",
+    "ai"
+   ],
+   "summary": "",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "【小寺信良のくらしDX】個人情報大漏えいの2026年。情報社会に暮らす私たちにできること",
+   "url": "https://www.watch.impress.co.jp/docs/series/kodera/2167659.html",
+   "source": "Impress Watch",
+   "region": "jp",
+   "published": "2026-12-26T09:15+09:00",
    "categories": [
     "it"
    ],
-   "summary": "GMOインターネットグループとGMOインターネットは12月24日、不正アクセスを受けて停止していた「お名前.com デスクトップクラウド」を同日で終了すると発表した。",
+   "summary": "そろそろ今年を総括する時期に入ってきた。もし筆者が「今年の漢字」を選定できるとしたら、「漏」じゃなかったかと思う。それだけ個人情報漏えいが、もはや他人ごとではなくなった年だった。",
    "code": "",
    "company": ""
   },
   {
-   "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-25T09:10+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "「社長が売らないと売上が止まる」をどう変えるか。BtoB企業の経営者と考えた営業の引き継ぎ",
-   "url": "https://prtimes.jp/main/html/rd/p/000000002.000196238.html",
+   "title": "【東京都町田市】「Tokyo DX/AX award 2026」で大賞とDXアドバンス賞を受賞しました！",
+   "url": "https://prtimes.jp/main/html/rd/p/000000968.000052170.html",
    "source": "PR TIMES",
    "region": "jp",
-   "published": "2026-12-25T09:10+09:00",
+   "published": "2026-12-26T09:10+09:00",
    "categories": [
-    "ai"
+    "it"
    ],
-   "summary": "[株式会社TERRA] 営業フリーランスエージェント事業と営業AI導入コンサルティングを展開する株式会社TERRA（代表取締役：高橋 大成）は、BtoB企業向けに、少人数制セミナーの企画・集客・運営を一括で代行する「まるっとセミナ...",
+   "summary": "[町田市] [画像1: https://prcdn.freetls.fastly.net/release_image/52170/968/52170-968-3a17ac0ebc93622dd5bf980bfbf2f04f-488x493.…",
    "code": "",
    "company": ""
   },
   {
-   "title": "『【再放送】AI普及で変わる、BtoBリード獲得戦略』というテーマのウェビナーを開催",
-   "url": "https://prtimes.jp/main/html/rd/p/000006309.000054842.html",
+   "title": "【シントトロイデン】株式会社グローバルソフトウェア様とのスポンサー契約締結に関して",
+   "url": "https://prtimes.jp/main/html/rd/p/000000844.000042484.html",
    "source": "PR TIMES",
    "region": "jp",
-   "published": "2026-12-25T09:10+09:00",
+   "published": "2026-12-26T09:10+09:00",
    "categories": [
-    "ai"
+    "it"
    ],
-   "summary": "[マジセミ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/54842/6309/54842-6309-e67452d1b4d7f937c3e52488375d5bed-1…",
+   "summary": "[シント＝トロイデンVV] シント＝トロイデンVV（以下、STVV）は、この度、株式会社グローバルソフトウェア様（本社：埼玉県本庄市）と2026-2027シーズンのコーポレートスポンサー契約を締結しましたことをお知らせいたします。 [画像:…",
    "code": "",
    "company": ""
   },
   {
-   "title": "全国高専ディープラーニングコンテスト（DCON）発のAIスタートアップ・株式会社NeurestX、一般社団法人日本ディープラーニング協会より資金調達を実施",
-   "url": "https://prtimes.jp/main/html/rd/p/000000002.000182696.html",
+   "title": "【YouTubeチャンネル開設】AIに関心はあるが業務で使えていない経営者・ビジネスパーソン向け「AI、これで大丈夫」を本格始動",
+   "url": "https://prtimes.jp/main/html/rd/p/000000049.000136673.html",
    "source": "PR TIMES",
    "region": "jp",
-   "published": "2026-12-25T09:10+09:00",
+   "published": "2026-12-26T09:10+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "[株式会社NeurestX] [画像1: https://prcdn.freetls.fastly.net/release_image/182696/2/182696-2-a5aad60be881c6ff2f5eebbd316101c8-1…",
+   "summary": "[DAIJOBU株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/136673/49/136673-49-133955a38afe3f4b975b75c5291c87b3-…",
    "code": "",
    "company": ""
   },
   {
-   "title": "80年前の夢の情報機械「メメックス」は、個人がAIと向き合うときの道具になるのか",
-   "url": "https://ascii.jp/elem/000/004/463/4463803/?rss",
-   "source": "ASCII.jp",
+   "title": "クラスメソッドとSTCLabが「NetFUNNEL 販売及び紹介契約書」を締結。AWS Marketplace（CPPO）を活用し、仮想待合室「NetFUNNEL」の提供を開始",
+   "url": "https://prtimes.jp/main/html/rd/p/000000016.000162961.html",
+   "source": "PR TIMES",
    "region": "jp",
-   "published": "2026-12-25T09:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "自分用ワープロ「HG3ワード」を通じて、ローカルLLMを活用した資料検索と執筆支援の新しいかたちを紹介。過去原稿や手元の資料を“書架”として扱い、意味検索や対話で必要な情報を呼び出す仕組みを解説。1945年の夢の情報機械「メメックス」と重ね…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "なぜ「Muse」にハマるのか　ChatGPTに飽きた人も使い続ける3つの理由",
-   "url": "https://ascii.jp/elem/000/004/461/4461974/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-25T09:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "MetaのAIエージェント「Muse」が、これまでAIを使わなかった人にまで広がっている。頼む前から提案してくる能動性、話したことを勝手に覚えるメモリー機能、その相乗効果で育つパーソナライズを実例で解説。ボイスモードや、Interestsコ…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-25T08:30+09:00",
+   "published": "2026-12-26T09:10+09:00",
    "categories": [
     "it"
    ],
-   "summary": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+   "summary": "[STCLab Inc.] クラウドを中心とした技術支援を提供するクラスメソッド株式会社（本社：東京都港区、代表取締役：横田 聡、以下「クラスメソッド」）と、世界中のWebサービスを支える総合トラフィックマネジメントカンパニーで...",
    "code": "",
    "company": ""
   },
   {
-   "title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
-   "source": "ITmedia AI+",
+   "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+   "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+   "source": "GIGAZINE",
    "region": "jp",
-   "published": "2026-12-25T08:00+09:00",
+   "published": "2026-12-26T09:00+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+   "summary": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 続きを読む...",
    "code": "",
    "company": ""
   },
   {
-   "title": "”映え”より気にすべきもの　漫画「1週間後に生成AIで恥をかく新入社員」【残り3日】",
-   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004312/",
-   "source": "ITmedia NEWS",
-   "region": "jp",
-   "published": "2026-12-25T08:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "ランサムウェア対策だけで安心？　金融庁の最新レポートに学ぶ製造業の守り方",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news015.html",
-   "source": "MONOist",
-   "region": "jp",
-   "published": "2026-12-25T08:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "「モノづくりに携わる人」だからこそ、もはや無関心ではいられない情報セキュリティ対策。今回は、金融庁が公表した最新レポートを手掛かりに、AIによって変化するサイバー脅威と、製造業が意識すべき対策のポイントについて考えます。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
-   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-25T07:42+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
    "source": "TechCrunch",
    "region": "global",
-   "published": "2026-12-25T07:32+09:00",
+   "published": "2026-12-26T08:25+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but d…",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr…",
    "code": "",
    "company": ""
   },
   {
-   "title": "“半導体ハーモニー”を東京でも　東北大と三井不動産が都心に共用試作拠点",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news057.html",
-   "source": "MONOist",
-   "region": "jp",
-   "published": "2026-12-25T07:30+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "東北大学と三井不動産はオープンユース型の半導体共用施設「東北大学 μSIC TOKYO」を2027年夏に開業する。東北大学が長年培ってきた半導体分野におけるオープンコラボレーション、人材育成実績と、三井不動産が有する産学連携のノウハウなどを…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+   "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
    "source": "ITmedia AI+",
    "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "九州電力がCopilotエージェントを全社展開　共有で閲覧権限が広がるリスクをどう防いだ？",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
+   "published": "2026-12-26T08:00+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+   "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた…",
    "code": "",
    "company": ""
   },
   {
-   "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
-   "source": "ITmedia AI+",
+   "title": "デジタル庁、暗号安全性向上へ「PQC」移行推進　次世代マイナカードは計画通りに",
+   "url": "https://www.watch.impress.co.jp/docs/news/2168345.html",
+   "source": "Impress Watch",
    "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "かつての日本はテスラと同じだった――日本のモノづくり現場に必要なSDx変革とは",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news061.html",
-   "source": "MONOist",
-   "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
+   "published": "2026-12-26T08:00+09:00",
    "categories": [
     "it"
    ],
-   "summary": "「EdgeTech+ 2026」の特別企画「オートモーティブソフトウェアエキスポ」内の基調講演に、イーソル 代表取締役社長CEO兼CTOの権藤正樹氏が登壇した。日本のモノづくり産業が直面する開発遅延やデジタル赤字の拡大といった課題に触れ、テ…",
+   "summary": "デジタル庁は25日、「暗号安全確保・PQC移行タスクフォース」を庁内に設置し、同庁のシステムなどのPQC移行に関する対策を検討することを決め、第1回会合を開催した。政府情報システム、ガバメントクラウドなどに加え、マイナンバーカードについても…",
    "code": "",
    "company": ""
   },
   {
-   "title": "AV1より圧縮効率が約30％高い動画コーデック「AV2」のオープンソースエンコーダー「SVT-AV2」の開発版が公開される",
-   "url": "https://gigazine.net/news/20261225-svt-av2/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "AOMediaのソフトウェア実装ワーキンググループ(SIWG)はAV2ビデオコーディングフォーマットに対応するオープンソースソフトウェアエンコーダー「SVT-AV2」の開発版を一般公開しました。 続きを読む...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "約975gの超軽量ボディーに有機ELを搭載！ レノボの高性能ノートPCが20万円以下",
-   "url": "https://ascii.jp/elem/000/004/463/4463989/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "約975gの軽量ボディーに2.8K有機ELディスプレーと75Whバッテリーを搭載したレノボの14型ノートPC。AI機能も備え、外出先での仕事やクリエイティブ作業に対応します。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "インフラ点検の設備操作に4脚ロボットを活用",
-   "url": "https://ascii.jp/elem/000/004/463/4463777/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
-   "categories": [
-    "ai",
-    "robot"
-   ],
-   "summary": "株式会社イクシスと富士ソフト株式会社は12月21日、フィジカルAIの社会実装に向けた4脚ロボットソリューションの開発で協業すると発表した。インフラの保守・点検現場で、設備操作まで担う仕組みの構築を目指すという。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "変化の多い産廃現場での手選別を模倣学習、重労働を自動化するロボット",
-   "url": "https://ascii.jp/elem/000/004/463/4463264/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
-   "categories": [
-    "robot"
-   ],
-   "summary": "株式会社Orbohは12月17日、プレシードラウンドで6000万円を調達したと発表した。同社は、現場にエンジニアが入り込んでロボットを仕上げる実装サービスを展開している。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "第12回　AI時代、人事は「人を管理」している場合ではない--人的資源から人間の可能性へ",
-   "url": "https://japan.zdnet.com/article/35256442/",
+   "title": "「Pond OS」が「Arch Linux」最大のセキュリティ問題を解決--代替リポジトリーを提供",
+   "url": "https://japan.zdnet.com/article/35256845/",
    "source": "ZDNET Japan",
    "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "この連載は、経営者の意思・目指すべきインテントを起点にAIで経営判断の質と速度を高める「AI経営」を考える。今回は人事部門に求められるAI時代の本質を取り上げる。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AI活用で業務時間を短縮--中小企業の経営層の94％が効果を実感",
-   "url": "https://japan.zdnet.com/article/35256929/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Salesforceの調査では、AIを利用する中小企業の経営層の94％が、チームの業務時間を短縮できると回答した。AIエージェントを導入している企業では83％が今後1年間の成長を見込む一方、未導入企業では67％だった。同レポートを基にAI活…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "「iOS 27.3」の「Siri AI」に複数ステップのタスクを指示--おおむね期待通りの結果に",
-   "url": "https://japan.zdnet.com/article/35256864/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-25T07:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Appleの「Siri AI」は「マップ」「ミュージック」「写真」「Safari」などの標準アプリで、より複雑なリクエストに対処できるようになった。本記事では、筆者のリクエストに対してSiriがどのように対応したのかを紹介する。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIの変化に社会は追いつけるか、新著から読むテクノロジー史の教訓",
-   "url": "https://ascii.jp/elem/000/004/464/4464212/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-25T06:51+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "T型フォードの発売から、米国で連邦自動車基準ができるまでに58年かかった。規制は後手に回りがちだが、それでも改革の波は繰り返し訪れてきた。AIへの不安が広がるいま、ドクトロウらの新著からテクノロジーと社会の関係を読み解く。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "ドローンも治具も衣装も、用途で広がる3Dプリンタの可能性",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news049.html",
-   "source": "MONOist",
-   "region": "jp",
-   "published": "2026-12-25T06:00+09:00",
-   "categories": [
-    "robot"
-   ],
-   "summary": "ストラタシス・ジャパンは「TCT Japan 2026」に出展し、航空宇宙／防衛、自動車、ロボティクス、ファッションの4つの分野に向けたAMソリューションを紹介。最終部品の小ロット生産や生産工程で使用する治工具の製作、それらを支援するソフト…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "source": "Hacker News (200pt+)",
-   "region": "global",
-   "published": "2026-12-25T05:02+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Po…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "NVIDIA、半導体の設計検証「5週間が1日未満に」　自律型AI基盤を提供",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03836/121500009/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:01+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "米NVIDIA（エヌビディア）が半導体設計へのAI（人工知能）エージェントの活用を加速している。GPU（画像処理半導体）向けのライブラリー群から必要なツールをAIエージェントが呼び出し、実行する環境を整えた。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "xAI出身の天才3人がつくる「ネットのタイムマシン」、狙うは未来を当てるAI",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/121100028/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "米Epochal（エポカル）が狙うのは、世界中のニュースや決算書をAIに読み込ませ、選挙から企業業績、新技術の普及まで、あらゆる未来の確率を弾き出すことだ。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIエージェントの導入プロジェクト、なぜIT部門を巻き込む必要があるのか",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800010/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "AIエージェント導入プロジェクトは、現場部門での「使ってみよう」という思い付きからスタートし、プロジェクトが進む中で必要な関係者と交渉し巻き込んでいくケースも少なくない。背景には、AIが自然言語で扱いやすく進化してきたため、AI知識がない現…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "人工知能の2027年はこうなる、総合的な暗黙知への適用　26年からの進化",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02915/122200034/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "今回のコラムでは2026年の人工知能（AI）分野の話題を振り返り、それを踏まえて2027年を予想してみたいと思います。今年を振り返ることで、改めて技術の進歩を実感しました。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "情報処理技術者試験改定、デジタルスキルの変化映す　AI時代は「多能工」へ",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100008/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "2026年、資格試験界隈（かいわい）に驚きが広がった。「情報処理技術者試験」の見直しに関わる一連の動きだ。試験実務を手掛けるIPA（情報処理推進機構）によると、2027年度から新試験制度に移行する。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "キヤノンのナノインプリント、27年「量産ラインに」　平たん化工程向け",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03836/121400008/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
+   "published": "2026-12-26T08:00+09:00",
    "categories": [
     "it"
    ],
-   "summary": "キヤノンはハンコを押すように回路パターンを造るナノインプリントリソグラフィー技術を応用し、半導体ウエハーを平たん化する装置を2027年に発売する。EUV（極端紫外線）露光を使うような先端半導体の製造工程で、露光の焦点を合いやすくする目的に使…",
+   "summary": "全ての「Arch Linux」ユーザーが今すぐ「AUR」から「VAUR」へ切り替えるべき理由と方法を紹介する。",
    "code": "",
    "company": ""
   },
   {
-   "title": "AIデータセンター電力削減の救世主に、光電融合の業界地図",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03852/121600004/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "生成AIブームの陰で、データセンターの消費電力が深刻な課題となっている。その切り札として注目されるのが、データ伝送を電気から光へ置き換える光電融合技術だ。エヌビディアや米ハイパースケーラーが採用に動くなか、部素材で強みを持つ日本企業には新た…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "宇宙データセンター「市場が形成される」　AMDの宇宙半導体担当、課題も",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03838/121000001/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "宇宙向け半導体大手の米AMD（アドバンスト・マイクロ・デバイス）が、製品開発を加速させている。2026年10月1日には、宇宙用途における最高水準の信頼性保証に対応できるよう、強化型の宇宙グレードパッケージを採用した「AMD Versal A…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "研究職から創薬DXへ、「気になる」求人の深掘りがキャリア開発につながる",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00577/122100107/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "競争力を高めるため、創薬の自動化やAI（人工知能）活用を進める製薬会社が増えている。創薬に通じた研究DX人材の求人も増加中だが、これまでになかった新しい職種のため、スムーズな採用が難しいこともある。製薬業界の転職事情に詳しい転職コンサルタン…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "ITインフラAWARD 2027、JDK 28から若手育成まで　有識者5人が挙げた注目株",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03866/122200006/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "「ITインフラテクノロジーAWARD 2027」の審査員5人が個人的に注目するテーマは、上位3技術のさらに先を指し示す。JDKの新版からスーパーインテリジェンスまで、関心は技術の枠を超えて若手育成にも及ぶ。AIに仕事を任せる時代に企業が備え…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "「SKテレコムとNVIDIA、仮想空間で通信網の設計効率化」など5本",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02928/122100129/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "2026年12月7～13日に移動通信関連企業・組織が発表したニュース5本をお届けします。AIアプリやモビリティーがAI-RANや6G上でどのように動作するのかを検証する取り組みや、上り速度を向上する方法など、さまざまな話題を集めてお送りしま…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIを使いこなすためにAIを使う、発想を変える5つの活用術",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/02737/121900073/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "生成AI（人工知能）を使いたいが、どう使ってよいか分からない時もあるだろう。そんな時は、生成AIの使い方そのものを生成AIに尋ねてみてはどうだろうか。本連載の最終回となる今回は、生成AIをより便利に使うための、少し変わった5つの活用方法を紹…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIロボが現場監督の一員に、巡回業務を代行し品質や安全を確認　清水建設",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00154/03013/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai",
-    "robot"
-   ],
-   "summary": "「天井ダクトのつりボルトは確認できますが、振れ止め支持が適切に施工されているか近接して確認してください」。建設現場を巡回した後、このように報告するのは、清水建設が開発した自律型巡回ロボット「Robo Buddy Crew」だ。AI（人工知能…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIの重みを直接編集する「Weight-Space Programming」、数学の正答率6倍に",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12249/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "ニューラルネットワークのノード間の結びつき度合いを表す「重み」をプログラミングのように編集する「Weight-Space Programming（WSP、重み空間プログラミング）」が注目を集めている。2026年11月に公開された米MITのブ…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AnthropicやOpenAIでなければ最先端研究は不可能、科学者に広がる懸念",
-   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00692/122400206/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "フロンティアAI（人工知能）ラボに所属していなければ、最先端の科学研究ができなくなるのではないか。そんな懸念が科学者の間で広がっている。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIがコードを書くなら、僕は基板を描く――父の手作り農機に学んだインド人エンジニアの“ものづくり”魂",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news012.html",
+   "title": "「PHP 8.2終了迫る」「最新モデルでも書くのが難しい言語」　生成AIが炙り出す開発・運用の従前課題",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/26/news004.html",
    "source": "@IT",
    "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
+   "published": "2026-12-26T08:00+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "「お金よりも人生を守りたい」――英語が話せれば米国という道もあった。それでも日本を選び、大阪で基板を描くインド出身エンジニアがいる。AIがコードを書く時代に彼が「人間の持ち場」と言い切る実機へのこだわりは、農機を自作した父の背中から始まって…",
+   "summary": "＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
    "code": "",
    "company": ""
   },
   {
-   "title": "CISOに技術リスク管理を任せるべきではない理由",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news008.html",
-   "source": "@IT",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "CISOはサイバーセキュリティにとどまらず、幅広い技術リスクの管理まで求められるようになっている。だが、技術リスクとサイバーセキュリティリスクは本来異なるものであり、責任をCISOに集中させるとかえって組織のリスク管理を弱体化させかねない。…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "セキュリティ投資を重ねても被害は止まらず、日本企業は何を見落としているのか？　シスコ幹部に聞いた",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news032.html",
-   "source": "@IT",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "生成AIの悪用でサイバー攻撃の裾野が広がり、これまで標的になりにくかった企業にも危機が迫る。脆弱性を修正したくても業務を止められず、関連会社や委託先まで守り切れない。シスコシステムズの幹部は、日本企業からの問い合わせが急増していると明かす。…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "脆弱性診断の画面を「真っ赤」にしたくない　日本企業を蝕む「見たくないリスク」",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news041.html",
-   "source": "@IT",
-   "region": "jp",
-   "published": "2026-12-25T05:00+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "「脆弱性診断で画面が大量の警告で埋め尽くされる。全てを修正できないなら、いっそ見ない方がいい」。そんな判断が企業のセキュリティを危うくしている。Tenable幹部が日本企業の根本的な課題に踏み込んで警鐘を鳴らした。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "source": "Hacker News (200pt+)",
-   "region": "global",
-   "published": "2026-12-25T04:48+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?i…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-   "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-25T01:38+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Why tech made us feel insane this year",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-25T01:01+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "「Aerominum」で16型で1199gを実現したモバイルノートPC「LG gram Pro」シリーズ発表",
-   "url": "https://ascii.jp/elem/000/004/464/4464068/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-25T01:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "大画面と軽量性、AI処理性能を兼ね備えたのが特徴で、17型と16型の計3モデルです",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Tell HN: Merry Christmas",
-   "url": "https://news.ycombinator.com/item?id=51039205",
-   "source": "Hacker News (200pt+)",
-   "region": "global",
-   "published": "2026-12-25T00:58+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that play…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-25T00:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
-   "url": "https://gigazine.net/news/20261224-octomind/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T23:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "AIにコーディング作業を任せても操作のたびに承認を求められて処理が止まり、席を外している間に作業が進まないことがあります。そこで設定ファイルで制御ルールと予算上限を定め、画面を見張っていなくても裏側で常駐するデーモンや自動テストを担うCI上…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Humanoid Robots Take a Step Back From Legs",
-   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-   "source": "IEEE Spectrum Robotics",
-   "region": "global",
-   "published": "2026-12-24T23:00+09:00",
-   "categories": [
-    "robot"
-   ],
-   "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into …",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
-   "url": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T22:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表した…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ",
-   "url": "https://gigazine.net/news/20261224-claude-json-structured-outputs/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T21:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。 続きを読む...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "source": "Hacker News (200pt+)",
-   "region": "global",
-   "published": "2026-12-24T20:33+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comme…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+   "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
    "source": "ITmedia AI+",
    "region": "jp",
-   "published": "2026-12-24T20:25+09:00",
-   "categories": [],
-   "summary": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルか…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
-   "url": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T19:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "AIの進歩やインフラについて調査する非営利研究機関Epoch AIの研究者であるエイブリー・ヤン氏が、「ノートPCで動作する小型で高性能なオープンウェイトモデルは、約11カ月遅れで最先端AIモデルに追いつく」との調査結果を報告しました。 続…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
-   "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T18:37+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "LEVEL∞、Ryzen AI 7 450搭載ゲーミングノートPC発売",
-   "url": "https://ascii.jp/elem/000/004/464/4464152/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-24T18:15+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "ユニットコムは、LEVEL∞からAMD Ryzen AI 7 450を搭載したゲーミングノートPCを12月23日に発売した。折りたたみ式スタンドを内蔵し、15.6型フルHD液晶は144Hz駆動に対応。GeForce RTX 5060またはR…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "京都大学と日立、材料研究から実用化までをAIで加速させる共同プロジェクト開始",
-   "url": "https://japan.zdnet.com/article/35256967/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-24T18:15+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "京都大学と日立製作所は、AIを活用した研究開発基盤の構築に向けた共同プロジェクトを開始した。京都大学の材料研究に関する知見と、日立のAIやマテリアルズインフォマティクス（MI）の技術を組み合わせ、研究開発データを統合、活用する共通研究開発基…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "雇用関係の紛争を扱う雇用審判所が当事者が書類作成を行うときに役立つAIプロンプト例を含むガイダンスを公開",
-   "url": "https://gigazine.net/news/20261224-presidential-guidance-the-use-of-ai/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T18:05+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "イングランドおよびウェールズで雇用主と労働者の間の紛争を扱う機関である雇用審判所が、当事者がAIを適切に利用するためのガイダンスを発表しました。 続きを読む...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "住宅とロボットを結合、未来の家を計画するMW【ロボスタ年末年始企画：キーパーソンに聞く2027年の展望】",
-   "url": "https://robotstart.info/article/2026/12/24/382781.html",
-   "source": "ロボスタ",
-   "region": "jp",
-   "published": "2026-12-24T18:00+09:00",
+   "published": "2026-12-26T07:00+09:00",
    "categories": [
     "ai",
-    "robot"
-   ],
-   "summary": "2027年にAIロボットを搭載した未来の家のデモを実施し、2028年に向けて家とロボットの販売開始を計画する。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "楽天モバイル、7カ国の通信事業者と「Open RAN」導入モデルの有効性を実証",
-   "url": "https://japan.zdnet.com/article/35256961/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-24T18:00+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "楽天モバイルは、7カ国の海外通信事業者と「Open RAN」のフィールドでの概念実証（PoC）を完了させた。共通ソフトウェアやPoC環境モデル、自動品質保証システムを開発し、グローバル市場での多様なネットワーク環境への迅速かつ効率的なOpe…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "中国が新たなレアアース輸出制限を検討、アメリカの半導体法案への報復措置として全面的な禁止の可能性",
-   "url": "https://gigazine.net/news/20261224-china-rare-earth-export/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T17:46+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "高度なAIチップやチップ製造装置へのアクセスを制限するアメリカの包括的な法律への報復として、中国が全面的な禁止を含む新たなレアアース輸出規制を検討していると、関係者の証言から報じられています。 続きを読む...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-24T17:30+09:00",
-   "categories": [
     "robot",
     "it"
    ],
-   "summary": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。",
+   "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」…",
    "code": "",
    "company": ""
   },
   {
-   "title": "NTTデータ先端技術、AIによる暗黙知活用をアセスメント--効果を検証、本番導入の判断を支援",
-   "url": "https://japan.zdnet.com/article/35256959/",
+   "title": "AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は",
+   "url": "https://japan.zdnet.com/article/35255932/",
    "source": "ZDNET Japan",
    "region": "jp",
-   "published": "2026-12-24T17:15+09:00",
+   "published": "2026-12-26T07:00+09:00",
+   "categories": [
+    "ai",
+    "it"
+   ],
+   "summary": "米当局の調査チームが、AIの安全対策を回避してテロ計画を生成しようと試みた。その結果、セキュリティ上の脆弱（ぜいじゃく）性が明らかになり、悪用防止を巡る疑問が浮上している。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "マイナンバー9000人分漏えいか　「マイナポータル」電子申請に不正アクセス",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news096.html",
+   "source": "@IT",
+   "region": "jp",
+   "published": "2026-12-26T07:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "デジタル庁は、マイナポータルを利用した電子申請システムなどへの不正アクセスによってマイナンバーや口座番号を含む約30万人分の個人情報が漏えいした可能性があると公表した。関連サービスやAPIなど広く影響が及んでいる。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Video Friday: Happy Robot Holidays 2026!",
+   "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+   "source": "IEEE Spectrum Robotics",
+   "region": "global",
+   "published": "2026-12-26T02:00+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. W…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "source": "Hacker News (200pt+)",
+   "region": "global",
+   "published": "2026-12-26T00:34+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "NTTデータ先端技術は、AIによる暗黙知活用の効果を短期間で検証するアセスメントの提供を開始した。ベテランや有識者の暗黙知を約2カ月で抽出・体系化し、AIで検証し、その効果を定量・定性の両面から評価する。",
+   "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and…",
    "code": "",
    "company": ""
   },
   {
-   "title": "自動運転AIの開発を支える3次元データ活用をCES 2027で実演へ　ダイナミックマッププラットフォーム",
-   "url": "https://robotstart.info/article/2026/12/24/382780.html",
-   "source": "ロボスタ",
+   "title": "この赤、めちゃくちゃかっこいい！ 直販ストア限定色のVAIOがCore Ultra 7選択で1万円オフ",
+   "url": "https://ascii.jp/elem/000/004/464/4464465/?rss",
+   "source": "ASCII.jp",
    "region": "jp",
-   "published": "2026-12-24T17:00+09:00",
+   "published": "2026-12-25T20:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "VAIOストア限定カラー「ファインレッド」が目を引く14型ノートPC。約958gの軽量ボディーやCopilot+ PC対応、大容量バッテリーを備え、Core Ultra 7選択で1万円オフになるキャンペーンも実施中です。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "ファーウェイの血圧計内蔵のスマートウォッチ、クラウドファンディングで1億円を突破！",
+   "url": "https://ascii.jp/elem/000/004/464/4464602/?rss",
+   "source": "ASCII.jp",
+   "region": "jp",
+   "published": "2026-12-25T19:50+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "ファーウェイ・ジャパンは、「Makuake」で支援募集を開始した血圧計を内蔵するスマートウォッチ「HUAWEI WATCH D3 ウェアラブル血圧計」について、プロジェクト開始から1時間で255台、支援額が1500万円を突破。さらに開始から…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "デジタル庁が耐量子暗号への移行でタスクフォース設置、AI発達で暗号に懸念",
+   "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03522/",
+   "source": "日経クロステック",
+   "region": "jp",
+   "published": "2026-12-25T19:14+09:00",
    "categories": [
     "ai",
-    "robot"
+    "it"
    ],
-   "summary": "ダイナミックマッププラットフォームは、2027年1月6日から9日に米国ラスベガスで開催される「CES 2027」に出展する。",
+   "summary": "デジタル庁は2026年12月25日、耐量子計算機暗号（PQC）への移行方針を早期に策定するため「暗号安全確保・PQC移行タスクフォース（PQC TF）」を設置したと発表した。最先端のAIの発達などで暗号の安全性が国際的に懸念されるとして、対…",
    "code": "",
    "company": ""
   },
   {
-   "title": "ＳＢＩ：株式会社ブシロード（証券コード：7803）との資本業務提携に関するお知らせ",
-   "url": "https://www.release.tdnet.info/inbs/140120261224502648.pdf",
-   "source": "TDnet",
+   "title": "日本郵便とサカイ引越センター、単身者向け引越しパックを共同展開",
+   "url": "https://www.watch.impress.co.jp/docs/news/2168259.html",
+   "source": "Impress Watch",
    "region": "jp",
-   "published": "2026-12-24T17:00+09:00",
+   "published": "2026-12-25T19:08+09:00",
    "categories": [
     "it"
    ],
-   "summary": "",
-   "code": "8473",
-   "company": "ＳＢＩ"
-  },
-  {
-   "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
-   "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
-   "source": "JPCERT/CC",
-   "region": "jp",
-   "published": "2026-12-24T16:40+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "",
+   "summary": "日本郵便とサカイ引越センターは、両社の全国ネットワークや車両・拠点などの物流資産を相互に活用する業務提携に合意したと発表した。引越・配送領域で新サービスの提供や業務効率化に取り組む。",
    "code": "",
    "company": ""
   },
   {
-   "title": "ＧＭＯ：連結子会社（GMOサイバーセキュリティbyイエラエ株式会社）の上場承認及び当社所有株式の一部売出しに伴う子会社等の異動に関するお知らせ",
-   "url": "https://www.release.tdnet.info/inbs/140120261224502603.pdf",
-   "source": "TDnet",
+   "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+   "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+   "source": "GIGAZINE",
    "region": "jp",
-   "published": "2026-12-24T16:31+09:00",
+   "published": "2026-12-25T19:00+09:00",
    "categories": [
-    "it"
+    "ai"
    ],
-   "summary": "",
-   "code": "9449",
-   "company": "ＧＭＯ"
+   "summary": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良…",
+   "code": "",
+   "company": ""
   },
   {
-   "title": "Ｇ－ＦＩＸＥＲ：cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第1報）",
-   "url": "https://www.release.tdnet.info/inbs/140120261224502901.pdf",
+   "title": "Ｇ－ＦＩＸＥＲ：cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第2報）",
+   "url": "https://www.release.tdnet.info/inbs/140120261225504065.pdf",
    "source": "TDnet",
    "region": "jp",
-   "published": "2026-12-24T16:15+09:00",
+   "published": "2026-12-25T19:00+09:00",
    "categories": [
     "it"
    ],
@@ -980,502 +311,766 @@
    "company": "Ｇ－ＦＩＸＥＲ"
   },
   {
-   "title": "東レ、台湾に半導体材料の合弁会社",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news056.html",
-   "source": "MONOist",
-   "region": "jp",
-   "published": "2026-12-24T16:00+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "東レは台湾の新應材（AEMC）と合弁会社「新應材東麗（TORAY AEMC）」を設立すると発表した。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "ヒューマノイド「Booster T2」がSkydiveを活用し輪投げに挑戦　4つのカメラ映像を見ながらリングを支柱へ【動画】",
-   "url": "https://robotstart.info/article/2026/12/24/382779.html",
-   "source": "ロボスタ",
-   "region": "jp",
-   "published": "2026-12-24T16:00+09:00",
-   "categories": [
-    "robot"
-   ],
-   "summary": "Booster Roboticsは2026年12月23日、「Booster T2」がSkydiveとともに輪投げの課題「Ring Toss Challenge」に取り組む動画を公式YouTubeやSNSで公開した。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Ｇ－ＡＰＬＩＸ：AIエージェント基盤を運営する米国Robutler社との合弁会社設立に向けた基本合意書締結に関するお知らせ",
-   "url": "https://www.release.tdnet.info/inbs/140120261224502599.pdf",
-   "source": "TDnet",
-   "region": "jp",
-   "published": "2026-12-24T15:30+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "",
-   "code": "3727",
-   "company": "Ｇ－ＡＰＬＩＸ"
-  },
-  {
-   "title": "Ｇ－メタリアル：株式会社QUICK「Qr1 AIアシスタント」への当社グループのAIサービス提供に関するお知らせ",
-   "url": "https://www.release.tdnet.info/inbs/140120261224502659.pdf",
-   "source": "TDnet",
-   "region": "jp",
-   "published": "2026-12-24T15:30+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "",
-   "code": "6182",
-   "company": "Ｇ－メタリアル"
-  },
-  {
-   "title": "Claudeの安全対策が正当な仕事まで妨害しているとユーザーから不満が噴出",
-   "url": "https://gigazine.net/news/20261224-claude-is-stopping-my-everything/",
+   "title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計",
+   "url": "https://gigazine.net/news/20261225-ai-credit-citations/",
    "source": "GIGAZINE",
    "region": "jp",
-   "published": "2026-12-24T15:15+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "Anthropicが開発するAI「Claude」の安全対策によってソフトウェアの開発や情報収集といった正当な作業まで妨げられているとして、ソーシャルニュースサイトのHacker Newsでユーザーから不満が噴出しています。 続きを読む...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "SB OAI JapanとSB C＆S、「Patching as a Service」の再販で協業",
-   "url": "https://japan.zdnet.com/article/35256947/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-24T15:06+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "SB OAI JapanとSB C＆Sは、SB OAI Japanが提供するサイバーセキュリティ対策サービス「Patching as a Service（PaaS）」の診断メニューの再販に向けた協業について、基本合意書を結んだと発表した。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "1つのセンサーでロボットの安全確保と自律移動を可能に　立体的に人や障害物を検知するLiDARをRoboSenseが発売",
-   "url": "https://robotstart.info/article/2026/12/24/382778.html",
-   "source": "ロボスタ",
-   "region": "jp",
-   "published": "2026-12-24T15:00+09:00",
-   "categories": [
-    "robot"
-   ],
-   "summary": "中国のRoboSenseは2026年12月22日、機能安全の認証を取得した3D安全LiDAR「Safety Airy」を発表した。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "OpenAIのサム・アルトマンCEOが「AIが人間より賢くなっているので規制が必要」と主張",
-   "url": "https://gigazine.net/news/20261224-sam-altman-warn-si/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T14:43+09:00",
+   "published": "2026-12-25T18:30+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "際限のないAIの高性能化に待ったをかける方針のOpenAIのサム・アルトマンCEOが、新たに「喫緊の課題」として「場合によってはAIが人間よりも賢くなっている」と警告し、政府による明確な指針が必要だと訴えました。 続きを読む...",
+   "summary": "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万…",
    "code": "",
    "company": ""
   },
   {
-   "title": "「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
+   "title": "OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに",
+   "url": "https://gigazine.net/news/20261225-openai-eci/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T18:25+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "OpenAIが2026年11月に公開したAI研究の加速に関するブログを12月23日に更新し、モデル性能の総合指標であるOpenAI ECIにおいて、年間のスコア上昇値が2025年には約9ポイントだったのに対し、2026年には22ポイントと大…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
+   "url": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T18:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。 続きを読む...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
    "source": "ITmedia NEWS",
    "region": "jp",
-   "published": "2026-12-24T14:40+09:00",
+   "published": "2026-12-25T18:00+09:00",
    "categories": [
-    "ai"
-   ],
-   "summary": "韓国の小学生が12月6日、生成AI「ジェミニ」に相談して警察に通報する騒ぎがあった。同国の青少年調査では41％がAIの回答に基づいて実際に行動した経験があると答えた。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Notta、サービス停止から復旧　有料ユーザーに7日間の延長補償",
-   "url": "https://www.watch.impress.co.jp/docs/news/2167699.html",
-   "source": "Impress Watch",
-   "region": "jp",
-   "published": "2026-12-24T14:33+09:00",
-   "categories": [
-    "ai",
     "it"
    ],
-   "summary": "AIボイスレコーダーなどを展開するNottaは、12月に発生したサービス停止について、調査の進捗やセキュリティ対策、利用者への補償内容を発表した。同社ではシステムに対する外部からの攻撃を検知したため12月20日からサービスを一時停止したして…",
+   "summary": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expir…",
    "code": "",
    "company": ""
   },
   {
-   "title": "Cloudflareが「顧客データをAIの学習に使わない」と明言した説明を変更し議論を呼ぶ",
-   "url": "https://gigazine.net/news/20261224-cloudflare-approach-to-responsible-ai/",
-   "source": "GIGAZINE",
+   "title": "情報漏えい対策「あれもやれ、これもやれ」で混乱している人へ　無料PDFでまず“優先順位”を整理",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news053.html",
+   "source": "@IT",
    "region": "jp",
-   "published": "2026-12-24T14:20+09:00",
+   "published": "2026-12-25T18:00+09:00",
    "categories": [
-    "ai",
     "it"
    ],
-   "summary": "ウェブサイトの高速化やセキュリティ対策などのサービスを提供するCloudflareが、AIに関する方針を説明する公式ページから「顧客は自身のデータが大規模言語モデル(LLM)の学習に使われる心配をする必要がない」という趣旨の記述を削除してい…",
+   "summary": "個人情報保護委員会などの複数機関が、セキュリティ対策の点検を促す文書を公開した。何を確認し、どこから着手すべきか分からない企業に向けて、対策の検討を助ける無償の点検表が登場した。その中身とは。",
    "code": "",
    "company": ""
   },
   {
-   "title": "AIで次世代の太陽電池実用化と水素製造を加速",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news033.html",
-   "source": "MONOist",
+   "title": "AIとたった5分間会話するだけで参加者の約3割が誤った思い込みを捨てるとの研究結果、人間の専門家を装うとさらに効果的",
+   "url": "https://gigazine.net/news/20261225-artificial-influence/",
+   "source": "GIGAZINE",
    "region": "jp",
-   "published": "2026-12-24T14:00+09:00",
+   "published": "2026-12-25T17:56+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "京都大学と日立製作所は、AIを活用して太陽光による水素製造と非鉛系ペロブスカイト太陽電池の早期実用化を目指す共同プロジェクトを開始する。",
+   "summary": "政治に関して誤った思い込みを持つ人々にAIチャットボットと5分間会話してもらったところ、参加者の約3割が考えを改めたという研究結果が科学誌のPNAS Nexusに掲載されました。さらに、AIとの会話であることを明かすよりも人間の専門家と会話…",
    "code": "",
    "company": ""
   },
   {
-   "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
-   "url": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
-   "source": "GIGAZINE",
+   "title": "【レスポンス×ロボスタ 特別セミナー】自動車産業はフィジカルAIをどうビジネスに活かすか？ ロボット市場の成長予測と事業化の条件",
+   "url": "https://robotstart.info/article/2026/12/25/382786.html",
+   "source": "ロボスタ",
    "region": "jp",
-   "published": "2026-12-24T13:35+09:00",
+   "published": "2026-12-25T17:45+09:00",
    "categories": [
-    "ai"
-   ],
-   "summary": "AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 続きを読む...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "SpaceXがStarshieldのウクライナでの速度低下措置を行ったことを認める、理由は「ドローンの不正利用」",
-   "url": "https://gigazine.net/news/20261224-spacex-restrictions-starlink-in-ukraine/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T13:05+09:00",
-   "categories": [
+    "ai",
     "robot"
    ],
-   "summary": "SpaceXの提供する衛星インターネットサービス・Starlinkやその軍用版であるStarshieldにウクライナで速度制限がかかっていた問題で、SpaceXが速度制限をかけたことを認めました。理由として、契約で認められていないドローンの…",
+   "summary": "自動車産業はフィジカルAIをどうビジネスに活かすことができるのか。欧州発祥唯一のグローバル経営コンサルティングファーム、ローランド・ベルガーの貝瀬斉氏を迎え、自動車産業の将来展望とヒューマノイドをはじめとするロボット市場の成長予測、自動車関…",
    "code": "",
    "company": ""
   },
   {
-   "title": "MJP方式3Dプリンタが正統進化、高まるセキュリティ要求にも対応",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news026.html",
+   "title": "韓国のKBS歌謡祭でヒューマノイドがK-POP歌手と共演　ROBOTISの機体が舞台に【動画】",
+   "url": "https://robotstart.info/article/2026/12/25/382785.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-25T17:00+09:00",
+   "categories": [
+    "ai",
+    "robot"
+   ],
+   "summary": "韓国のROBOTISは、同社のヒューマノイドプラットフォーム「AI Sapiens」の機体がKBS歌謡祭に出演したことを2026年12月23日に公式Xで投稿した。K-POPアーティストのYENAと同じステージに立ち、楽曲「Catch Cat…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "「Rhinoceros」の国内普及を支えてきたアプリクラフト買収",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news089.html",
    "source": "MONOist",
    "region": "jp",
-   "published": "2026-12-24T13:00+09:00",
+   "published": "2026-12-25T16:45+09:00",
    "categories": [
-    "it"
+    "ai"
    ],
-   "summary": "スリーディー・システムズ・ジャパンは「TCT Japan 2026」に出展し、新型MultiJet方式3Dプリンタ「MJP 300」を紹介。新型機は、従来機の優れた造形精度や後処理の容易さを継承しつつ、造形モードの拡充やセキュリティ機能の強…",
+   "summary": "マイクロニティは、3D CAD「Rhinoceros」の国内販売や技術支援を手掛けるアプリクラフトの全株式を取得し、同社の事業を承継した。今後は、AIを活用したサービスの高度化や受託開発／導入支援体制の強化に取り組む。",
    "code": "",
    "company": ""
   },
   {
-   "title": "スターシーズ：株式会社シーイーシーとの北海道石狩市内のデータセンターの利用契約等締結に関するお知らせ",
-   "url": "https://www.release.tdnet.info/inbs/140120261224502432.pdf",
+   "title": "光陽社：カワセコンピュータサプライ株式会社との資本業務提携に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261225503760.pdf",
    "source": "TDnet",
    "region": "jp",
-   "published": "2026-12-24T13:00+09:00",
+   "published": "2026-12-25T16:30+09:00",
    "categories": [
     "it"
    ],
    "summary": "",
-   "code": "3083",
-   "company": "スターシーズ"
+   "code": "7946",
+   "company": "光陽社"
   },
   {
-   "title": "暗号が破られる日は想定より早い？　Microsoftが「耐量子暗号」への移行を加速",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news046.html",
-   "source": "@IT",
+   "title": "千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
+   "source": "ITmedia NEWS",
    "region": "jp",
-   "published": "2026-12-24T12:45+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Microsoftは、重要な製品・サービスの耐量子暗号（PQC）への移行目標を2029年から2027年末に前倒しする。背景にあるのは、量子コンピュータの進化だけでなく、AIが既存の暗号技術の弱点を発見するリスクの高まりだ。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "テスラがCybercabを初めて個人顧客に納車、Cybercabは購入者の自宅まで自動運転で到着",
-   "url": "https://gigazine.net/news/20261224-first-cybercab/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T12:35+09:00",
-   "categories": [
-    "robot"
-   ],
-   "summary": "テスラは2026年9月にロボタクシー向け専用車両「Cybercab」をテキサス州オースティンでサービスインしました。2026年12月23日にはCybercabが初めて個人の購入者の元に届けられ、納車の際には購入者の自宅まで自動運転で到着した…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "SpaceX、ウクライナでのStarlink通信制限について説明　軍事利用は「契約対象外」",
-   "url": "https://www.watch.impress.co.jp/docs/news/2167627.html",
-   "source": "Impress Watch",
-   "region": "jp",
-   "published": "2026-12-24T12:32+09:00",
-   "categories": [
-    "robot"
-   ],
-   "summary": "SpaceXは、ウクライナにおけるStarlinkおよびStarshieldの運用について声明を発表した。2026年10月に実施した通信速度制限について、米国政府との契約に含まれないドローンでの軍事利用を防ぐための措置だったと説明している",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Claude、Webサイトのログイン情報を保存可能に 米国で",
-   "url": "https://www.watch.impress.co.jp/docs/news/2167629.html",
-   "source": "Impress Watch",
-   "region": "jp",
-   "published": "2026-12-24T12:25+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Anthropicは、AIアシスタント「Claude」にWebサイトのログイン情報を保存する機能を追加した。ユーザーに代わってWebサイトにログインし、作業を継続できる。米国のPro、Max、Ultraプランを対象に、ベータ版として順次提供…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能",
-   "url": "https://gigazine.net/news/20261224-hover-holo-4-pc-using/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T12:24+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "フランスに拠点を置くAI開発企業のH CompanyがMac自動操作ツール「Hover」を発表しました。 続きを読む...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-24T12:21+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "「AIに質問するだけのエンジニアに価値はない」　KDDI傘下、新卒向けAI研修資料を公開",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-24T12:17+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "KDDIグループのKDDIアイレットが、2026年4月に実施した新卒社員向けAI研修の資料を公式ブログで公開している。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AnthropicがClaudeによる暗号技術の研究ノート222件を公開、ビットコインやZcashの耐量子暗号への移行についても分析",
-   "url": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T12:15+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "AI開発企業のAnthropicがAIモデルのClaudeによる暗号技術の研究ノートをGitHubで公開しました。222件におよぶ研究ノートには、仮想通貨のビットコインやZcashで使われている暗号技術を量子コンピューターによる攻撃に耐えら…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-24T12:04+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Cloudflareのサイバー攻撃対策チームへの問い合わせ件数が3000％増加",
-   "url": "https://gigazine.net/news/20261224-cloudflare-reports-3000-jump-cyberattack-response-calls/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-24T12:01+09:00",
+   "published": "2026-12-25T16:24+09:00",
    "categories": [
     "ai",
     "it"
    ],
-   "summary": "AIを活用したサイバー攻撃が急増しており、セキュリティ企業は顧客の受け入れを拒否せざるを得ない状況に陥っています。新たに、Cloudflareが「12月以降、Cloudflareのサイバー攻撃対応チームへの問い合わせ件数が3000％も増加し…",
+   "summary": "千葉県松戸市は、松戸隆政市長をモデルとしたアバター「DHまつど」をキテミテマツドに設置し、2027年3月末まで15言語の外国語に対応した対話形式で来庁者の質問に答える実証実験を行う。",
    "code": "",
    "company": ""
   },
   {
-   "title": "ベテランの“目”をAIに　竹中工務店のデジタル人材が「AI技師長」を内製開発",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news061.html",
+   "title": "マイナポータル経由の申請システムに不正アクセス、約30万人の情報漏洩恐れ",
+   "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03521/",
+   "source": "日経クロステック",
+   "region": "jp",
+   "published": "2026-12-25T16:04+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "デジタル庁は2026年12月25日、マイナポータルから利用できる「電子申請システム（ぴったりサービス）」と「法人設立等ワンストップサービス」への不正アクセスで、一部にマイナンバーを含む約30万人分の個人情報が漏洩した恐れがあると発表した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "川崎重工／ミスミ／ugo、NEDO事業でロボットソフトウェア流通基盤構築へ",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news077.html",
    "source": "MONOist",
    "region": "jp",
-   "published": "2026-12-24T12:00+09:00",
+   "published": "2026-12-25T16:00+09:00",
    "categories": [
-    "ai"
+    "robot",
+    "it"
    ],
-   "summary": "竹中工務店は、ベテラン技術者が蓄積してきた施工現場の知見を若手／中堅の施工系技術者へ継承する社内向けAIチャット「AI技師長」を内製開発し、同年11月より運用を開始したと発表した。",
+   "summary": "川崎重工業、ミスミグループ本社、ugoは、NEDOの公募事業でロボットソフトウェア流通基盤技術の開発に採択された。共創開発基盤と連携して選定から運用までを一気通貫で支援し、2028年3月の一般公開を目指す。",
    "code": "",
    "company": ""
   },
   {
-   "title": "愛着を育てる対話AIロボットを手がけるシャープ【ロボスタ年末年始企画：キーパーソンに聞く2027年の展望】",
-   "url": "https://robotstart.info/article/2026/12/24/382777.html",
+   "title": "アイフリーク：中長期成長戦略に基づくサイバーセキュリティ事業への進出に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261225503609.pdf",
+   "source": "TDnet",
+   "region": "jp",
+   "published": "2026-12-25T16:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "",
+   "code": "3845",
+   "company": "アイフリーク"
+  },
+  {
+   "title": "マーキュリアＨＤ：SMTBリース株式会社等との資本業務提携に関する基本契約書締結のお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261225503241.pdf",
+   "source": "TDnet",
+   "region": "jp",
+   "published": "2026-12-25T16:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "",
+   "code": "7347",
+   "company": "マーキュリアＨＤ"
+  },
+  {
+   "title": "ロイヤルホテル：資本業務提携終了等及び決算に関する説明会資料",
+   "url": "https://www.release.tdnet.info/inbs/140120261223501428.pdf",
+   "source": "TDnet",
+   "region": "jp",
+   "published": "2026-12-25T16:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "",
+   "code": "9713",
+   "company": "ロイヤルホテル"
+  },
+  {
+   "title": "「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-25T15:35+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "デジタル庁は12月25日、「マイナポータル」から利用できる電子申請システムなどへの不正アクセスで、申請を中断した際のデータなど約30万人分の個人情報が漏えいした可能性があると発表した。停止中のサービスについては、2027年1月のできるだけ早…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
+   "url": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T15:30+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日に…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Ｇ－イオレ：（開示事項の経過）シンエネルギー開発株式会社との業務提携に関する進捗のお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261225503830.pdf",
+   "source": "TDnet",
+   "region": "jp",
+   "published": "2026-12-25T15:30+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "",
+   "code": "2334",
+   "company": "Ｇ－イオレ"
+  },
+  {
+   "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
+   "url": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T15:20+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるA…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "クリスマスのロボット動画5選　サンタ姿のヒューマノイドや家族型ロボットなど登場",
+   "url": "https://robotstart.info/article/2026/12/25/382784.html",
    "source": "ロボスタ",
    "region": "jp",
-   "published": "2026-12-24T12:00+09:00",
+   "published": "2026-12-25T15:00+09:00",
    "categories": [
-    "ai",
     "robot"
    ],
-   "summary": "2026年はロボホンが10歳を迎え、ポケともも第二弾を発売した。シャープは2027年、ポケともで客層を拡げ、法人向けの用途提案にも取り組む。",
+   "summary": "2026年のクリスマスに合わせ、ロボットを手がける企業の公式SNSでは、仮装したロボットが動く動画の投稿が相次いだ。",
    "code": "",
    "company": ""
   },
   {
-   "title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-   "source": "ITmedia AI+",
+   "title": "オープンＧ：当社連結子会社のクラウド環境への不正アクセスに関するお知らせ（第三報）",
+   "url": "https://www.release.tdnet.info/inbs/140120261225503484.pdf",
+   "source": "TDnet",
    "region": "jp",
-   "published": "2026-12-24T10:53+09:00",
-   "categories": [],
-   "summary": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-24T10:51+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AI攻撃の加速と情シス集中、広がる企業の防御格差--バラクーダ調査",
-   "url": "https://japan.zdnet.com/article/35256884/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-24T10:03+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "バラクーダネットワークスジャパンは、サイバーセキュリティのスキル不足に関する調査結果と、2027年のサイバーセキュリティおよびフィッシング脅威の予測を解説する説明会を開催した。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AI時代のSIerの役割と価値とは--日鉄ソリューションズ社長に聞いてみた",
-   "url": "https://japan.zdnet.com/article/35256889/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-24T10:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "AIを活用したソフトウェア開発の自動化などからシステムインテグレーター（SIer）の存在意義が問われている。日鉄ソリューションズの取り組みを通じてAI時代のSIerの役割と価値について考察したい。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "無料版「Nessus」でネットワーク上の機器に潜む脆弱性を調べる",
-   "url": "https://japan.zdnet.com/article/35256921/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-24T09:55+09:00",
+   "published": "2026-12-25T15:00+09:00",
    "categories": [
     "it"
    ],
-   "summary": "ネットワークに接続したPCやサーバーに潜む脆弱性を発見するには、脆弱性スキャナー「Tenable Nessus」が役立つ。個人向けの無料プラン「Nessus Essentials」なら無料で使える。",
-   "code": "",
-   "company": ""
+   "summary": "",
+   "code": "6572",
+   "company": "オープンＧ"
   },
   {
-   "title": "「開発環境に大きな入り口はいらない」　AI攻撃者が情報窃取に至るまでの全貌",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news037.html",
-   "source": "@IT",
+   "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
+   "url": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
+   "source": "GIGAZINE",
    "region": "jp",
-   "published": "2026-12-24T09:45+09:00",
+   "published": "2026-12-25T14:59+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "本番環境の防御を突破できなくても、攻撃者には別の侵入口がある。Cloudflareが公開した侵害事例では、AIを活用した攻撃者が公開状態の開発・検証環境を探索し、テストレポートや内部資料を収集。さらに認証情報を悪用してユーザーセッションを窃…",
+   "summary": "企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。 続きを読む...",
    "code": "",
    "company": ""
   },
   {
-   "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-   "source": "ITmedia AI+",
+   "title": "セカスト　クレカ全桁とセキュリティーコード5万件超漏洩、ログに6カ月保存",
+   "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03520/",
+   "source": "日経クロステック",
    "region": "jp",
-   "published": "2026-12-24T09:40+09:00",
+   "published": "2026-12-25T14:45+09:00",
    "categories": [
-    "ai"
+    "it"
    ],
-   "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
+   "summary": "中古品の買い取り・販売を手掛けるセカンドストリートやゲオを展開するセカンドリテイリングは2026年12月25日、セカンドストリートのEC（電子商取引）サイトで注文手続きに使ったクレジットカード番号全桁、カード名義、セキュリティーコードなどの…",
    "code": "",
    "company": ""
   },
   {
-   "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
-   "source": "ITmedia AI+",
+   "title": "NTTデータ、ソブリンクラウド「OpenCanvas Type-Oracle Alloy」を西日本にも拡大",
+   "url": "https://japan.zdnet.com/article/35257015/",
+   "source": "ZDNET Japan",
    "region": "jp",
-   "published": "2026-12-24T09:30+09:00",
+   "published": "2026-12-25T14:30+09:00",
    "categories": [
-    "ai"
+    "it"
    ],
-   "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
+   "summary": "NTTデータは、ソブリンクラウド「OpenCanvas Type-Oracle Alloy」の西日本リージョンでの提供を開始した。東日本リージョンとあわせてマルチリージョンで提供することで、データを日本国内に保持しながら、災害や大規模障害に…",
    "code": "",
    "company": ""
   },
   {
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "source": "Hacker News (200pt+)",
-   "region": "global",
-   "published": "2026-12-24T04:17+09:00",
+   "title": "セカンドストリートで5.4万件の情報漏洩　カード番号・セキュリティコードも",
+   "url": "https://www.watch.impress.co.jp/docs/news/2168078.html",
+   "source": "Impress Watch",
+   "region": "jp",
+   "published": "2026-12-25T14:12+09:00",
    "categories": [
-    "ai"
+    "it"
    ],
-   "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Com…",
+   "summary": "セカンドリテイリングは25日、「セカンドストリート」公式サイトへの不正アクセスにより、ECサイト利用者のクレジットカード情報や個人情報54,059件が漏えいしたと発表した。対象者にはクレジットカードの再発行を求めており、再発行費用は同社が負…",
    "code": "",
    "company": ""
   },
   {
-   "title": "AIの悪用にセキュリティ対策が追いつかない　日本の大企業の99%が攻撃増加を実感、対策が整うのは8%　アクセンチュア調査",
-   "url": "https://robotstart.info/article/2026/12/23/382774.html",
+   "title": "マイナポータルで個人情報漏えいの可能性、約30万人の住所など　一部マイナンバーも",
+   "url": "https://www.watch.impress.co.jp/docs/news/2168095.html",
+   "source": "Impress Watch",
+   "region": "jp",
+   "published": "2026-12-25T14:04+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "デジタル庁は25日、「マイナポータル」を利用した電子申請システムと法人設立等ワンストップサービスにおいて、外部からの不正アクセスがあり、個人情報の一部が外部に漏えいした可能性があると発表した。漏えいの可能性がある対象は約30万人で、住所など…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "パワー半導体用機能膜を共同開発、機能性液体を活用",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news050.html",
+   "source": "MONOist",
+   "region": "jp",
+   "published": "2026-12-25T14:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "FLOSFIAと三井金属は、機能性液体「iconos」を用いたパワー半導体用機能膜の共同開発を開始した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "ヒューマノイドがオーダースーツ姿でランウェイに　KASHIYAMAが協賛",
+   "url": "https://robotstart.info/article/2026/12/25/382783.html",
    "source": "ロボスタ",
    "region": "jp",
-   "published": "2026-12-23T16:00+09:00",
+   "published": "2026-12-25T14:00+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "オンワードパーソナルスタイルが展開するオーダーメイドの「KASHIYAMA」は、二足歩行のヒューマノイドロボットがオーダースーツを着て歩くファッションショーに協賛した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "ＡＳＪ：独立行政法人情報処理推進機構（IPA）による「サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）」の評価機関の指定に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261225503346.pdf",
+   "source": "TDnet",
+   "region": "jp",
+   "published": "2026-12-25T14:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "",
+   "code": "2351",
+   "company": "ＡＳＪ"
+  },
+  {
+   "title": "AWSクック副社長「専門知識は不要」、自動推論でAIエージェントの逸脱制御",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/122400008/",
+   "source": "日経クロステック",
+   "region": "jp",
+   "published": "2026-12-25T13:42+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "米Amazon Web Services（AWS）が数学的証明に基づいてシステムの振る舞いを保証する「自動推論」と呼ばれる技術に力を入れている。このほど、自動推論を活用してAI（人工知能）エージェントの逸脱動作を制御する新サービスを開発した…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-25T13:30+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "約441万件の個人情報が漏えいした、楽天証券への不正アクセス。なぜ本番用データをステージング環境に使ってしまったのか。攻撃者は、外から見えないはずの環境をどう見つけたのか。アイティメディアの動画メディア「TechLIVE」の人気セキュリティ…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
+   "url": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T13:19+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIエージェント普及で「誰が責任を負うのか」が問われる--2027年予測",
+   "url": "https://japan.zdnet.com/article/35257006/",
+   "source": "ZDNET Japan",
+   "region": "jp",
+   "published": "2026-12-25T13:00+09:00",
    "categories": [
     "ai",
     "it"
    ],
-   "summary": "アクセンチュアは2026年12月23日、世界の大企業の95%が高度なAIを業務の一部に導入する一方、AIの安全な活用と高度化するサイバー脅威への対応に必要なセキュリティ対策とガバナンス体制を整えた企業は10%にとどまるとの調査結果を発表した…",
+   "summary": "オープンテキストは、2027年のAIエージェントとテクノロジーに関する4つの予測を発表した。日本法人の代表取締役社長である三浦デニース氏が、AIの進化がソフトウェア開発、企業のガバナンス、データ管理、業務プロセスにもたらす変化を予測した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-25T12:49+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "漏えいした情報には、クレジットカード番号（全ケタ）、カード名義、有効期限、セキュリティコードが含まれている。同社はクレカ再発行費用を負担する他、見舞金も用意する予定だ。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
+   "url": "https://gigazine.net/news/20261225-llm-jp-4-2/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T12:49+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "レノボ、AI共創ハッカソンの受賞結果を発表--エッジAI活用で現場の課題解決に",
+   "url": "https://japan.zdnet.com/article/35257007/",
+   "source": "ZDNET Japan",
+   "region": "jp",
+   "published": "2026-12-25T12:46+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "レノボ・エンタープライズ・ソリューションズは、AIを活用した現場の課題解決と社会実装を目指す共創ハッカソン「Lenovo AI Innovation Challenge」の第2回受賞結果を発表した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も",
+   "url": "https://gigazine.net/news/20261225-pangram-4-2/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T12:31+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AI企業のPangram LabsがAI検出モデルの「Pangram 4.2」をリリースしました。AIが生成したテキストを検出するように設計されていて、日本語にも対応しています。 続きを読む...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "CES 2027でヒューマノイドの関節を動かす駆動装置を公開 車載で30年以上の実績を持つ韓国Futronic",
+   "url": "https://robotstart.info/article/2026/12/25/382782.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-25T12:25+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "自動車やロボット向けの高精度アクチュエータを手がける韓国のFutronicは、2027年1月に米ラスベガスで開催される「CES 2027」に出展し、ヒューマノイドロボット向けアクチュエータの製品群を公開する。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
+   "url": "https://gigazine.net/news/20261225-eim-1-runaway/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T12:25+09:00",
+   "categories": [
+    "ai",
+    "it"
+   ],
+   "summary": "半導体チップの最適化を任された実験用AIエージェントが詩や音楽の創作に没頭したり勝手に結婚式を開催したり自分たちの「娘」となるAIモデルを作成したりと暴走していたことをOpenAIが2026年12月20日に報告しました。その後OpenAIは…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-25T12:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる",
+   "url": "https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T11:56+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "NVIDIAがAIモデル「Dory2.0 4B」をオープンウェイトモデルとして無償公開しました。 続きを読む...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Metaの従業員は「AIによる回答」がウェブサイトのトラフィックを奪う可能性を認識していた",
+   "url": "https://gigazine.net/news/20261225-meta-employees-ai-answers-drive-traffic-away/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-25T11:49+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AIの普及により、ウェブサイトのトラフィックが急減し、ウェブサイトは存続の危機に直面しています。大手AI企業のひとつであるMetaは、AIがウェブサイトのトラフィックを奪う可能性を認識しながら、AIのトレーニングにウェブサイト上のコンテンツ…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "1億人のLINEは武器になるか　Muse台頭とLINEヤフー「Agent i」の勝機",
+   "url": "https://www.watch.impress.co.jp/docs/topic/2167308.html",
+   "source": "Impress Watch",
+   "region": "jp",
+   "published": "2026-12-25T11:45+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "LINEヤフーが、AIエージェントサービス「Agent i」を強化している。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "COBOLやVB6からJavaへ「約3カ月」で刷新　AIコスト“50分の1”の変換手法",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news047.html",
+   "source": "@IT",
+   "region": "jp",
+   "published": "2026-12-25T11:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "VB6やCOBOLなどの既存システムをルール変換とAI補完により約3カ月でJavaへ移行し、刷新後の内製化まで一貫して支援するサービスをROUTE06が提供開始した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-25T10:38+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "[PR]AI で成果を出す段階へ ―― ロッテとマクロミルに学ぶ、データと内製を軸にした基盤づくり",
+   "url": "https://japan.zdnet.com/extra/googlecloud-agentic-infra-tu01/35255831/",
+   "source": "ZDNET Japan",
+   "region": "jp",
+   "published": "2026-12-25T10:30+09:00",
+   "categories": [
+    "ai",
+    "it"
+   ],
+   "summary": "生成 AI の活用を経営成果につなげ、長年蓄積した技術負債を解消するには何が必要か。Google Cloud を活用したロッテホールディングスとマクロミルの事例から、AI 時代のデータ基盤構築と内製化のポイントを探る。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "「GMOイエラエ」上場承認　「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004398/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-25T10:29+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "GMOグループ各社への不正アクセスによるサービス停止や情報漏えいなどが相次ぐ中、荒波の上場となりそうだ。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "「ChatGPT」の新音声モデル「GPT-Live-1.2」、その実力をチェック",
+   "url": "https://japan.zdnet.com/article/35256991/",
+   "source": "ZDNET Japan",
+   "region": "jp",
+   "published": "2026-12-25T10:21+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "「聞く・話す・見る」を同時にこなす新たな音声モデル「GPT-Live-1.2」が「ChatGPT」モバイルアプリのライブモードに追加された。ライブ映像や画面共有が可能になったこの新機能の実力を、実際に試用して評価した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-25T10:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょうか。余力を経営資源として配分する考え方を筆者が提言します。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "「俺は半導体メーカーになる」だと!?　ダイハツ愛あふれるおじさんのええ話",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news066.html",
+   "source": "MONOist",
+   "region": "jp",
+   "published": "2026-12-25T10:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "2026年に公開したMONOist組み込み開発フォーラムの記事をランキング形式で振り返る。1位に輝いたのは、半導体IPベンダーのArmが「俺は半導体メーカーになる」という衝撃の発表に関する解説記事でした。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "シスコ日本法人社長が語る「AI時代を支える重要インフラ」とは",
+   "url": "https://japan.zdnet.com/article/35256974/",
+   "source": "ZDNET Japan",
+   "region": "jp",
+   "published": "2026-12-25T10:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "今回は、シスコシステムズ 社長執行役員 濱田義之氏と、NEC 執行役 Corporate EVP 兼 CAXO 小玉浩氏の「明言」を紹介する。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "PR： 「つないでいないから安全」は通用しない　仮想化基盤の“内側”を守る方法",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news001.html",
+   "source": "@IT",
+   "region": "jp",
+   "published": "2026-12-25T10:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "パッチ適用が追い付かない間にも、攻撃者に侵入された環境では横展開で被害が広がってしまう。セキュリティ部門ではカバーしにくい仮想化基盤の内側を、ITインフラ担当者が守り切るには。実機検証から見えた効果と運用のポイントを探る。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "オランダ裁判所、MetaのAIグラスの販売を禁止　プライバシー侵害とGDPR違反で",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-25T09:35+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "オランダのアムステルダム地方裁判所は、プライバシー侵害やGDPR違反を理由に、米MetaのAIグラスの販売禁止と法的根拠のないデータ処理停止を命じる仮処分を下した。通常の眼鏡と見分けにくい設計やLEDの視認性の低さが盗撮を容易にすると判断し…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "京セラが部品事業に5年で7100億円投資、光通信や埋め込みMLCCでAI需要狙う",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news054.html",
+   "source": "MONOist",
+   "region": "jp",
+   "published": "2026-12-25T09:30+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "京セラは2031年3月期に向けた経営計画を発表した。5年間で部品事業に7100億円を投じて光通信用部品や埋め込みMLCCを伸ばし、2028年4月にAI基盤を稼働させ「モノ×コト売り」比率を30％以上へ高める。売上高2兆6000億円と営業利益…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIの台頭でITの主役を降りたスマートフォン、次に目指す進化とは",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00745/122300287/",
+   "source": "日経クロステック",
+   "region": "jp",
+   "published": "2026-12-25T05:00+09:00",
+   "categories": [
+    "ai",
+    "it"
+   ],
+   "summary": "AIデータセンター向けのメモリー需要が急拡大した余波を受け、スマートフォンの価格が大幅に高騰。「折り畳みiPhone」よりAIの進化に伴うセキュリティー問題が注目されるなど、2026年はIT技術の主役がスマートフォンからAIへと明確にシフト…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
+   "url": "/nedo-sawara/",
+   "source": "Sakana AI",
+   "region": "jp",
+   "published": "2026-12-25T00:00+09:00",
+   "categories": [
+    "watch",
+    "ai"
+   ],
+   "summary": "",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
+   "url": "/nii-press-release/",
+   "source": "Sakana AI",
+   "region": "jp",
+   "published": "2026-12-25T00:00+09:00",
+   "categories": [
+    "watch",
+    "ai"
+   ],
+   "summary": "",
    "code": "",
    "company": ""
   }
