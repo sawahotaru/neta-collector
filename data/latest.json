@@ -1,255 +1,646 @@
 {
- "generated_at": "2026-12-27T08:51+09:00",
+ "generated_at": "2026-12-28T09:06+09:00",
  "window_hours": 48,
- "count": 19,
+ "count": 49,
  "errors": [
   "The Robot Report: HTTPError: 403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/"
  ],
  "items": [
   {
-   "title": "AI応対評価「Dr.Tel」とモビルスの「MooA CommNavi」がシステム連携を開始",
-   "url": "https://prtimes.jp/main/html/rd/p/000000132.000015527.html",
-   "source": "PR TIMES",
-   "region": "jp",
-   "published": "2026-12-27T08:40+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "[株式会社スタジアム] 株式会社エクサウィザーズ（東京都港区、代表取締役社長 CEO：春田 真、以下エクサウィザーズ）のグループ会社である株式会社スタジアム（東京都港区、代表取締役：河嶋 孝俊、以下スタジアム）は、モビルス株式...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "『世界史の中の明治維新 なぜ日本は「帝国」を目指したのか』加藤聖文 著 読書会開催のお知らせ",
-   "url": "https://prtimes.jp/main/html/rd/p/000000071.000183816.html",
-   "source": "PR TIMES",
-   "region": "jp",
-   "published": "2026-12-27T08:10+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は『世界史の中の明治維新 なぜ日本は「帝国」を目指したのか』（加藤聖文著）をテーマとした読書会を開催いたします。なお、本読書会の講師は、弊社の...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-27T08:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AI…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-27T08:00+09:00",
-   "categories": [
-    "ai",
-    "robot"
-   ],
-   "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-27T08:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-27T08:00+09:00",
-   "categories": [
-    "ai",
-    "robot"
-   ],
-   "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "「インフラエンジニアに残される仕事」は何か？　AI時代にこそ問われる技術力",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
-   "source": "@IT",
-   "region": "jp",
-   "published": "2026-12-27T08:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "AIの活用は、ITインフラの設計から構築、運用・保守にまで広がっています。専門的な知識や経験を持つエンジニアが担ってきた仕事をAIが担うようになる中、インフラエンジニアにはどのような役割が求められるのでしょうか。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "『起業家のためのスタートアップM&A入門』松井克成 著 読書会開催のお知らせ",
-   "url": "https://prtimes.jp/main/html/rd/p/000000076.000183816.html",
-   "source": "PR TIMES",
-   "region": "jp",
-   "published": "2026-12-27T07:10+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は『起業家のためのスタートアップM&A入門――企業価値を最大化するもう1つの方法』（松井克成著）をテーマとした読書会を開催いたします。なお、本...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "『マネー・ボール〔完全版〕』マイケル・ルイス 著／中山宥 訳 読書会開催のお知らせ",
-   "url": "https://prtimes.jp/main/html/rd/p/000000070.000183816.html",
-   "source": "PR TIMES",
-   "region": "jp",
-   "published": "2026-12-27T07:10+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は『マネー・ボール〔完全版〕』（マイケル・ルイス著、中山宥訳）をテーマとした読書会を開催いたします。なお、本読書会の講師は、弊社のコンサルタ...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "『コメ高騰の深層 JA農協の圧力に屈した減反の大罪』山下一仁 著 読書会開催のお知らせ",
-   "url": "https://prtimes.jp/main/html/rd/p/000000069.000183816.html",
-   "source": "PR TIMES",
-   "region": "jp",
-   "published": "2026-12-27T07:10+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は『コメ高騰の深層――JA農協の圧力に屈した減反の大罪』（山下一仁著）をテーマとした読書会を開催いたします。なお、本読書会の講師は、弊社のコンサ...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "【レポート無料公開】AI検索対策をしているのに、問い合わせが伸びないのはなぜ？",
-   "url": "https://prtimes.jp/main/html/rd/p/000000681.000037205.html",
-   "source": "PR TIMES",
-   "region": "jp",
-   "published": "2026-12-27T07:10+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "[株式会社カンリー] [画像1: https://prcdn.freetls.fastly.net/release_image/37205/681/37205-681-c15cef51ed219957c513276d3ea8d78c-755…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "院長・事務長の仕事に、AI秘書を。Ninjinhonpo、クリニック向けAI導入・運用サービスを開始",
-   "url": "https://prtimes.jp/main/html/rd/p/000000001.000196883.html",
-   "source": "PR TIMES",
-   "region": "jp",
-   "published": "2026-12-27T07:10+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "[NINJIN HONPO - FZCO] NINJIN HONPO - FZCO（ブランド名：Ninjinhonpo）は、2026年12月1日、クリニックの院長・事務長を対象としたAI秘書の導入・運用コンサルティングサービスを開始しました…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-27T06:30+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-27T03:25+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "source": "Hacker News (200pt+)",
-   "region": "global",
-   "published": "2026-12-27T01:19+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?i…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
-   "url": "https://gigazine.net/news/20261226-pomerado/",
+   "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能",
+   "url": "https://gigazine.net/news/20261228-adguard-vpn-windows-mac/",
    "source": "GIGAZINE",
    "region": "jp",
-   "published": "2026-12-26T18:00+09:00",
+   "published": "2026-12-28T09:00+09:00",
    "categories": [
-    "ai"
+    "it"
    ],
-   "summary": "AIエージェントと外部サービスをつなぐ共通規格としてMCPが使われていますが、多くのウェブサイトは公式APIやMCPサーバーを用意しておらず、従来のブラウザ操作型エージェントでは毎回AIが画面を判断するため速度やコストが課題です。そこでAP…",
+   "summary": "ホテルやカフェの公衆Wi-FiにノートPCをつないで仕事をするときには通信の安全性が気になりますが、そんな時に役立つのが通信を暗号化できるVPNです。以前iPhoneとAndroidで使ってみた「AdGuard VPN」はWindowsやM…",
    "code": "",
    "company": ""
   },
   {
-   "title": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！",
-   "url": "https://ascii.jp/elem/000/004/464/4464669/?rss",
+   "title": "10のグラフで振り返るAIの2026年／今年「やらかした」テクノロジー6選",
+   "url": "https://ascii.jp/elem/000/004/464/4464710/?rss",
    "source": "ASCII.jp",
    "region": "jp",
-   "published": "2026-12-26T15:00+09:00",
+   "published": "2026-12-28T09:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "世界最先端のテクノロジー情報をお届けするグローバルメディア「MITテクノロジーレビュー」から、ビジネスに役立つ注目のテック企業の最新動向、イノベーションにつながる最新の研究内容をピックアップして紹介します。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "業務SaaSのMCP活用最前線　Salesforce、Slack、kintoneから会計・ERPまで",
+   "url": "https://ascii.jp/elem/000/004/464/4464613/?rss",
+   "source": "ASCII.jp",
+   "region": "jp",
+   "published": "2026-12-28T09:00+09:00",
    "categories": [
     "ai",
     "it"
    ],
-   "summary": "障害福祉現場向けDXアプリ「AI支援さん」、面談記録から家族関係図を自動生成・編集できる「ジェノグラム生成機能」を提供開始！",
+   "summary": "生成AIを単なるチャットツールにとどめず、社内の業務システムと直接つないで実務を任せるための標準規格「MCP（Model Context Protocol）」が急速に広がっている。2024年11月にAnthropicがMCPを公開して以降、…",
    "code": "",
    "company": ""
   },
   {
-   "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-   "url": "https://ascii.jp/elem/000/004/464/4464668/?rss",
-   "source": "ASCII.jp",
+   "title": "AI解析で崩れる安全の前提、製造業向けソフトの収益化とIP保護をどう両立するか",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news041.html",
+   "source": "MONOist",
    "region": "jp",
-   "published": "2026-12-26T15:00+09:00",
+   "published": "2026-12-28T08:30+09:00",
+   "categories": [
+    "ai",
+    "it"
+   ],
+   "summary": "AIの普及により、製造業向けソフトウェアはAIエージェント利用による収益の取りこぼしと、AI解析による知的財産流出という課題に直面している。永続ライセンスを維持しつつどう収益化し、解析コストを引き上げて資産を守るのか。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "なぜ「Linux」は世界を変えられたのか？　誕生から35年、その進化と未来",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news028.html",
+   "source": "@IT",
+   "region": "jp",
+   "published": "2026-12-28T08:30+09:00",
+   "categories": [
+    "ai",
+    "it"
+   ],
+   "summary": "一人の大学生の趣味のプロジェクトとして始まった「Linux」は、今やクラウドやスーパーコンピュータ、スマートフォン、社会インフラを支える存在となった。誕生から35年を迎えたLinuxは、どのような進化を遂げてきたのか。そして、AI時代にどの…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "【西田宗千佳のイマトミライ】Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ",
+   "url": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
+   "source": "Impress Watch",
+   "region": "jp",
+   "published": "2026-12-28T08:20+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
+   "summary": "Metaが、同社のパーソナルAIエージェント「Muse」の展開を加速している。",
    "code": "",
    "company": ""
   },
   {
-   "title": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
-   "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+   "title": "Linuxの管理者権限は「偽の返事」で奪える　24年間見逃された脆弱性を技術解説",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news027.html",
+   "source": "@IT",
+   "region": "jp",
+   "published": "2026-12-28T08:15+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "Linuxの一般ユーザーが、管理者のパスワードも他人の操作も必要とせず、最高権限のrootを取得できる。そんな脆弱性「FakeReply」が、D-Busの通信ライブラリ「libdbus」で見つかった。2002年から約24年間残り続けた問題は…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T08:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T08:00+09:00",
+   "categories": [
+    "watch",
+    "ai",
+    "robot",
+    "it"
+   ],
+   "summary": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T08:00+09:00",
+   "categories": [],
+   "summary": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したの…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "年末年始にAIの勉強はいかが？　無料の資料・教材まとめ【2026年版】",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T08:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
+   "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
    "source": "ITmedia NEWS",
    "region": "jp",
-   "published": "2026-12-26T09:30+09:00",
+   "published": "2026-12-28T08:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "「唯一の競合は攻撃者」--トレンドマイクロとSakana AIの両CEOが語る連帯と防御",
+   "url": "https://japan.zdnet.com/article/35257018/",
+   "source": "ZDNET Japan",
+   "region": "jp",
+   "published": "2026-12-28T08:00+09:00",
+   "categories": [
+    "watch",
+    "ai",
+    "it"
+   ],
+   "summary": "トレンドマイクロが12月に開催した「サプライチェーンセキュリティフォーラム 2026」で、同社 代表取締役社長 兼 最高経営責任者のEva Chen氏と、Sakana AI 代表取締役CEOのDavid Ha氏による対談が行われた。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "お名前.com デスクトップクラウド再開断念でサービス終了　データは“原則返却不可”",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news025.html",
+   "source": "@IT",
+   "region": "jp",
+   "published": "2026-12-28T08:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "不正アクセスを受けた「お名前.com デスクトップクラウド」が2026年12月24日でサービスを終了した。利用領域に不正プログラムの形跡があり保存データは原則返却されず、代替環境の6カ月無償提供が案内されている。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
+   "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T07:58+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "OSSの「AIペンテストツール」6選を徹底比較　実運用で直面する限界も紹介",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news024.html",
+   "source": "@IT",
+   "region": "jp",
+   "published": "2026-12-28T07:45+09:00",
+   "categories": [
+    "ai",
+    "it"
+   ],
+   "summary": "Aikido Securityは、OSSのAIペネトレーションテストツールを比較評価して6選を公開した。選定基準に加えて実運用で直面する限界についても解説している。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ　“人が作ったBGM”にこだわる理由を聞いた",
+   "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-28T07:30+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "空間情報をつなげ――フィジカルAIの社会実装の鍵は「環境に宿るAI」",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news047.html",
+   "source": "MONOist",
+   "region": "jp",
+   "published": "2026-12-28T07:30+09:00",
+   "categories": [
+    "ai",
+    "robot"
+   ],
+   "summary": "建物や街の空間情報を共有し、人やロボット、AIが協働する「環境AI」の実現を目指すコモングラウンド・コンソーシアムが法人設立発表会を開催した。環境側からフィジカルAIの社会実装を支える共通基盤の構築や、企業横断の共同実証構想などを説明した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた",
+   "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-28T07:20+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。テストでは、しつこい営業にAIが「警察呼びますよ」と怒る一幕もあったという。大会の様子や顧客AIの開発の裏側を取材した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch",
+   "region": "global",
+   "published": "2026-12-28T07:15+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export cont…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "【ウェビナー】1/27（水）AI-Readyなデータ基盤をどう実現する？「データはあるのにAIで活用できない」から脱却するための実践アプローチ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000146.000177871.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-28T07:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[パナソニック デジタル株式会社] パナソニック デジタル株式会社は、2027年1月27日（水）『AI-Readyなデータ基盤をどう実現する？「データはあるのにAIで活用できない」から脱却するための実践アプローチ』セミナーを開催します。 […",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIコンテキストプラットフォーム「Jitera」、エンタープライズ連携を強化。「SharePoint・Box一括インポート」と「GitHub Enterprise対応」を開始",
+   "url": "https://prtimes.jp/main/html/rd/p/000000089.000110428.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-28T07:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[株式会社Jitera] [画像1: https://prcdn.freetls.fastly.net/release_image/110428/89/110428-89-5158baa390394b099954ed777e709b44-2…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIチャット接客ツール「リプアイ（REP AI）」に「キーワード回答」機能を追加。サイト内検索と生成AIの回答を自動で切り替え",
+   "url": "https://prtimes.jp/main/html/rd/p/000000002.000196119.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-28T07:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[株式会社クリエイティブネットドア] [画像1: https://prcdn.freetls.fastly.net/release_image/196119/2/196119-2-a6bd93240f0f24331dc7c3a78db0a8…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "キリンビール、“SQL頼み”の購買分析を転換　商談中にAIが答える仕組みへ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "ふるさと納税も「サイト離れ」に備える　電算がMCP対応を進めた理由",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "電通、2万2600人の問い合わせ先をTeamsに集約　「窓口一本化」だけではない運用とは",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [],
+   "summary": "社内問い合わせの窓口が部門ごとに分かれていると、従業員は相談先を探すだけでも手間がかかる。電通グループは約2万2600人の問い合わせ先をMicrosoft Teamsに集約した。いわゆる“窓口一元化”とは何が違うのか。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "管理工数75％減　九州電力、Microsoft 365の“管理疲れ”にどう対処？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [],
+   "summary": "Microsoft 365の利用拡大に伴い、TeamsやSharePointの申請、承認、アクセス権管理に追われるIT管理者。九州電力もExcelによる台帳管理や手作業に課題を抱えていた。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃　“主権AI”どう実現する？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AMDの元幹部が立ち上げたAI新興企業が、日本が主権を持つ「ソブリンAI」に挑んでいる。創業者のデビット・ベネットCEOは「日本にはAIのヒーローが必要だ」と語る。同社の戦略を取材した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AI主要3社が2026年に発表したモデルを振り返る　「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "その技術、実は問題だらけ？　情シス、エンジニアを騒がせた2026年のIT論争",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AIがコードを書く時代になっても、悩みは尽きない。長年の定番技術にもツッコミが入り、昔のCPUが再び話題になるなど、2026年のIT業界は何かと騒がしかった。今回は「金曜Black★ピット」の人気記事10本で、そんな1年を振り返ってみよう。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘",
+   "url": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "シニアDevOpsエンジニアのピーター・ウィリス氏はDeepSeekのようなオープンモデルがAnthropicのClaude Sonnet 5.5と比較して大幅に安価であることについて利用者の立場から言及し、オープンモデルとクローズドモデル…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "イラストそっくりの3DキャラがAIで作れる驚き　2027年は3Dアニメ制作が大きく変わりそうだ",
+   "url": "https://ascii.jp/elem/000/004/464/4464708/?rss",
+   "source": "ASCII.jp",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Claude Opus 5.6で2Dイラストから3人の3Dアバターを制作し、360度動画を参照して顔や髪を調整。完成したモデルやドラマ、MVを無料アプリで公開し、AIと人間の創作における役割を考える。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "2026年に使った有料ツールは9つ--2027年も使い続ける7つとその理由",
+   "url": "https://japan.zdnet.com/article/35256376/",
+   "source": "ZDNET Japan",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "筆者は2026年、AI関連のツールに2490ドル支払った。本記事では、継続するサブスクリプションと解約するサービス、節約につながったツールについて紹介する。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "なぜAIの次のフロンティアが宇宙なのか--そこに到達するために必要なもの",
+   "url": "https://japan.zdnet.com/article/35256601/",
+   "source": "ZDNET Japan",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "可能性を求めて空を見上げよう。宇宙空間を拠点とするコンピューティングは、AIや関連技術をめぐって急増する需要に応えることが期待されている。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "パスキーを保存する「YubiKey」で直面した意外な限界--対応策は？",
+   "url": "https://japan.zdnet.com/article/35256918/",
+   "source": "ZDNET Japan",
+   "region": "jp",
+   "published": "2026-12-28T07:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "ハードウェアセキュリティキーはフィッシング攻撃に対する強力な防御手段となるが、そのファームウェアはアップグレードできないという事実をご存じだろうか。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIが書き、直す時代に「人が手放してはいけないもの」――なぜ“ループの上”に立つのか",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news006.html",
+   "source": "@IT",
+   "region": "jp",
+   "published": "2026-12-28T05:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AIがコードを書き、設計を復元し、システムの保守まで担うようになったとき、人は何を担うべきなのか。レガシーモダナイゼーションの実務を解説してきた本連載の最終回では、AIの能力がどれだけ向上しても人が手放してはいけない3つの役割と、AIによる…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "region": "global",
+   "published": "2026-12-28T04:32+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "region": "global",
+   "published": "2026-12-28T02:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data br…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source": "Hacker News (200pt+)",
+   "region": "global",
+   "published": "2026-12-27T22:29+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
+   "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-27T22:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。そんなアポロ8号が月から帰還する際に撮影した地球の写真をAIで分析し…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "SKハイニックスが8層32GBの「HBM4E」量産を前倒しで開始",
+   "url": "https://gigazine.net/news/20261227-sk-hynix-begins-mass-production-of-hbm4e/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-27T21:31+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "韓国の半導体大手・SKハイニックスが32Gbit DRAMを8枚積層した32GB容量の高帯域幅メモリ(HBM)「HBM4E」の開発を完了して量産を開始したと発表しました。当初は12層製品の市場投入を目指していましたが、需要集中のため8層製品…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "source": "Hacker News (200pt+)",
+   "region": "global",
+   "published": "2026-12-27T18:16+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Poin…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
+   "url": "https://gigazine.net/news/20261227-cli-printing-press/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-27T18:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AIエージェントに外部のウェブサービスを操作させようとすると、ブラウザ画面の読み取りやドキュメント調査に時間がかかり、処理量に応じたトークン消費も膨らみやすいのが課題です。そこでサービス名・URL・API仕様書をもとに裏側の非公開APIも含…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "京都を楽しむ、京都を守る。iiTECが観光と防災の垣根を越えた地域DXへ",
+   "url": "https://ascii.jp/elem/000/004/464/4464704/?rss",
+   "source": "ASCII.jp",
+   "region": "jp",
+   "published": "2026-12-27T15:32+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "京都を楽しむ、京都を守る。iiTECが観光と防災の垣根を越えた地域DXへ",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
+   "url": "https://gigazine.net/news/20261227-sculta/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-27T15:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3D…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "カードキーすら不要でサクサク動く！ 3列6人乗りSUV「モデルY L」で試したテスラアプリの快適さと“日本ならではの制限”",
+   "url": "https://ascii.jp/elem/000/004/462/4462971/?rss",
+   "source": "ASCII.jp",
+   "region": "jp",
+   "published": "2026-12-27T15:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "テスラのコネクテッド機能を、3列6人乗りSUV「モデルY L」で試したレポートです。デジタルキーやApple Watch連携、車載カメラのリアルタイム確認、AI相談や点検決済まで5つの機能を紹介します。反応の良さや日本車との違い、約6mに制…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-27T12:00+09:00",
+   "categories": [
+    "ai",
+    "it"
+   ],
+   "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIに丸投げ……で失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り1日】",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004314/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-27T09:30+09:00",
    "categories": [
     "ai"
    ],
