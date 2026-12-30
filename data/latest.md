@@ -1,104 +1,70 @@
-# ネタ候補の素材 2026-12-29 12:07 JST
+# ネタ候補の素材 2026-12-30 10:26 JST
 
-収集: 77件（日本 65 / 海外 12）。ここには★とTDnetを優先し、出典ごとに最大4件を載せる。全件は latest.json
+収集: 42件（日本 34 / 海外 8）。ここには★とTDnetを優先し、出典ごとに最大4件を載せる。全件は latest.json
 
 ## 日本
-- iPhoneの脆弱性修正が1年で倍増 AI時代に「あとでアップデート」は危険か | ASCII.jp | ai/it | 12-29T12:00 | https://ascii.jp/elem/000/004/465/4465006/?rss
-  - AIの活用で脆弱性の発見が加速し、2026年にiOSで修正された脆弱性は前年の2倍を超えた。攻撃者もAIを使うなか、今後
-- 帰省したら親のAndroidスマホをチェック！ 不正送金を防ぐ3つの設定 | ASCII.jp | it | 12-29T12:00 | https://ascii.jp/elem/000/004/465/4465002/?rss
-  - 年末年始に自分や家族のAndroidスマホを点検しよう。偽アプリによる乗っ取りや不正送金を防ぐために確認したい3つの設定
-- 可夢偉が30分でAI動画作成＆少年から坪井選手に鋭い質問!? INFOBAR ZERO展示もあったトムス＆KDDI感謝祭レポ | ASCII.jp | ai | 12-29T12:00 | https://ascii.jp/elem/000/004/464/4464968/?rss
-  - 昨年比約2倍の600名が参加したKDDI×トムスのファン感謝祭2026をレポートします。SUPER GT／SUPER F
-- Google×サムスンの注目機「Gentle Monster Intelligent Eyewear」は約7万8700円で買いか？ アプリの手薄さと今後の課題を本音検証 | ASCII.jp | ai | 12-29T12:00 | https://ascii.jp/elem/000/004/464/4464217/?rss
-  - Google×Samsung×Gentle Monsterのスマートグラス「Intelligent Eyewear」（約
-- 「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明 | ITmedia AI+ | ai | 12-29T11:54 | https://www.itmedia.co.jp/news/article/2612/29/2000004472/
-  - Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関
-- 『自分で選んでいるつもり 行動科学に学ぶ驚異の心理バイアス』リチャード・ショットン 著 読書会開催のお知らせ | PR TIMES | ai | 12-29T11:40 | https://prtimes.jp/main/html/rd/p/000000140.000183816.html
-  - [AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は、リチャード・ショットン（Ric
-- マイナポータル、年末年始は計画停止　1月4日朝まで | Impress Watch | it | 12-29T10:37 | https://www.watch.impress.co.jp/docs/news/2168695.html
-  - デジタル庁は、年末年始に「マイナポータル」と関連サービスを計画停止する。停止期間は、12月29日午前0時頃から2027年
-- パーソナルAIの到来と、13年ぶりのGTA【私の2026】 | Impress Watch | ai | 12-29T10:00 | https://www.watch.impress.co.jp/docs/topic/2168502.html
+- ★フィジカルAI、企業はどう備える　AI白書が1月12日に会員セミナー [PR] | ASCII.jp | ai/robot | 12-30T07:30 | https://ascii.jp/elem/000/004/465/4465135/?rss
+  - ロボットなど現実の世界で動く「フィジカルAI」に、投資と期待が集まっている。『AI白書』は1月12日、日本ロボット学会の
+- ★フィジカルAI、企業はどう備える　AI白書が1月12日に会員セミナー | MIT Technology Review Japan | ai/robot | 12-30T07:30 | https://www.technologyreview.jp/s/397005/ai-white-paper-seminar-vol-1/
+  - ロボットなど現実の世界で動く「フィジカルAI」に、投資と期待が集まっている。『AI白書』は1月12日、日本ロボット学会の
+- 『概説 中国近代史』中村元哉・家永真幸 編 読書会開催のお知らせ | PR TIMES | ai | 12-30T10:10 | https://prtimes.jp/main/html/rd/p/000000133.000183816.html
+  - [AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は、中村元哉氏と家永真幸氏の編著『
+- 一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声 | GIGAZINE | ai | 12-30T10:00 | https://gigazine.net/news/20261230-trace-act-open-ai-models/
+  - 中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下
+- AndroidユーザーならPixel Watchを選べ！ 決済もヘルスケアもAIも全力で使えるスマートウォッチを試してみた | ASCII.jp | ai | 12-30T09:30 | https://ascii.jp/elem/000/004/465/4465130/?rss
+  - Androidユーザー必見の「Google Pixel Watch 5」レビューです。FeliCa対応で手首決済が可能に
+- AIが忙しい【私の2026】 | Impress Watch | ai | 12-30T09:30 | https://www.watch.impress.co.jp/docs/topic/2168634.html
   - 【私の2026】編集部員が2026年に使って気に入ったモノ・サービスなどを紹介します。
-- Robo Co-op、韓国のAIWORKXと業務協力に関する覚書（MOU）を締結 ― 日韓連携による包摂的なAI人材育成と雇用創出を推進 | PR TIMES | ai | 12-29T10:00 | https://prtimes.jp/main/html/rd/p/000000029.000108210.html
-  - [一般社団法人 Robo Co-op] [画像1: https://prcdn.freetls.fastly.net/r
-- 「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか | ITmedia AI+ | ai/it | 12-29T08:00 | https://www.itmedia.co.jp/business/articles/2612/29/news014.html
-  - 2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界
-- 2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る | ITmedia AI+ | ai | 12-29T08:00 | https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/
-  - ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ラ
-- 中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明 | ITmedia AI+ | ai | 12-29T08:00 | https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html
-  - LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が
-- LLMによる自動攻撃から「php2shell」暫定策まで　攻防のスピードが激変した2026年のセキュリティ、2027年はどうする？ | @IT | ai/it | 12-29T08:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/29/news020.html
-  - ＠ITで公開された記事の中から、特に注目を集めた10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。
-- 今すぐ実施すべき　セキュリティー対策12項目 | 日経クロステック | it | 12-29T07:00 | https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800013/121600110/
-  - サイバー攻撃による被害が相次いでいる今、企業が取り組むべきサイバー攻撃対策として、4分野の全12項目挙げる。いずれも企業
-- 「Google」検索から「AI Overviews」を削除する4つの方法 | ZDNET Japan | ai | 12-29T07:00 | https://japan.zdnet.com/article/35256743/
-  - 簡単なショートカットから最新のブラウザー拡張機能まで、通常のGoogle検索結果に戻す方法が複数ある。
-- AIデータセンターに何が起きたか--大型投資の加速と電力・冷却・コストの壁 | ZDNET Japan | ai/it | 12-29T07:00 | https://japan.zdnet.com/article/35256926/
-  - 生成AIの普及を背景に、2026年は国内のデータセンター市場で大型投資や新施設の開業が相次いだ。
-- 2027年にAIのサブスクリプション料金を削減する5つの簡単な方法 | ZDNET Japan | ai | 12-29T06:00 | https://japan.zdnet.com/article/35256546/
-  - あの高額なAIのプランは本当に必要だろうか。隠れた節約策を見つけ、無料の代替案を試して、めったに使わない容量に無駄な料金
-- AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」 | GIGAZINE | ai/it | 12-28T23:00 | https://gigazine.net/news/20261228-big-arrow-on-the-screen/
-  - AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で
-- AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢 | GIGAZINE | ai | 12-28T21:15 | https://gigazine.net/news/20261228-amazon-instinct/
-  - AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Insti
-- Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告 | GIGAZINE | ai/it | 12-28T21:00 | https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/
-  - AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書
-- 消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている | GIGAZINE | ai | 12-28T20:00 | https://gigazine.net/news/20261228-canva-ai-report/
-  - 画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えて
-- 「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く | ITmedia NEWS | it | 12-28T19:04 | https://www.itmedia.co.jp/news/article/2612/28/2000004469/
-  - 三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗
-- 「AI台頭」加速で「将来仕事を奪われる」不安、20代4割　離職には繋がらず　民間調査 | ITmedia NEWS | ai | 12-28T17:45 | https://www.itmedia.co.jp/news/article/2612/28/2000004458/
-  - 「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とし
-- 【業界最速*】ClinicHub、美容・自由診療クリニック向けAI電話に「フルデュプレックス」方式を実装　OpenAIの最新音声モデル「GPT-Live」を採用 | PR TIMES | ai | 12-28T17:45 | https://prtimes.jp/main/html/rd/p/000000027.000158176.html
-  - [株式会社zapath] 株式会社zapath（本社：東京都渋谷区、代表取締役：四戸淳弘）は、美容・自由診療クリニック向
-- Claude、GPT-6 Luna、Starlink――2026年インターネットの「勝者」は？　Cloudflare通信量分析レポート | @IT | ai | 12-28T17:00 | https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news039.html
-  - Cloudflareは2026年のインターネット動向をまとめた年次レポートを公開した。HTMLリクエストの6割をボットが
-- ＳＤＳＨＤ：AIデータセンター等事業における、株式会社アセットとの業務提携に関するお知らせ [1711] | TDnet | ai/it | 12-28T15:30 | https://www.release.tdnet.info/inbs/140120261228504546.pdf
-- Ｇ－エイチエムコム：（開示事項の経過）AIネイティブ型「1人カンパニー」の実証を踏まえたHACOの3名体制への移行方針に関するお知らせ [265A] | TDnet | ai | 12-28T15:30 | https://www.release.tdnet.info/inbs/140120261227504154.pdf
-- 医療機器向けリモート保守基盤に、NTTドコモビジネスがIoT向けNaaSを提供 | MONOist | it | 12-28T15:00 | https://monoist.itmedia.co.jp/mn/articles/2612/28/news052.html
-  - NTTドコモビジネスは、セキュリティ機能を標準搭載したIoT向けNaaS「docomo business SIGN」を医
-- CES2027に韓国のスタートアップ14社が出展 フィジカルAI関連技術をKISEDが紹介 | ロボスタ | ai/robot | 12-28T14:35 | https://robotstart.info/article/2026/12/28/382789.html
-  - 韓国の創業振興院（KISED）は、米ラスベガスで2027年1月6日～9日に開かれる「CES 2027」で、韓国のスタート
-- 再起動に成功した2026年のインテル、2027年は新たな技術と製品を続々投入 | MONOist | ai | 12-28T14:30 | https://monoist.itmedia.co.jp/mn/articles/2612/28/news061.html
-  - インテルは、日本法人が50周年を迎えた2026年の取り組みを総括するとともに、AI（人工知能）の技術動向を含めて2027
-- 海南の家庭用品76社、AIで新分野へ　国のクラスター計画承認　ペット・介護用品に挑む | ITmedia NEWS | ai | 12-28T13:31 | https://www.itmedia.co.jp/news/article/2612/28/2000004457/
-  - 和歌山県の家庭用品製造業76社を対象とする「地域産業クラスター計画」が国に承認され、県は海南市などと連携して、AIを活用
-- ロボットハンドでピアノを練習すると20分足らずで59音を正しく演奏　GPT-Ada×WUJI Hand 2【動画】 | ロボスタ | ai/robot | 12-28T13:10 | https://robotstart.info/article/2026/12/28/382788.html
-  - WUJIは2026年12月25日、OpenAIの「OpenAI Voyager」による実演で、「GPT-Ada」がロボッ
-- メモリ、SSD、HDDの価格はどう動く？　2027年のIT調達を占う市場予測 | @IT | ai | 12-28T12:45 | https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news032.html
-  - AI需要の拡大を背景に価格高騰が続いてきたメモリやストレージ。2027年にはその需給バランスに変化が生じそうだ。市場予測
-- グーグル、Geminiの暗号解読利用を制限 | Impress Watch | ai | 12-28T12:32 | https://www.watch.impress.co.jp/docs/news/2168507.html
-  - Google DeepMindは27日(米国時間)、Gemini CarbonやNeonなど最新のGeminiモデルの暗
-- フィジカルAI領域の事業支援で深センの情報と日本の企画・設計をつなぐ　ロボットワークスとPROTOCOREが協業 | ロボスタ | ai/robot | 12-28T11:15 | https://robotstart.info/article/2026/12/28/382787.html
-  - ロボットワークスとPROTOCOREは、ロボットやAIデバイスなどのフィジカルAI・ハードウェア領域で、日本企業の新規事
-- JT子会社が展開する瞬間リラックス製品とは／フィジカルAIの社会実装の鍵 | MONOist | ai/robot | 12-28T10:30 | https://monoist.itmedia.co.jp/mn/articles/2612/28/news050.html
-  - 2026年12月28日に公開されたMONOistの新着記事をピックアップしてお届けします。
-- ヒューマノイド時代に向けた、真空吸着の制御と知能化 | MONOist | robot | 12-28T10:00 | https://monoist.itmedia.co.jp/mn/articles/2612/28/news018.html
-  - モビリティ時代のFAに求められる真空ハンドリングの在り方をひもとく本連載。前編では、移動型ロボットやヒューマノイドの普及
-- 「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開 | @IT | ai | 12-28T09:45 | https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html
-  - Microsoft Researchは公式ブログで、「Proof-Driven Development」（PDD：証明駆
+- 米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で | ITmedia AI+ | ai/it | 12-30T09:00 | https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/
+  - 米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外
+- 半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】 | ITmedia AI+ | ai/it | 12-30T08:00 | https://www.itmedia.co.jp/business/articles/2612/30/news017.html
+  - AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレク
+- ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体 | ITmedia AI+ | ai/robot | 12-30T08:00 | https://www.itmedia.co.jp/business/articles/2612/30/news007.html
+  - AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「
+- 【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説 | ITmedia AI+ | ai/it | 12-30T08:00 | https://www.itmedia.co.jp/business/articles/2612/30/news001.html
+  - 2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpace
+- AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果 | GIGAZINE | ai | 12-30T08:00 | https://gigazine.net/news/20261230-ai-predict-risk-of-death/
+  - ベテランの医師は患者を見ただけで直感から重症かどうか判断できることがあるそうです。新たに、直感ではなく機械学習で患者の重
+- 2027年に始まる「エージェンティックエンタープライズ」の世界 | ZDNET Japan | ai | 12-30T08:00 | https://japan.zdnet.com/article/35256999/
+  - 2026年の主なトレンドの1つが、AIエージェントの台頭だ。IT大手各社が打ち出し始めた「エージェンティックエンタープラ
+- 2026年のAIの「勝者と敗者」--実用的なツールから単なる「悪」まで | ZDNET Japan | ai | 12-30T08:00 | https://japan.zdnet.com/article/35256398/
+  - 米ZDNET記者が選んだ2026年の注目株として、コーディングや画像生成、そして働き方を変革したAIツールを称えるととも
+- スイッチ内も光化　省電力でAI加速 | 日経クロステック | ai/it | 12-30T07:03 | https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700004/
+  - AIが進化し活用が一段と広がる2030年には、AIが扱う大量の情報を処理するAIデータセンターも進化する。NTTドコモビ
+- AIに任せる時代　人間に問われる「采配力」 | 日経クロステック | ai/it | 12-30T07:02 | https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700003/
+  - 2030年には、企業の様々な業務でAIエージェントが人間に代わって判断し、処理を実行するようになるだろう。サイバーセキュ
+- 設定や障害対応もAI　8割の事業者網が自律化 | 日経クロステック | ai | 12-30T07:00 | https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700001/
+  - 多くのネットワーク技術が節目を迎える2030年まであと3年。AIによる運用や6Gなどの技術はどう発展するのか。各分野の専
+- 「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに | GIGAZINE | ai | 12-30T07:00 | https://gigazine.net/news/20261230-anthropic-crypto-dump/
+  - 2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しま
+- 攻撃も防御も「AI主導」へ--マシンスピード化が進んだ2026年のセキュリティ | ZDNET Japan | ai/it | 12-30T07:00 | https://japan.zdnet.com/article/35256996/
+  - 2027年もAIエージェントをめぐる内部脅威や攻防の激化が予想されるセキュリティ領域の2026年の動きを振り返る。
+- 無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応 | GIGAZINE | ai | 12-29T23:00 | https://gigazine.net/news/20261229-openbot/
+  - 複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進め
+- Claudeデスクトップアプリ、同意を得ずにシステム情報収集　批判受け削除 | Impress Watch | ai | 12-29T18:47 | https://www.watch.impress.co.jp/docs/news/2168731.html
+  - Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事
+- 株式会社mijinco設立のお知らせ ― AI駆動型ERP開発・ITコンサルティングを開始 | ASCII.jp | ai | 12-29T17:56 | https://ascii.jp/elem/000/004/465/4465138/?rss
+  - 株式会社mijinco設立のお知らせ ― AI駆動型ERP開発・ITコンサルティングを開始
+- AIにどこまで権限を与えていいのか Mistral AIで情報流出の可能性 | ASCII.jp | ai | 12-29T17:00 | https://ascii.jp/elem/000/004/465/4465014/?rss
+  - Mistral AIのAIエージェント「Vibe」の一部の作業環境が不正アクセスを受けた。ソースコードや会話履歴が流出し
+- AIの安全は誰が守るのか？ 中国のAI法案から見えてくる日本の課題 | ASCII.jp | ai | 12-29T17:00 | https://ascii.jp/elem/000/004/465/4465007/?rss
+  - 中国で初の包括的なAI法の草案が審議入りした。安全確保の義務を怠った場合の法的責任を明確にする内容だ。AIが社会インフラ
+- Ｇ－海帆：京東健康（JD Health）との業務提携に関するお知らせ [3133] | TDnet | it | 12-29T15:30 | https://www.release.tdnet.info/inbs/140120261229504828.pdf
+- ＳＢＩ：（開示事項の経過）個人投資家向けセキュリティ・トークン（ST）社債　2027年3月24日利払い時の特典内容の確定に関するお知らせ [8473] | TDnet | it | 12-29T15:30 | https://www.release.tdnet.info/inbs/140120261229504860.pdf
 
 ## 海外
-- AI’s gift to workers in 2027 could be more security holes to patch | TechCrunch | ai/it | 12-29T07:30 | https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
-  - AI hasn't brought a job apocalypse yet, but it's squeezing j
-- Can a word-guessing game keep AI under control? | TechCrunch | ai | 12-29T06:27 | https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
-  - Perplexity offers a way to accurately measure the capabiliti
-- Fraude – Anthropic Wall of Shame | Hacker News (200pt+) | ai | 12-29T05:39 | https://edison-land.github.io/fraude/?lang=en
-  - Article URL: https://edison-land.github.io/fraude/?lang=en C
-- Check if Claude Desktop's hidden device check ran on your computer | Hacker News (200pt+) | ai | 12-29T05:36 | https://github.com/LayoutXML/Umber-Finch-check
-  - Article URL: https://github.com/LayoutXML/Umber-Finch-check 
-- Time to DeClaude | Hacker News (200pt+) | ai | 12-29T05:36 | https://de-claude.net/
-  - Article URL: https://de-claude.net/ Comments URL: https://ne
-- When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 | TechCrunch | ai | 12-29T05:33 | https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
-  - As OpenAI and Anthropic expand into new markets, a venture c
-- 10 most popular robotics stories of 2026 | The Robot Report | robot | 12-29T05:03 | https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/
-  - From major acquisitions to advances in humanoids, here are t
-- How Hinge is courting an AI-wary Gen Z | TechCrunch | ai | 12-29T04:08 | https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/
-  - Hinge is still growing while the dating app business struggl
-- Robotics Summit 2027 call for speakers ends Dec. 30 | The Robot Report | - | 12-29T02:04 | https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/
-  - The Robotics Summit & Expo returns to Boston June 2-3, 2027 
-- Major breach of Ansible's official registry | Hacker News (200pt+) | it | 12-29T02:00 | https://lava.security/blog/ansible-galaxy-compromise
-  - Article URL: https://lava.security/blog/ansible-galaxy-compr
-- 6 ways to stick to your 2027 resolutions with Search | Google AI Blog | - | 12-29T01:00 | https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
-  - Animation with varying color backgrounds and "2027". Instead
+- Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture | TechCrunch | ai | 12-30T09:02 | https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
+  - If you think anything is private anymore, ask Alexandr Wang 
+- We dug, we pestered, we published: our favorite scoops of 2026 | TechCrunch | ai/robot | 12-30T08:23 | https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
+  - Below is a list of some of our favorites that covered cybers
+- 10 robotics funding deals worth more than $1B in 2026 | The Robot Report | - | 12-30T07:19 | https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/
+  - From Waymo and Zipline to Physical Intelligence and NEURA Ro
+- XPeng CEO says humanoid robots could become more profitable than its cars | TechCrunch | robot | 12-30T05:15 | https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
+  - XPeng founder and CEO He Xiaopeng told TechCrunch that he ex
+- Nvidia’s biggest startup bets since 2023, from AI labs to robots | TechCrunch | ai | 12-30T01:05 | https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+  - Over the last few years, Nvidia has used its ballooning fort
+- 60 of our biggest announcements in 2026 | Google AI Blog | ai | 12-30T00:00 | https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
+  - Large cream 2026 over a dark grid of animated 3D colored blo
+- The latest AI news we announced in December 2026 | Google AI Blog | ai | 12-30T00:00 | https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
+  - Curved arc highlighting Frontier & creative models above car
 
