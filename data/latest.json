@@ -1,565 +1,331 @@
 {
- "generated_at": "2026-12-30T10:26+09:00",
+ "generated_at": "2026-12-31T10:12+09:00",
  "window_hours": 48,
- "count": 42,
+ "count": 25,
  "errors": [],
  "items": [
   {
-   "title": "『概説 中国近代史』中村元哉・家永真幸 編 読書会開催のお知らせ",
-   "url": "https://prtimes.jp/main/html/rd/p/000000133.000183816.html",
+   "title": "『Locomotives of Local Growth』シェルスティン・エンフロ （Kerstin Enflo）著 論文読書会開催のお知らせ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000097.000183816.html",
    "source": "PR TIMES",
    "region": "jp",
-   "published": "2026-12-30T10:10+09:00",
+   "published": "2026-12-31T09:40+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は、中村元哉氏と家永真幸氏の編著『概説 中国近代史』（東京大学出版会、2026年）をテーマとした読書会を開催いたします。なお、本読書会の講師は、弊...",
+   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は、2026年ノーベル経済学賞の選考でスウェーデン王立科学アカデミー選考委員会の委員を務めたルンド大学のシェルスティン・エンフロ（Kerstin Enfl…",
    "code": "",
    "company": ""
   },
   {
-   "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
-   "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+   "title": "『Rare Disasters and Asset Markets in the Twentieth Century』ロバート・バロー （Robert J. Barro）著 論文読書会開催のお知らせ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000096.000183816.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-31T09:40+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は、ノーベル経済学賞の有力候補と目されるハーバード大学のロバート・バロー（Robert J. Barro）教授の論文「Rare Disasters and…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "『Empirical Exchange Rate Models of the Seventies』ケネス・ロゴフ （Kenneth S. Rogoff）著 論文読書会開催のお知らせ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000094.000183816.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-31T09:40+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は、ノーベル経済学賞の有力候補と目されるハーバード大学のケネス・ロゴフ（Kenneth S. Rogoff）教授の論文「Empirical Exchang…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "『アゼルバイジャンという戦略』アリベイ・マムマドフ 著 読書会開催のお知らせ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000072.000183816.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-31T09:40+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は『アゼルバイジャンという戦略』（アリベイ・マムマドフ著）をテーマとした読書会を開催いたします。なお、本読書会の講師は、弊社のコンサルタント...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-31T09:23+09:00",
+   "categories": [],
+   "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "『中国近現代史 清朝末期から21世紀の強国化まで』中村元哉 著 読書会開催のお知らせ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000142.000183816.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-31T09:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は、中村元哉氏の著書『中国近現代史 清朝末期から21世紀の強国化まで』（中央公論新社〈中公新書〉、2026年）をテーマとした読書会を開催します。なお...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "【2月15日（月）12時開催】AIエージェントを業務に組み込む人をどう育てるか　パーソル総合研究所とAICX協会が無料ウェビナーを共催",
+   "url": "https://prtimes.jp/main/html/rd/p/000000190.000155740.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-31T09:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[一般社団法人AICX協会] [画像1: https://prcdn.freetls.fastly.net/release_image/155740/190/155740-190-5c805a31eae15332cd65be7264dd74…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "『AIが変える農業の未来』ソフィア・ウィリアムズ 著 読書会開催のお知らせ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000138.000183816.html",
+   "source": "PR TIMES",
+   "region": "jp",
+   "published": "2026-12-31T09:10+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "[AIマネー大学株式会社] AIマネー大学株式会社（本社：東京都練馬区、以下「当社」）は、ソフィア・ウィリアムズ氏の著書『AIが変える農業の未来』（「AIが変えるシリーズ」、2025年）をテーマとした読書会を開催します。なお、本読書会...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-31T08:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "生成AIはなぜ「人間みたい」に文章を書けるの？　AI時代の“超基礎“を教えます",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "published": "2026-12-31T08:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIコーディングブームが齎した「理解/認知負債」「ジュニア不要論」　2026年、開発者は何を問われたか",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/31/news008.html",
+   "source": "@IT",
+   "region": "jp",
+   "published": "2026-12-31T08:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "2026年に公開された記事の中から、「開発」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "「AIネーティブ力」がカギに　AIと人間の得意を見極める",
+   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/100500575/122300004/",
+   "source": "日経クロステック",
+   "region": "jp",
+   "published": "2026-12-31T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "AI（人工知能）の普及により、テストエンジニアの役割が大きく変わろうとしている。テストエンジニアが不要になるのではなく、求められる能力や考え方が変わってくる。AIと協働しながらテストを進められる未来を想定し、備えていくことが必要だ。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AI時代に輝くユーザー企業　消えるユーザー企業との違い",
+   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020900021/121800233/",
+   "source": "日経クロステック",
+   "region": "jp",
+   "published": "2026-12-31T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "2027年、AIなど最新ITへの取り組み次第で企業の間に差が付いていく。成功するにはまず経営者がITで事業や組織を変えることを真剣に考える。続いてITの責任者は「変えたい」と思う事業部門の人を探し、手を組む。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "新顔「n0n」が活動を急拡大　AIで攻撃ツールを作る手口も",
+   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041600214/121700023/",
+   "source": "日経クロステック",
+   "region": "jp",
+   "published": "2026-12-31T07:00+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "2026年10月のランサムウエア被害は世界で1152件に上り、前月の914件から238件、26％増えた。それまで最多だった同年2月の1092件を上回った。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "DNSとTCPの「律義さ」を突く　大量の通信で回線やサーバーがまひ",
+   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121600263/121600001/",
+   "source": "日経クロステック",
+   "region": "jp",
+   "published": "2026-12-31T07:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "情報処理推進機構（IPA）が2025年9月に発行した「情報セキュリティ白書2025」では、2024年末から2025年初めにかけて発生した「DDoS攻撃」と見られる国内サービスの被害を取り上げた。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+   "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+   "source": "The Robot Report",
+   "region": "global",
+   "published": "2026-12-31T06:19+09:00",
+   "categories": [
+    "ai",
+    "robot"
+   ],
+   "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% …",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "source": "Hacker News (200pt+)",
+   "region": "global",
+   "published": "2026-12-31T01:34+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "region": "global",
+   "published": "2026-12-31T00:27+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+   "url": "https://gigazine.net/news/20261230-open-notebook/",
    "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-30T23:00+09:00",
+   "categories": [
+    "ai",
+    "it"
+   ],
+   "summary": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+   "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
+   "source": "GIGAZINE",
+   "region": "jp",
+   "published": "2026-12-30T16:35+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "ヒューマノイド「NEO」がついに家庭へ　1XがVLAの開発を中止、世界モデルによる自律動作に方針転換",
+   "url": "https://robotstart.info/article/2026/12/30/382790.html",
+   "source": "ロボスタ",
+   "region": "jp",
+   "published": "2026-12-30T16:29+09:00",
+   "categories": [
+    "robot"
+   ],
+   "summary": "1X Technologiesは12月29日、家庭用ヒューマノイド「NEO」（ネオ）の出荷を開始したと発表した。12月に最初のNEOを受け取ったのは、米サンフランシスコ・ベイエリアに住む予約者のうち、同社社員の友人や家族。 今回、出荷開始と…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+   "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-30T14:12+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "まだアニメになっていない続きを、ファンがAIで先に映像にしてしまう。12月に波紋を広げたこの動きに、あるアニメ監督は「AIでアニメ化しないで欲しい」と訴え、ある原作者は、著作権者としてではなく個人としてと断ったうえで、涙が出てきたと明かした…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」　原因はサイト側の実装　独大学が調査",
+   "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+   "source": "ITmedia NEWS",
+   "region": "jp",
+   "published": "2026-12-30T12:00+09:00",
+   "categories": [
+    "it"
+   ],
+   "summary": "ドイツのルール大学ボーフムなどに所属する研究者らが発表した論文「The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web」は、公開されて…",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "グーグル、不正アクセスでGeminiのコードが流出　「Gemini 4 Carbon」など",
+   "url": "https://www.watch.impress.co.jp/docs/news/2168741.html",
+   "source": "Impress Watch",
+   "region": "jp",
+   "published": "2026-12-30T10:31+09:00",
+   "categories": [
+    "ai"
+   ],
+   "summary": "Googleは29日(米国時間)、不正アクセスによりテスト環境へ侵入され、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードのコピーが流出したと発表した。",
+   "code": "",
+   "company": ""
+  },
+  {
+   "title": "AIが進化しても残る難題　「リアルタイム翻訳」は会話に合う訳し方を選べるか",
+   "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+   "source": "ITmedia NEWS",
    "region": "jp",
    "published": "2026-12-30T10:00+09:00",
    "categories": [
     "ai"
    ],
-   "summary": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AndroidユーザーならPixel Watchを選べ！ 決済もヘルスケアもAIも全力で使えるスマートウォッチを試してみた",
-   "url": "https://ascii.jp/elem/000/004/465/4465130/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-30T09:30+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Androidユーザー必見の「Google Pixel Watch 5」レビューです。FeliCa対応で手首決済が可能になり、手首を上げて話すだけでAI（Gemini）が起動するなど使い勝手が大幅進化。AI補正でGPS精度が2倍に向上した点…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIが忙しい【私の2026】",
-   "url": "https://www.watch.impress.co.jp/docs/topic/2168634.html",
-   "source": "Impress Watch",
-   "region": "jp",
-   "published": "2026-12-30T09:30+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "【私の2026】編集部員が2026年に使って気に入ったモノ・サービスなどを紹介します。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-30T09:02+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-30T09:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-30T08:23+09:00",
-   "categories": [
-    "ai",
-    "robot"
-   ],
-   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-30T08:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-30T08:00+09:00",
-   "categories": [
-    "ai",
-    "robot"
-   ],
-   "summary": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-30T08:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "結局、「M365 Copilot」は元が取れるのか？　2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-30T08:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
-   "url": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-30T08:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "ベテランの医師は患者を見ただけで直感から重症かどうか判断できることがあるそうです。新たに、直感ではなく機械学習で患者の重症度を評価する手法が考案されました。 続きを読む...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "2027年に始まる「エージェンティックエンタープライズ」の世界",
-   "url": "https://japan.zdnet.com/article/35256999/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-30T08:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "2026年の主なトレンドの1つが、AIエージェントの台頭だ。IT大手各社が打ち出し始めた「エージェンティックエンタープライズ」は2027年が“元年”となるのだろうか。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "2026年のAIの「勝者と敗者」--実用的なツールから単なる「悪」まで",
-   "url": "https://japan.zdnet.com/article/35256398/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-30T08:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "米ZDNET記者が選んだ2026年の注目株として、コーディングや画像生成、そして働き方を変革したAIツールを称えるとともに、2027年に向けて懸念を抱かせるトレンドを指摘したい。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "フィジカルAI、企業はどう備える　AI白書が1月12日に会員セミナー [PR]",
-   "url": "https://ascii.jp/elem/000/004/465/4465135/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-30T07:30+09:00",
-   "categories": [
-    "watch",
-    "ai",
-    "robot"
-   ],
-   "summary": "ロボットなど現実の世界で動く「フィジカルAI」に、投資と期待が集まっている。『AI白書』は1月12日、日本ロボット学会のオープンフォーラムで共同オーガナイザーを務めたABEJAの藤本敬介氏を講師に、会員限定セミナーをオンラインで開く。いまか…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "フィジカルAI、企業はどう備える　AI白書が1月12日に会員セミナー",
-   "url": "https://www.technologyreview.jp/s/397005/ai-white-paper-seminar-vol-1/",
-   "source": "MIT Technology Review Japan",
-   "region": "jp",
-   "published": "2026-12-30T07:30+09:00",
-   "categories": [
-    "watch",
-    "ai",
-    "robot"
-   ],
-   "summary": "ロボットなど現実の世界で動く「フィジカルAI」に、投資と期待が集まっている。『AI白書』は1月12日、日本ロボット学会のオープンフォーラムで共同オーガナイザーを務めたABEJAの藤本敬介氏を講師に、会員限定セミナーをオンラインで開く。いまか…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
-   "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-30T07:29+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "10 robotics funding deals worth more than $1B in 2026",
-   "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
-   "source": "The Robot Report",
-   "region": "global",
-   "published": "2026-12-30T07:19+09:00",
-   "categories": [],
-   "summary": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "スイッチ内も光化　省電力でAI加速",
-   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700004/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-30T07:03+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "AIが進化し活用が一段と広がる2030年には、AIが扱う大量の情報を処理するAIデータセンターも進化する。NTTドコモビジネスの松林修プラットフォームサービス本部クラウド＆ネットワークサービス部第二サービス部門部門長エバンジェリストは「AI…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIに任せる時代　人間に問われる「采配力」",
-   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700003/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-30T07:02+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "2030年には、企業の様々な業務でAIエージェントが人間に代わって判断し、処理を実行するようになるだろう。サイバーセキュリティーの分野も例外ではない。攻撃する側も防御する側もAIを駆使し、攻防のスピードは今より格段に速くなる。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIに任せた業務を誰が監視する？　企業セキュリティの新たな問題",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-30T07:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "AIエージェントが支払いや設定変更まで実行するようになると、企業はその判断や操作をどう管理すればいいのか。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "危うい生成AIの「使い放題」　DMMが115モデルのコストと情報を一元管理",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-30T07:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "生成AIの利用が部署やプロジェクト単位で広がる一方、利用料の内訳や業務データの送信先を把握しきれない企業もある。DMMは115モデルに対応する共通ゲートウェイにガードレール機能を追加し、費用管理と情報統制を支援する。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "設定や障害対応もAI　8割の事業者網が自律化",
-   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/121700264/121700001/",
-   "source": "日経クロステック",
-   "region": "jp",
-   "published": "2026-12-30T07:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "多くのネットワーク技術が節目を迎える2030年まであと3年。AIによる運用や6Gなどの技術はどう発展するのか。各分野の専門家に予想してもらった。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
-   "url": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-30T07:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way fun…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "攻撃も防御も「AI主導」へ--マシンスピード化が進んだ2026年のセキュリティ",
-   "url": "https://japan.zdnet.com/article/35256996/",
-   "source": "ZDNET Japan",
-   "region": "jp",
-   "published": "2026-12-30T07:00+09:00",
-   "categories": [
-    "ai",
-    "it"
-   ],
-   "summary": "2027年もAIエージェントをめぐる内部脅威や攻防の激化が予想されるセキュリティ領域の2026年の動きを振り返る。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-30T05:15+09:00",
-   "categories": [
-    "robot"
-   ],
-   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate m…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-30T01:05+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "source": "TechCrunch",
-   "region": "global",
-   "published": "2026-12-30T00:45+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "60 of our biggest announcements in 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-   "source": "Google AI Blog",
-   "region": "global",
-   "published": "2026-12-30T00:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visua…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "The latest AI news we announced in December 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-   "source": "Google AI Blog",
-   "region": "global",
-   "published": "2026-12-30T00:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light …",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-   "url": "https://gigazine.net/news/20261229-openbot/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-29T23:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Co…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
-   "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-29T22:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
-   "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-29T19:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集　批判受け削除",
-   "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
-   "source": "Impress Watch",
-   "region": "jp",
-   "published": "2026-12-29T18:47+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
-   "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-29T18:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形…",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "株式会社mijinco設立のお知らせ ― AI駆動型ERP開発・ITコンサルティングを開始",
-   "url": "https://ascii.jp/elem/000/004/465/4465138/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-29T17:56+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "株式会社mijinco設立のお知らせ ― AI駆動型ERP開発・ITコンサルティングを開始",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIにどこまで権限を与えていいのか Mistral AIで情報流出の可能性",
-   "url": "https://ascii.jp/elem/000/004/465/4465014/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-29T17:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "Mistral AIのAIエージェント「Vibe」の一部の作業環境が不正アクセスを受けた。ソースコードや会話履歴が流出した可能性がある。AIに権限を与えるリスクと、開発企業の情報公開のあり方を考える。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIの安全は誰が守るのか？ 中国のAI法案から見えてくる日本の課題",
-   "url": "https://ascii.jp/elem/000/004/465/4465007/?rss",
-   "source": "ASCII.jp",
-   "region": "jp",
-   "published": "2026-12-29T17:00+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "中国で初の包括的なAI法の草案が審議入りした。安全確保の義務を怠った場合の法的責任を明確にする内容だ。AIが社会インフラとなったいま、日本でも、国が主導して安全性を高める仕組みが必要ではないだろうか。",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "Ｇ－海帆：京東健康（JD Health）との業務提携に関するお知らせ",
-   "url": "https://www.release.tdnet.info/inbs/140120261229504828.pdf",
-   "source": "TDnet",
-   "region": "jp",
-   "published": "2026-12-29T15:30+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "",
-   "code": "3133",
-   "company": "Ｇ－海帆"
-  },
-  {
-   "title": "ＳＢＩ：（開示事項の経過）個人投資家向けセキュリティ・トークン（ST）社債　2027年3月24日利払い時の特典内容の確定に関するお知らせ",
-   "url": "https://www.release.tdnet.info/inbs/140120261229504860.pdf",
-   "source": "TDnet",
-   "region": "jp",
-   "published": "2026-12-29T15:30+09:00",
-   "categories": [
-    "it"
-   ],
-   "summary": "",
-   "code": "8473",
-   "company": "ＳＢＩ"
-  },
-  {
-   "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
-   "url": "https://gigazine.net/news/20261229-codex-iphone-app/",
-   "source": "GIGAZINE",
-   "region": "jp",
-   "published": "2026-12-29T14:48+09:00",
-   "categories": [
-    "ai"
-   ],
-   "summary": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
-   "code": "",
-   "company": ""
-  },
-  {
-   "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "published": "2026-12-29T12:00+09:00",
-   "categories": [
-    "ai",
-    "robot"
-   ],
-   "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Bus…",
+   "summary": "外国語の投稿もメールも、今や日本語で読める。だが目の前の人の言葉となると、AIはまだ手を焼いている。訳文を文字で見せるAIグラスと、音声で聞かせるAIグラス。両方を試してみると、速ければいい、正確ならいいという単純な話でもなさそうだ。「De…",
    "code": "",
    "company": ""
   }
